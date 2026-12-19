@@ -1,0 +1,15 @@
+<link rel="stylesheet" href="{{ "css/sidebar-collapse.css" | relURL }}">
+<script>
+  document.documentElement.classList.add("fcj-sidebar-pending");
+  window.setTimeout(function () {
+    document.documentElement.classList.remove("fcj-sidebar-pending");
+  }, 1500);
+</script>
+
+{{/* Load table styles only on individual Worklog weeks, in either language. */}}
+{{ with .File }}
+  {{ $worklogPath := replace .Path "\\" "/" }}
+  {{ if findRE `^1-Worklog/1[.](1[0-2]|[1-9])-Week(1[0-2]|[1-9])/_index([.]vi)?[.]md$` $worklogPath }}
+    <link rel="stylesheet" href="{{ "css/worklog-tables.css" | relURL }}{{ if not $.Site.Params.disableAssetsBusting }}?{{ now.Unix }}{{ end }}">
+  {{ end }}
+{{ end }}

@@ -1,0 +1,4 @@
+{{- if not (.Page.Scratch.Get "spotify-workshop-style-loaded") -}}
+  {{- .Page.Scratch.Set "spotify-workshop-style-loaded" true -}}
+  <link rel="stylesheet" href="{{ "css/workshop-content.css" | relURL }}?v={{ readFile "static/css/workshop-content.css" | md5 }}">
+{{- end -}}

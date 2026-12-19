@@ -1,0 +1,42 @@
+/* Worklog only: loaded conditionally by custom-header.html. */
+#body-inner {
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+}
+
+#body-inner table {
+  width: 100%;
+  min-width: 960px;
+  table-layout: fixed;
+}
+
+#body-inner table th,
+#body-inner table td {
+  box-sizing: border-box;
+  vertical-align: top;
+  white-space: normal;
+  word-break: normal;
+  overflow-wrap: break-word;
+  hyphens: none;
+}
+
+#body-inner table td a {
+  word-break: normal;
+  overflow-wrap: break-word;
+  white-space: normal;
+  hyphens: none;
+}
+
+#body-inner table tr > :nth-child(1) { width: 5%; text-align: center; }
+#body-inner table tr > :nth-child(2) { width: 45%; }
+#body-inner table tr > :nth-child(3) { width: 12%; text-align: center; }
+#body-inner table tr > :nth-child(4) { width: 12%; text-align: center; }
+#body-inner table tr > :nth-child(5) { width: 26%; }
+
+#body-inner table td:nth-child(3),
+#body-inner table td:nth-child(4) {
+  white-space: nowrap;
+  overflow-wrap: normal;
+  word-break: normal;
+}

@@ -1,0 +1,13 @@
+{{- $source := .Get "src" -}}
+{{- $url := $source | relURL -}}
+{{- $alt := .Get "alt" | default "" -}}
+{{- $caption := .Get "caption" | default "" -}}
+<figure class="workshop-figure">
+  <a class="workshop-image-link" href="{{ $url }}" data-featherlight="image">
+    {{/* Skip the theme's automatic image wrapping; the link above uses its existing lightbox. */}}
+    <img class="inline workshop-image" src="{{ $url }}" alt="{{ $alt }}" loading="lazy" decoding="async">
+  </a>
+  {{- with $caption }}
+  <figcaption>{{ . }}</figcaption>
+  {{- end }}
+</figure>

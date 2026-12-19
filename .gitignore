@@ -1,0 +1,37 @@
+# Hugo generated files
+/public/
+/resources/_gen/
+/.hugo_build.lock
+/hugo_stats.json
+
+# Temporary files and cache
+*.tmp
+*.temp
+*.log
+.cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local editor settings
+.vscode/
+.idea/
+
+# Source documents and local archives
+/*.doc
+/*.docx
+/*.zip
+/~$*
+
+# Local backups
+/backup/
+/backups/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key

@@ -1,0 +1,23 @@
+---
+title: "Week 12 Worklog"
+date: 2024-01-01
+weight: 2
+chapter: false
+pre: " <b> 1.12 </b> "
+---
+
+## Weekly Objectives
+
+**Period:** 14/12/2026 - 18/12/2026
+
+Complete the integration of the Analytics & Insights layer with the project's other components. Test the data processing flow from ingestion to the Dashboard. Review security, monitoring capabilities, and AWS service costs. Develop Workshop materials that explain how to deploy the system. Complete the product, supporting documentation, and project results report.
+
+## Tasks Performed During the Week
+
+| Day | Task Description | Start Date | End Date | Reference Materials |
+| --- | --- | --- | --- | --- |
+| 2 | **Integrate the system and Dashboard**<br>• Coordinate with team members to integrate the Analytics layer with Ingestion and the Application Layer.<br>• Verify the mechanism that triggers analytics when data is ready.<br>• Verify that KPIs and AI Insights are displayed on the Dashboard. | 14/12/2026 | 14/12/2026 | [SPOTIFY DATA PLATFORM](<https://main.dbhfjljg5y1dw.amplifyapp.com/>) |
+| 3 | **Test, secure, and monitor the system**<br>• Test the End-to-End data processing flow.<br>• Test cases where an Athena query fails, Lambda encounters an error, or a message is moved to the DLQ.<br>• Review IAM Permissions, CloudWatch Logs, and service costs. | 15/12/2026 | 15/12/2026 |  |
+| 4 | **Develop the Workshop content**<br>• Define the Workshop's objectives, target audience, and prerequisites.<br>• Complete the architecture diagram and explain the processing flow.<br>• Write instructions for deploying AWS Glue Data Catalog, Athena, and Spotify analytics queries. | 16/12/2026 | 16/12/2026 |  |
+| 5 | **Complete the Workshop deployment instructions**<br>• Write instructions for configuring SQS, the Lambda Analytics Worker, Amazon Bedrock, and S3 Reports.<br>• Add supporting images, query results, and Insights.<br>• Write instructions for testing, troubleshooting, and cleaning up AWS resources. | 17/12/2026 | 17/12/2026 |  |
+| 6 | **Complete the Workshop and project report**<br>• Review the accuracy and completeness of the Workshop materials.<br>• Repeat the instructions to verify that the deployment can be reproduced.<br>• Finalize the supporting images, reference materials, and project deliverables.<br>• Compile the results and lessons learned. | 18/12/2026 | 18/12/2026 | Workshop materials, source code, test results |
