@@ -25,7 +25,7 @@ chapter: false
 
 &emsp; **Internship Period:** From 01/10/2026 to 20/12/2026
 
-<img src="/images/anh.jpg" alt="Your profile picture" style="width: 450px; max-width: 100%; height: auto;">
+<img src="{{< siteurl "images/anh.jpg" >}}" alt="Your profile picture" style="width: 450px; max-width: 100%; height: auto;">
 
 
 

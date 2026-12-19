@@ -99,12 +99,12 @@ pre: " <b> 4.3. </b> "
 
 <p><strong>Figure 1:</strong> The Fireside Chat with Dr. Werner Vogels – Amazon CTO event.</p>
 
-<p><img src="/images/report/image14.png" alt="" style="max-width: 30%; height: auto;"></p>
+<p><img src="{{< siteurl "images/report/image14.png" >}}" alt="" style="max-width: 30%; height: auto;"></p>
 
 <p><strong>Figure 2:</strong> Dr. Werner Vogels' presentation on AI and the future of Software Engineering.</p>
 
-<p><img src="/images/report/image15.png" alt="" style="max-width: 30%; height: auto;"></p>
+<p><img src="{{< siteurl "images/report/image15.png" >}}" alt="" style="max-width: 30%; height: auto;"></p>
 
 <p><strong>Figure 3:</strong> A personal photo of my participation in the event.</p>
 
-<p><img src="/images/report/image16.png" alt="" style="max-width: 30%; height: auto;"></p>
+<p><img src="{{< siteurl "images/report/image16.png" >}}" alt="" style="max-width: 30%; height: auto;"></p>

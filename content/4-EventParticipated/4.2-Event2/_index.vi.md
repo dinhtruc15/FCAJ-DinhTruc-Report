@@ -94,6 +94,6 @@ pre: " <b> 4.2. </b> "
 
 <p><strong>Hình:</strong> Sự kiện AWS Cloud &amp; AI Day Hanoi 2026 – Watch Party Ho Chi Minh City.</p>
 
-<p><img src="/images/report/image12.png" alt="" style="max-width: 30%; height: auto;"><img src="/images/report/image13.png" alt="" style="max-width: 30%; height: auto;"></p>
+<p><img src="{{< siteurl "images/report/image12.png" >}}" alt="" style="max-width: 30%; height: auto;"><img src="{{< siteurl "images/report/image13.png" >}}" alt="" style="max-width: 30%; height: auto;"></p>
 
-<p><img src="/images/report/29_09_2026.jpg" alt="" style="max-width: 80%; height: auto;"></p>
+<p><img src="{{< siteurl "images/report/29_09_2026.jpg" >}}" alt="" style="max-width: 80%; height: auto;"></p>

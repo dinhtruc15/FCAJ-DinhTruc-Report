@@ -25,7 +25,7 @@ chapter: false
 
 &emsp; **Thời gian thực tập:** Từ ngày 01/10/2026 đến ngày 20/12/2026
 
-<img src="/images/anh.jpg" alt="Ảnh đại diện của bạn" style="width: 450px; max-width: 100%; height: auto;">
+<img src="{{< siteurl "images/anh.jpg" >}}" alt="Ảnh đại diện của bạn" style="width: 450px; max-width: 100%; height: auto;">
 
 
 

@@ -39,7 +39,7 @@ pre: " <b> 3.1. </b> "
 
 <ol start="2"><li><strong>Tự động kiểm tra và cảnh báo chất lượng dữ liệu</strong></li></ol>
 
-<p><em><img src="/images/report/image3.png" alt="" style="max-width: 100%; height: auto;"></em></p>
+<p><em><img src="{{< siteurl "images/report/image3.png" >}}" alt="" style="max-width: 100%; height: auto;"></em></p>
 
 <p style="text-align: center;"><em>Hình 1 – Kiến trúc AWS Glue Data Quality</em></p>
 
@@ -63,7 +63,7 @@ pre: " <b> 3.1. </b> "
 
 <p>Từ ý tưởng trên, chúng ta có thể mở rộng pipeline bằng cách xây dựng một Quality Gate trước khi đưa dữ liệu vào phân tích.</p>
 
-<p><img src="/images/report/image4.png" alt="" style="max-width: 100%; height: auto;"></p>
+<p><img src="{{< siteurl "images/report/image4.png" >}}" alt="" style="max-width: 100%; height: auto;"></p>
 
 <p style="text-align: center;"><em>HÌNH 2 – Data Pipeline với Quality Gate</em></p>
 
@@ -111,4 +111,4 @@ pre: " <b> 3.1. </b> "
 
 <p><strong style="font-size: 20px;">Hình ảnh:</strong></p>
 
-<p><img src="/images/report/image5.png" alt="" style="max-width: 100%; height: auto;"></p>
+<p><img src="{{< siteurl "images/report/image5.png" >}}" alt="" style="max-width: 100%; height: auto;"></p>

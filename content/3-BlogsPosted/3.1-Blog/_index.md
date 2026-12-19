@@ -39,7 +39,7 @@ pre: " <b> 3.1. </b> "
 
 <ol start="2"><li><strong>Automated Data Quality Checks and Alerts</strong></li></ol>
 
-<p><em><img src="/images/report/image3.png" alt="" style="max-width: 100%; height: auto;"></em></p>
+<p><em><img src="{{< siteurl "images/report/image3.png" >}}" alt="" style="max-width: 100%; height: auto;"></em></p>
 
 <p style="text-align: center;"><em>Figure 1 – AWS Glue Data Quality Architecture</em></p>
 
@@ -63,7 +63,7 @@ pre: " <b> 3.1. </b> "
 
 <p>Building on this idea, we can extend the pipeline by adding a Quality Gate before the data is used for analysis.</p>
 
-<p><img src="/images/report/image4.png" alt="" style="max-width: 100%; height: auto;"></p>
+<p><img src="{{< siteurl "images/report/image4.png" >}}" alt="" style="max-width: 100%; height: auto;"></p>
 
 <p style="text-align: center;"><em>FIGURE 2 – Data Pipeline with a Quality Gate</em></p>
 
@@ -111,4 +111,4 @@ pre: " <b> 3.1. </b> "
 
 <p><strong style="font-size: 20px;">Images:</strong></p>
 
-<p><img src="/images/report/image5.png" alt="" style="max-width: 100%; height: auto;"></p>
+<p><img src="{{< siteurl "images/report/image5.png" >}}" alt="" style="max-width: 100%; height: auto;"></p>

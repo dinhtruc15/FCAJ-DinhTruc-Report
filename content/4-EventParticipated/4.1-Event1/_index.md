@@ -86,4 +86,4 @@ pre: " <b> 4.1. </b> "
 
 <p><img src="{{< siteurl "images/report/image10.png" >}}" alt="" style="max-width: 45%; height: auto;"><img src="{{< siteurl "images/report/image11.jpg" >}}" alt="" style="max-width: 30%; height: auto;"></p>
 
-<p><img src="{{< siteurl "images/report/26_9_2026.jpg" >}}" alt="" style="max-width: 45%; height: auto;"><img src="{{< siteurl "images/report/26_9_2026.jpg" >}}" alt="" style="max-width: 90%; height: auto;"></p>
+<p><img src="{{< siteurl "images/report/26_9_2026.jpg" >}}" alt="" style="max-width: 90%; height: auto;"></p>
