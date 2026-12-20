@@ -21,3 +21,11 @@ Improve practical skills in granting application access with IAM Role; gain a so
 | 4 | **Amazon RDS Database**<br>• Learn about the Amazon RDS architecture.<br>• Prepare the network environment and Security Group.<br>• Create an RDS database.<br>• Connect to, query, and test the database. | 11/11/2026 | 11/11/2026 | [Amazon RDS](<https://000005.awsfcaj.com/3-iamroleec2/3.1-createrole/>) |
 | 5 | **Migrate databases with AWS DMS and SCT**<br>• Prepare the source and target databases.<br>• Convert the schema using AWS SCT.<br>• Create a Replication Instance, Source Endpoint, and Target Endpoint.<br>• Perform the migration and verify the data. | 12/11/2026 | 12/11/2026 | [AWS DMS and SCT](<https://000043.awsfcaj.com/2-selectsource/2.1-oracle/2.1.1-connectsrcdb/>) |
 | 6 | **Build a Data Lake on AWS**<br>• Create an IAM Role, Policy, and S3 Bucket.<br>• Collect data using a Delivery Stream.<br>• Create a Data Catalog using AWS Glue Crawler.<br>• Transform and query data using Amazon Athena.<br>• Visualize data using Amazon QuickSight and clean up resources. | 13/11/2026 | 13/11/2026 | [Data Lake on AWS](<https://000035.awsfcaj.com/4-createdatacatalog/4.1-creategluecrawler/>) |
+
+## Week 6 Learning Outcomes
+
+- Understand how applications use IAM Roles to access AWS services, alongside experience assigning a Role to EC2 and testing permissions from an application.
+- Distinguish relational and NoSQL databases, and recognize the roles and use cases of RDS, Aurora, DynamoDB, Redshift, and ElastiCache through the topics studied.
+- Develop skills in preparing networking and Security Groups, connecting to a database, and running queries in the Amazon RDS exercise.
+- Understand how AWS SCT and AWS DMS work together through schema conversion, endpoint configuration, migration, and source-to-target data checks.
+- Gain experience with the Data Lake flow from ingestion and storage to metadata management, Athena queries, and QuickSight visualization, distinguishing each stage's role.

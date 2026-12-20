@@ -21,3 +21,11 @@ Nghiên cứu kiến trúc Event-Driven Serverless Data Analytics trên AWS. Xâ
 | 4 | **Triển khai Analytics Queue và Lambda Analytics Worker**<br>• Cấu hình Amazon SQS Analytics Queue và Dead-Letter Queue (DLQ).<br>• Xây dựng Lambda xử lý yêu cầu phân tích.<br>• Tích hợp Athena để thực thi truy vấn SQL và tổng hợp kết quả KPI. | 09/12/2026 | 09/12/2026 | [Amazon SQS](<https://aws.amazon.com/vi/sqs/>)<br>[AWS Lambda](<https://aws.amazon.com/vi/lambda/>) |
 | 5 | **Tìm hiểu về tích hợp Amazon Bedrock**<br>• Tìm hiểu cách sử dụng Foundation Model trên Amazon Bedrock.<br>• Thiết kế prompt dựa trên kết quả KPI.<br>• Xây dựng chức năng tạo báo cáo phân tích bằng AI.<br>• Kiểm tra tính phù hợp của nội dung phản hồi. | 10/12/2026 | 10/12/2026 | [Amazon Bedrock](<https://aws.amazon.com/vi/bedrock/>) |
 | 6 | **Hoàn thiện tầng Analytics Insights**<br>• Lưu kết quả dashboard.json và ai\_insights.json vào Amazon S3 Reports.<br>• Kiểm tra luồng xử lý từ Analytics Queue đến kết quả đầu ra.<br>• Chuẩn bị tích hợp dữ liệu với API và Dashboard.<br>• Tổng hợp kết quả triển khai. | 11/12/2026 | 11/12/2026 | |
+
+## Kết quả đạt được tuần 10
+
+- Hiểu vai trò của tầng Analytics trong hệ thống Spotify và mối liên hệ giữa dữ liệu Artists, Tracks, Albums với các KPI cần phân tích.
+- Rèn kỹ năng định nghĩa schema trong AWS Glue Data Catalog và kết nối dữ liệu Parquet ở S3 Curated để Athena truy vấn.
+- Có kinh nghiệm sử dụng SQL để kiểm tra dữ liệu, liên kết các bảng và tổng hợp chỉ số phục vụ báo cáo Spotify.
+- Hiểu cách SQS Analytics Queue, DLQ và Lambda Analytics Worker phối hợp xử lý yêu cầu phân tích bất đồng bộ, từ nhận thông điệp đến thực thi truy vấn Athena.
+- Củng cố cách tổ chức báo cáo dashboard.json trong S3 Reports và kiểm tra luồng tạo kết quả, làm cơ sở chuẩn bị dữ liệu cho API và Dashboard.

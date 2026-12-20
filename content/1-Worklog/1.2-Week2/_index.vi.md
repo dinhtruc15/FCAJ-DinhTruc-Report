@@ -21,3 +21,11 @@ Nắm vững kiến thức về kết nối và định tuyến mạng trên AWS
 | 4 | **Cấu hình VPC Peering (Phần 1)**<br>• Tìm hiểu cơ chế kết nối VPC Peering.<br>• Khởi tạo hai VPC và thiết lập kết nối Peering.<br>• Tạo EC2 Instance, cấu hình Security Group và Network ACLs. | 14/10/2026 | 14/10/2026 | [Video hướng dẫn](<https://www.youtube.com/watch?v=sllYqAECBoM&list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&index=56>)<br>[VPC Peering](<https://000019.awsfcaj.com/>) |
 | 5 | **Cấu hình VPC Peering (Phần 2)**<br>• Cấu hình Route Table và Cross-Peer DNS.<br>• Kiểm thử kết nối giữa hai VPC.<br>• Sử dụng AWS CloudFormation để tự động triển khai hạ tầng.<br>• Kiểm tra kết quả và dọn dẹp tài nguyên | 15/10/2026 | 15/10/2026 | [Video hướng dẫn](<https://www.youtube.com/watch?v=sllYqAECBoM&list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&index=56>)<br>[VPC Peering](<https://000019.awsfcaj.com/7-cleanup/>) |
 | 6 | **Thiết lập AWS Transit Gateway**<br>• Tìm hiểu kiến trúc và chức năng của Transit Gateway.<br>• Khởi tạo Transit Gateway và các VPC Attachments.<br>• Cấu hình Route Table để định tuyến giữa các VPC.<br>• Kiểm thử kết nối mạng, kiểm tra kết quả và dọn dẹp tài nguyên. | 16/10/2026 | 16/10/2026 | [AWS Transit Gateway](<https://000020.awsfcaj.com/>) |
+
+## Kết quả đạt được tuần 2
+
+- Hiểu cách Hybrid DNS kết nối hoạt động phân giải tên miền giữa AWS và On-premises, cũng như vai trò của Route 53 Private Hosted Zone và Resolver Rules.
+- Thực hành cấu hình Inbound Endpoint, Outbound Endpoint và kiểm tra phân giải tên miền, qua đó nhận biết các thành phần cần phối hợp trong luồng truy vấn DNS.
+- Rèn kỹ năng thiết lập VPC Peering và đối chiếu Route Table, Cross-Peer DNS, Security Group, Network ACLs khi kiểm tra kết nối giữa hai VPC.
+- Hiểu vai trò của Transit Gateway và VPC Attachments trong kết nối nhiều mạng, kết hợp thực hành cấu hình định tuyến và kiểm tra lưu lượng.
+- Có thêm kinh nghiệm sử dụng AWS CloudFormation để triển khai hạ tầng trong bài VPC Peering, kiểm tra cấu hình mạng và thu hồi tài nguyên sau khi kết thúc.

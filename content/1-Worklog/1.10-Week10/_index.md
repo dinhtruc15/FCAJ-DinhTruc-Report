@@ -21,3 +21,11 @@ Study the Event-Driven Serverless Data Analytics architecture on AWS. Build the 
 | 4 | **Deploy the Analytics Queue and Lambda Analytics Worker**<br>• Configure the Amazon SQS Analytics Queue and Dead-Letter Queue (DLQ).<br>• Build a Lambda function to process analytics requests.<br>• Integrate Athena to execute SQL queries and aggregate KPI results. | 09/12/2026 | 09/12/2026 | [Amazon SQS](<https://aws.amazon.com/vi/sqs/>)<br>[AWS Lambda](<https://aws.amazon.com/vi/lambda/>) |
 | 5 | **Learn about to integrate Amazon Bedrock to generate Insights**<br>• Learn how to use a Foundation Model on Amazon Bedrock.<br>• Design prompts based on KPI results.<br>• Check the relevance of the responses. | 10/12/2026 | 10/12/2026 | [Amazon Bedrock](<https://aws.amazon.com/vi/bedrock/>) |
 | 6 | **Complete the Analytics & Insights layer**<br>• Store dashboard.json and ai\_insights.json results in Amazon S3 Reports.<br>• Verify the processing flow from the Analytics Queue to the output results.<br>• Prepare to integrate the data with the API and Dashboard.<br>• Compile the implementation results. | 11/12/2026 | 11/12/2026 | |
+
+## Week 10 Learning Outcomes
+
+- Understand the role of the Analytics layer in Spotify and how Artists, Tracks, and Albums data relate to the KPIs to be analyzed.
+- Develop skills in defining schemas in AWS Glue Data Catalog and connecting Parquet data in S3 Curated for Athena queries.
+- Gain experience using SQL to check data, join tables, and aggregate metrics for Spotify reports.
+- Understand how the SQS Analytics Queue, DLQ, and Lambda Analytics Worker coordinate asynchronous analytics requests, from message receipt to Athena query execution.
+- Reinforce the organization of dashboard.json reports in S3 Reports and checks of the result-generation flow as a basis for preparing data for the API and Dashboard.

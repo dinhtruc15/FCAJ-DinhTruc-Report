@@ -21,3 +21,11 @@ Gain a solid understanding of network connectivity and routing on AWS. Configure
 | 4 | **Configure VPC Peering (Part 1)**<br>• Learn how VPC Peering connectivity works.<br>• Create two VPCs and establish a Peering connection.<br>• Create EC2 Instances and configure Security Groups and Network ACLs. | 14/10/2026 | 14/10/2026 | [Instructional Video](<https://www.youtube.com/watch?v=sllYqAECBoM&list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&index=56>)<br>[VPC Peering](<https://000019.awsfcaj.com/>) |
 | 5 | **Configure VPC Peering (Part 2)**<br>• Configure the Route Table and Cross-Peer DNS.<br>• Test connectivity between the two VPCs.<br>• Use AWS CloudFormation to automate infrastructure deployment.<br>• Check the results and clean up resources | 15/10/2026 | 15/10/2026 | [Instructional Video](<https://www.youtube.com/watch?v=sllYqAECBoM&list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&index=56>)<br>[VPC Peering](<https://000019.awsfcaj.com/7-cleanup/>) |
 | 6 | **Set up AWS Transit Gateway**<br>• Learn about the architecture and functions of Transit Gateway.<br>• Create a Transit Gateway and VPC Attachments.<br>• Configure Route Tables to route traffic between VPCs.<br>• Test network connectivity, check the results, and clean up resources. | 16/10/2026 | 16/10/2026 | [AWS Transit Gateway](<https://000020.awsfcaj.com/>) |
+
+## Week 2 Learning Outcomes
+
+- Understand how Hybrid DNS connects name resolution between AWS and On-premises, and the roles of Route 53 Private Hosted Zone and Resolver Rules.
+- Practice configuring Inbound and Outbound Endpoints and testing name resolution, identifying the components that must work together in the DNS query flow.
+- Develop skills in setting up VPC Peering and checking Route Tables, Cross-Peer DNS, Security Groups, and Network ACLs when testing connectivity between two VPCs.
+- Understand the roles of Transit Gateway and VPC Attachments in connecting multiple networks, alongside practical routing configuration and traffic checks.
+- Gain experience using AWS CloudFormation to deploy infrastructure in the VPC Peering exercise, reviewing network configuration, and removing resources afterward.

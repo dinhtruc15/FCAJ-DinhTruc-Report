@@ -21,3 +21,11 @@ Hoàn thiện tích hợp tầng Analytics & AI Insights với các thành phầ
 | 4 | **Xây dựng nội dung Workshop**<br>• Xác định mục tiêu, đối tượng và điều kiện thực hiện Workshop.<br>• Hoàn thiện sơ đồ kiến trúc và giải thích luồng xử lý.<br>• Viết hướng dẫn triển khai AWS Glue Data Catalog, Athena và các truy vấn phân tích Spotify. | 16/12/2026 | 16/12/2026 | |
 | 5 | **Hoàn thiện hướng dẫn triển khai Workshop**<br>• Viết hướng dẫn cấu hình SQS, Lambda Analytics Worker, Amazon Bedrock và S3 Reports.<br>• Bổ sung hình ảnh minh chứng, kết quả truy vấn và các Insights.<br>• Viết hướng dẫn kiểm thử, xử lý lỗi và dọn dẹp tài nguyên AWS. | 17/12/2026 | 17/12/2026 | [REPORT NHÓM](https://github.com/Trantien2005/spotify-analytics-aw/) |
 | 6 | **Hoàn thiện Workshop và báo cáo dự án**<br>• Rà soát tính chính xác và đầy đủ của tài liệu Workshop.<br>• Thực hiện lại các bước hướng dẫn để kiểm chứng khả năng triển khai.<br>• Hoàn thiện hình ảnh minh chứng, tài liệu tham khảo và sản phẩm bàn giao.<br>• Tổng hợp kết quả và bài học kinh nghiệm. | 18/12/2026 | 18/12/2026 | [REPORT CÁ NHÂN](https://github.com/dinhtruc15/FCAJ-DinhTruc-Report/)<br>[REPORT NHÓM](https://github.com/Trantien2005/spotify-analytics-aw/) |
+
+## Kết quả đạt được tuần 11
+
+- Có thêm kinh nghiệm phối hợp tích hợp Ingestion, Analytics và Application Layer, đặc biệt ở điều kiện dữ liệu sẵn sàng và việc hiển thị KPI trên Dashboard.
+- Rèn kỹ năng kiểm thử luồng đầu cuối và xem xét các trường hợp Athena thất bại, Lambda gặp lỗi hoặc thông điệp đi vào DLQ, thay vì chỉ kiểm tra từng dịch vụ riêng lẻ.
+- Củng cố cách đối chiếu IAM Permissions, đọc CloudWatch Logs và rà soát chi phí để hỗ trợ theo dõi, xử lý vấn đề trong hệ thống.
+- Rèn kỹ năng viết tài liệu kỹ thuật từ sơ đồ và luồng dữ liệu, liên kết các bước Glue Data Catalog, Athena, SQS, Analytics Worker và S3 Reports thành hướng dẫn Workshop.
+- Hiểu giá trị của việc thực hiện lại hướng dẫn, sắp xếp hình ảnh minh chứng, bổ sung phần kiểm thử và dọn dẹp để tài liệu dễ theo dõi và có thể tái hiện.

@@ -21,3 +21,12 @@ Gain a solid understanding of AWS compute and storage services. Deploy Storage G
 | 4 | **S3 Website and CloudFront**<br>• Create an S3 Bucket and deploy a static website.<br>• Configure access permissions and Amazon CloudFront.<br>• Practice Versioning, copying, and data Replication.<br>• Test the operation and clean up resources. | 21/10/2026 | 21/10/2026 | [S3 Website and CloudFront](<https://000094.awsfcaj.com/>) |
 | 5 | **Module 04 – AWS Storage Services**<br>• Learn about Amazon S3, Access Point, Storage Class, and Object Lock.<br>• Learn about Static Website Hosting, CORS, Performance, and Glacier.<br>• Learn about Snow Family, Storage Gateway, and AWS Backup | 22/10/2026 | 22/10/2026 | [Instructional Video](<https://www.youtube.com/watch?v=_yunukwcAwc&list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&index=104>)<br>[AWS Storage Services](<https://000057.awsfcaj.com/>) |
 | 6 | **AWS Backup (Part 2)**<br>• Configure AWS Backup.<br>• Create a backup plan and set up notifications.<br>• Perform backups and test data recovery.<br>• Check the results and clean up resources. | 23/10/2026 | 23/10/2026 | [Instructional Video](<https://www.youtube.com/watch?v=fZeMSyE0Spc&list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&index=111>) |
+
+## Week 3 Learning Outcomes
+
+- Understand basic EC2 components such as Instance Types, AMIs, EBS, and Instance Store, distinguishing studied Compute services from the components deployed in practical exercises.
+- Recognize the purposes of S3 Storage Classes, Access Points, Object Lock, and CORS as a basis for considering data storage and access.
+- Gain experience connecting a File Share to Amazon S3 through Storage Gateway and checking the operation of this storage model.
+- Practice combining S3 with CloudFront to serve a static website, while reinforcing data versioning, copying, and Replication practices.
+- Develop skills in creating backup plans, setting up notifications, and testing recovery with AWS Backup.
+- Recognize the importance of checking data access, backup, and recovery rather than stopping at storage resource creation.
