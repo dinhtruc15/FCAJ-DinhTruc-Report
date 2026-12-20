@@ -6,11 +6,11 @@ translationKey: "spotify-5-5-1"
 
 {{< workshopstyle >}}
 
-## Tổng quan
+**Tổng quan**
 
 AWS Glue Data Catalog được sử dụng để quản lý metadata của dữ liệu Spotify đã được xử lý và lưu trữ trong Amazon S3 Curated. Thông qua Data Catalog, Amazon Athena có thể nhận diện cấu trúc bảng và thực hiện truy vấn SQL trực tiếp trên dữ liệu Parquet.
 
-## 1. Tạo Database trong AWS Glue
+**1. Tạo Database trong AWS Glue**
 
 **Bước 1:** Đăng nhập AWS Management Console, tìm kiếm và truy cập dịch vụ **AWS Glue**.
 
@@ -25,11 +25,11 @@ AWS Glue Data Catalog được sử dụng để quản lý metadata của dữ 
 
 **Bước 5:** Chọn **Create database** để hoàn tất.
 
-{{< workshopimage src="images/5-Workshop/image43.png" >}}
+![](/images/workshop/image43.png)
 
-## 2. Thiết lập AWS Glue Data Catalog:
+**2. Thiết lập AWS Glue Data Catalog:**
 
-**Bước 1:** Truy cập AWS Glue Data Catalog.
+**Bước 1:** Truy cập AWS Glue Data Catalog**.**
 
 **Bước 2:** Kiểm tra Database **spotify_analytics.**
 
@@ -39,12 +39,12 @@ AWS Glue Data Catalog được sử dụng để quản lý metadata của dữ 
 
 **Bước 5:** Xác nhận Data Catalog đã sẵn sàng để Amazon Athena thực hiện truy vấn.
 
-{{< workshopimage src="images/5-Workshop/image44.png" >}}
+![](/images/workshop/image44.png)
 
-## Kết quả
+**Kết quả**
 
 AWS Glue Data Catalog đã được cấu hình để quản lý metadata của các tập dữ liệu Spotify, sẵn sàng phục vụ truy vấn bằng Amazon Athena.
 
-## Bước tiếp theo
+**Bước tiếp theo**
 
 Tiếp tục thực hiện **[5.5.2. Cấu hình Amazon Athena]({{< relref "/5-Workshop/5.5-build-the-analytics-system/5.5.2-configure-amazon-athena" >}})**.

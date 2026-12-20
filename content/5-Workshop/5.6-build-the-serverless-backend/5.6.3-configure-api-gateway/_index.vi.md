@@ -6,7 +6,7 @@ translationKey: "spotify-5-6-3"
 
 {{< workshopstyle >}}
 
-## Tổng quan
+**Tổng quan**
 
 Amazon API Gateway được sử dụng để cung cấp các API endpoint cho ứng dụng React giao tiếp với hệ thống Backend Serverless.
 
@@ -14,7 +14,7 @@ Trong dự án **Spotify Event-Driven Serverless Data Analytics & Insights on AW
 
 Ngoài ra, API Gateway được tích hợp với Amazon Cognito thông qua **JWT Authorizer** nhằm xác thực người dùng trước khi chuyển yêu cầu đến Lambda Backend.
 
-## 1. Tạo HTTP API
+**1. Tạo HTTP API**
 
 **Bước 1:** Truy cập **AWS Management Console**, tìm kiếm và chọn **Amazon API Gateway**.
 
@@ -29,9 +29,9 @@ Ngoài ra, API Gateway được tích hợp với Amazon Cognito thông qua **JW
 
 **Bước 4:** Kiểm tra thông tin và hoàn tất tạo HTTP API.
 
-{{< workshopimage src="images/5-Workshop/image83.png" >}}
+![](/images/workshop/image83.png)
 
-## 2. Cấu hình API Routes
+**2. Cấu hình API Routes**
 
 Sau khi tạo HTTP API, chúng ta tiến hành cấu hình các Routes để chuyển yêu cầu từ React Frontend đến các Lambda Backend tương ứng.
 
@@ -58,9 +58,9 @@ Trong hệ thống đã triển khai, Route đọc báo cáo sử dụng:
 
 **Bước 4:** Kiểm tra các phương thức HTTP và đường dẫn của từng Route.
 
-{{< workshopimage src="images/5-Workshop/image84.png" >}}
+![](/images/workshop/image84.png)
 
-## 3. Tích hợp API Gateway với AWS Lambda
+**3. Tích hợp API Gateway với AWS Lambda**
 
 API Gateway sử dụng Lambda Integration để chuyển các yêu cầu API đến Lambda Functions tương ứng.
 
@@ -78,9 +78,9 @@ Các Lambda Backend trong dự án gồm:
 
 **Bước 4:** Kiểm tra cấu hình **Payload format version 2.0** và quyền cho phép API Gateway gọi Lambda.
 
-{{< workshopimage src="images/5-Workshop/image85.png" >}}
+![](/images/workshop/image85.png)
 
-## 4. Cấu hình JWT Authorizer
+**4. Cấu hình JWT Authorizer**
 
 JWT Authorizer được sử dụng để xác thực các yêu cầu API thông qua token do Amazon Cognito phát hành.
 
@@ -103,9 +103,9 @@ Issuer URL có định dạng:
 
 **Bước 5:** Chọn **Create** để lưu JWT Authorizer.
 
-{{< workshopimage src="images/5-Workshop/image86.png" >}}
+![](/images/workshop/image86.png)
 
-## 5. Gán JWT Authorizer cho các Routes
+**5. Gán JWT Authorizer cho các Routes**
 
 **Bước 1:** Trong phần **Authorization**, chọn các API Routes cần bảo vệ.
 
@@ -119,9 +119,9 @@ Khi nhận yêu cầu, API Gateway kiểm tra tính hợp lệ của JWT trướ
 
 - **Analyst:** Chỉ được xem báo cáo của Active Batch.
 
-{{< workshopimage src="images/5-Workshop/image87.png" >}}
+![](/images/workshop/image87.png)
 
-## 6. Cấu hình CORS
+**6. Cấu hình CORS**
 
 CORS được sử dụng để cho phép ứng dụng React được triển khai trên AWS Amplify gửi yêu cầu đến API Gateway từ trình duyệt.
 
@@ -135,9 +135,9 @@ CORS được sử dụng để cho phép ứng dụng React được triển kh
 
 **Bước 3:** Chọn **Save** để lưu cấu hình.
 
-{{< workshopimage src="images/5-Workshop/image88.png" >}}
+![](/images/workshop/image88.png)
 
-## 7. Kiểm tra Invoke URL
+**7. Kiểm tra Invoke URL**
 
 **Bước 1:** Trong API Gateway, chọn **Stages**.
 
@@ -151,14 +151,14 @@ Invoke URL có cấu trúc:
 
 URL này được sử dụng trong ứng dụng React để gửi yêu cầu đến Backend.
 
-{{< workshopimage src="images/5-Workshop/image89.png" >}}
+![](/images/workshop/image89.png)
 
-## Kết quả
+**Kết quả**
 
 Sau khi hoàn thành phần này, Amazon API Gateway đã được cấu hình để kết nối React Frontend với các Lambda Backend và sử dụng JWT Authorizer để bảo vệ các API Routes.
 
 Hệ thống hỗ trợ xác thực người dùng, kiểm tra quyền Admin/Analyst, quản lý dữ liệu và cung cấp báo cáo phân tích Spotify thông qua các API endpoint.
 
-## Bước tiếp theo
+**Bước tiếp theo**
 
 Tiếp tục thực hiện **[5.7. Xây dựng và triển khai Website]({{< relref "/5-Workshop/5.7-develop-and-deploy-website" >}})**.

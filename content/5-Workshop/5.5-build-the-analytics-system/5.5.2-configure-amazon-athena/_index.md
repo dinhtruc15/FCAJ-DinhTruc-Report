@@ -6,11 +6,11 @@ translationKey: "spotify-5-5-2"
 
 {{< workshopstyle >}}
 
-## Overview
+**Overview**
 
 Amazon Athena is a serverless query service that uses SQL to analyze data in Amazon S3 without deploying or managing database servers. In this project, Athena queries Spotify tables through AWS Glue Data Catalog and reads Parquet data from S3 Curated.
 
-## 1. Open Amazon Athena
+**1. Open Amazon Athena**
 
 1. In the AWS Management Console, search for **Athena**.
 2. Choose **Query editor**.
@@ -19,9 +19,9 @@ Amazon Athena is a serverless query service that uses SQL to analyze data in Ama
    - **Database:** `spotify_analytics`
    - **Workgroup:** The workgroup used by the project, such as `primary`
 
-{{< workshopimage src="images/5-Workshop/image45.png" >}}
+![](/images/workshop/image45.png)
 
-## 2. Configure the query result location
+**2. Configure the query result location**
 
 Athena needs an Amazon S3 location for query results unless the workgroup uses managed query results.
 
@@ -33,9 +33,9 @@ Athena needs an Amazon S3 location for query results unless the workgroup uses m
 
 4. Choose **Save**. The console should report **Settings successfully updated**.
 
-{{< workshopimage src="images/5-Workshop/image46.png" >}}
+![](/images/workshop/image46.png)
 
-## 3. Test a Spotify data query
+**3. Test a Spotify data query**
 
 Return to **Query Editor** and select the `spotify_analytics` database. Spotify data is organized by batch using the `batch_id` partition column. Because the table uses Partition Projection, specify the exact Batch ID so Athena can locate the data.
 
@@ -50,8 +50,8 @@ LIMIT 10;
 
 After the query succeeds, review the matching rows under **Query results**.
 
-{{< workshopimage src="images/5-Workshop/image47.png" >}}
+![](/images/workshop/image47.png)
 
-## Next step
+**Next step**
 
 Continue to **[5.5.3. Build SQL Queries and KPIs]({{< relref "/5-Workshop/5.5-build-the-analytics-system/5.5.3-build-sql-queries-and-kpis" >}})**.

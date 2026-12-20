@@ -6,11 +6,11 @@ translationKey: "spotify-5-6-3"
 
 {{< workshopstyle >}}
 
-## Overview
+**Overview**
 
 Amazon API Gateway provides endpoints for the React application to communicate with the serverless backend. The project uses an **HTTP API** integrated with AWS Lambda functions for batch management, presigned URL creation, data queries, and analytics reports. A **JWT Authorizer** validates Amazon Cognito tokens before forwarding requests to the Lambda backend.
 
-## 1. Create an HTTP API
+**1. Create an HTTP API**
 
 1. In the AWS Management Console, open **Amazon API Gateway**.
 2. Choose **Create API → HTTP API → Build**.
@@ -21,9 +21,9 @@ Amazon API Gateway provides endpoints for the React application to communicate w
    - **Stage:** `$default`
 4. Review the settings and create the API.
 
-{{< workshopimage src="images/5-Workshop/image83.png" >}}
+![](/images/workshop/image83.png)
 
-## 2. Configure API routes
+**2. Configure API routes**
 
 In `spotify-http-api`, open **Routes** and verify or create routes that match the backend functions. The project routes cover uploads, batch management, reports, and data queries. The reports route is:
 
@@ -33,9 +33,9 @@ In `spotify-http-api`, open **Routes** and verify or create routes that match th
 
 Verify each route's HTTP method and path.
 
-{{< workshopimage src="images/5-Workshop/image84.png" >}}
+![](/images/workshop/image84.png)
 
-## 3. Integrate API Gateway with AWS Lambda
+**3. Integrate API Gateway with AWS Lambda**
 
 Open **Integrations** in `spotify-http-api` and verify the Lambda integration for each route:
 
@@ -45,9 +45,9 @@ Open **Integrations** in `spotify-http-api` and verify the Lambda integration fo
 
 For `GET /reports/{batchId}`, verify the integration targets `spotify-lambda-reports-api`. Check that **Payload format version 2.0** is configured and API Gateway is allowed to invoke the Lambda function.
 
-{{< workshopimage src="images/5-Workshop/image85.png" >}}
+![](/images/workshop/image85.png)
 
-## 4. Configure a JWT Authorizer
+**4. Configure a JWT Authorizer**
 
 The JWT Authorizer validates tokens issued by Amazon Cognito.
 
@@ -62,18 +62,18 @@ The issuer URL has this format: <https://cognito-idp.ap-southeast-2.amazonaws.co
 
 4. Choose **Create**.
 
-{{< workshopimage src="images/5-Workshop/image86.png" >}}
+![](/images/workshop/image86.png)
 
-## 5. Assign the JWT Authorizer to routes
+**5. Assign the JWT Authorizer to routes**
 
 In **Authorization**, select the routes to protect and assign the JWT Authorizer. Save the configuration and verify the authorization status. API Gateway validates the JWT before forwarding a request; the Lambda backend then checks the user's **Admin** or **Analyst** role.
 
 - **Admin:** Can manage data and access reports.
 - **Analyst:** Can view reports for the active batch only.
 
-{{< workshopimage src="images/5-Workshop/image87.png" >}}
+![](/images/workshop/image87.png)
 
-## 6. Configure CORS
+**6. Configure CORS**
 
 CORS allows the browser-based React application hosted on AWS Amplify to call API Gateway.
 
@@ -84,20 +84,20 @@ CORS allows the browser-based React application hosted on AWS Amplify to call AP
    - **Access-Control-Allow-Headers:** Content-Type and Authorization
 3. Choose **Save**.
 
-{{< workshopimage src="images/5-Workshop/image88.png" >}}
+![](/images/workshop/image88.png)
 
-## 7. Check the Invoke URL
+**7. Check the Invoke URL**
 
 1. In API Gateway, choose **Stages → `$default`**.
 2. Copy the API's Invoke URL. It has a format like `https://21u2i4ijb3.execute-api.ap-southeast-2.amazonaws.com/`.
 3. Use this URL in the React application to send requests to the backend.
 
-{{< workshopimage src="images/5-Workshop/image89.png" >}}
+![](/images/workshop/image89.png)
 
-## Result
+**Result**
 
 Amazon API Gateway connects the React frontend to the Lambda backend and protects routes with a JWT Authorizer. The system can authenticate users, enforce Admin/Analyst access, manage data, and serve Spotify analytics through API endpoints.
 
-## Next step
+**Next step**
 
 Continue to **[5.7. Build and Deploy the Website]({{< relref "/5-Workshop/5.7-develop-and-deploy-website" >}})**.

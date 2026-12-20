@@ -8,16 +8,16 @@ pre: " <b> 1.12 </b> "
 
 ## Mục tiêu tuần
 
-**Thời gian:** 14/12/2026 - 18/12/2026
+**Thời gian:** 21/12/2026 - 25/12/2026
 
-Hoàn thiện tích hợp tầng Analytics & AI Insights với các thành phần khác của dự án. Kiểm thử luồng xử lý dữ liệu từ ingestion đến Dashboard. Rà soát bảo mật, khả năng giám sát và chi phí sử dụng dịch vụ AWS. Xây dựng tài liệu Workshop hướng dẫn triển khai hệ thống. Hoàn thiện sản phẩm, tài liệu minh chứng và báo cáo kết quả dự án.
+Hệ thống hóa kiến thức AWS và củng cố kỹ năng chuyên ngành Data Engineering. Tổng hợp kiến thức và kinh nghiệm thực tiễn, đánh giá kết quả thực tập, định hướng phát triển nghề nghiệp và hoàn thành các công việc cần thiết trước khi kết thúc chương trình First Cloud AI Journey (FCAJ).
 
 ## Các công việc thực hiện trong tuần
 
 | Thứ | Nội dung công việc | Ngày bắt đầu | Ngày kết thúc | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | **Tích hợp hệ thống và Dashboard**<br>• Phối hợp với các thành viên để tích hợp tầng Analytics với Ingestion và Application Layer.<br>• Kiểm tra cơ chế kích hoạt phân tích khi dữ liệu sẵn sàng.<br>• Kiểm tra khả năng hiển thị KPI và các Insights trên Dashboard. | 14/12/2026 | 14/12/2026 | [SPOTIFY DATA PLATFORM](<https://main.dbhfjljg5y1dw.amplifyapp.com/>)  |
-| 3 | **Kiểm thử, bảo mật và giám sát hệ thống**<br>• Kiểm thử luồng xử lý dữ liệu End-to-End.<br>• Kiểm tra trường hợp truy vấn Athena thất bại, Lambda gặp lỗi hoặc thông điệp được chuyển vào DLQ.<br>• Rà soát IAM Permissions, CloudWatch Logs và chi phí sử dụng dịch vụ. | 15/12/2026 | 15/12/2026 |  |
-| 4 | **Xây dựng nội dung Workshop**<br>• Xác định mục tiêu, đối tượng và điều kiện thực hiện Workshop.<br>• Hoàn thiện sơ đồ kiến trúc và giải thích luồng xử lý.<br>• Viết hướng dẫn triển khai AWS Glue Data Catalog, Athena và các truy vấn phân tích Spotify. | 16/12/2026 | 16/12/2026 |  |
-| 5 | **Hoàn thiện hướng dẫn triển khai Workshop**<br>• Viết hướng dẫn cấu hình SQS, Lambda Analytics Worker, Amazon Bedrock và S3 Reports.<br>• Bổ sung hình ảnh minh chứng, kết quả truy vấn và các Insights.<br>• Viết hướng dẫn kiểm thử, xử lý lỗi và dọn dẹp tài nguyên AWS. | 17/12/2026 | 17/12/2026 |  |
-| 6 | **Hoàn thiện Workshop và báo cáo dự án**<br>• Rà soát tính chính xác và đầy đủ của tài liệu Workshop.<br>• Thực hiện lại các bước hướng dẫn để kiểm chứng khả năng triển khai.<br>• Hoàn thiện hình ảnh minh chứng, tài liệu tham khảo và sản phẩm bàn giao.<br>• Tổng hợp kết quả và bài học kinh nghiệm. | 18/12/2026 | 18/12/2026 | Tài liệu Workshop, mã nguồn, kết quả kiểm thử |
+| 2 | **Ôn tập và củng cố kiến thức AWS**<br>• Hệ thống hóa kiến thức về các dịch vụ tính toán, lưu trữ, mạng, bảo mật và cơ sở dữ liệu.<br>• Ôn tập nguyên tắc thiết kế kiến trúc Cloud.<br>• Tổng hợp kiến thức quản lý tài nguyên và tối ưu chi phí AWS. | 21/12/2026 | 21/12/2026 | [AWS Documentation](https://docs.aws.amazon.com/)<br>[AWS Architecture](https://aws.amazon.com/architecture/) |
+| 3 | **Củng cố kiến thức chuyên ngành Data Engineering**<br>• Ôn tập kiến thức về Data Lake, ETL và Data Analytics.<br>• Hệ thống hóa kiến thức Amazon S3, Glue, Athena và DynamoDB.<br>• Củng cố kiến thức Event-Driven Architecture và Serverless Architecture. | 22/12/2026 | 22/12/2026 | [AWS Big Data](https://aws.amazon.com/big-data/)<br>[AWS Serverless](https://aws.amazon.com/serverless/) |
+| 4 | **Tổng hợp kiến thức và kinh nghiệm thực tập**<br>• Hệ thống hóa các kiến thức và kỹ năng đạt được trong quá trình thực tập.<br>• Tổng hợp kinh nghiệm thiết kế, triển khai và tích hợp các dịch vụ AWS.<br>• Rút ra bài học kinh nghiệm trong quá trình xây dựng hệ thống Data Engineering trên AWS. | 23/12/2026 | 23/12/2026 | Nhật ký công việc.<br>Báo cáo thực tập cá nhân. |
+| 5 | **Đánh giá năng lực và định hướng nghề nghiệp**<br>• Tự đánh giá kiến thức, kỹ năng chuyên môn và kỹ năng mềm.<br>• Xác định điểm mạnh và những kỹ năng cần cải thiện.<br>• Tham khảo lộ trình học tập và chứng chỉ AWS phù hợp với vị trí Data Engineer.<br>• Xây dựng kế hoạch phát triển bản thân sau kỳ thực tập. | 24/12/2026 | 24/12/2026 | [AWS Certification](https://aws.amazon.com/certification/)<br>[AWS Training](https://aws.amazon.com/training/) |
+| 6 | **Tổng kết và kết thúc kỳ thực tập**<br>• Tổng hợp bài học và kinh nghiệm tích lũy trong chương trình FCAJ.<br>• Sắp xếp, lưu trữ tài liệu, mã nguồn và kết quả thực hành.<br>• Kiểm tra và dọn dẹp tài nguyên AWS không còn sử dụng.<br>• Hoàn tất các thủ tục kết thúc kỳ thực tập. | 25/12/2026 | 25/12/2026 | [Nội quy FCAJ](https://hcm-rules.awsfcaj.com/)<br>[GitHub KẾT QUẢ HỌC TẬP CỦA CÁ NHÂN](https://github.com/dinhtruc15/FCAJ-DinhTruc-Report/) |

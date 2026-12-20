@@ -6,13 +6,13 @@ translationKey: "spotify-5-4-2"
 
 {{< workshopstyle >}}
 
-## Tổng quan
+**Tổng quan**
 
 AWS Lambda ETL là thành phần xử lý dữ liệu chính trong hệ thống. Lambda tiếp nhận thông điệp từ SQS Ingestion Queue, đọc dữ liệu CSV từ S3 Raw, kiểm tra tính hợp lệ, chuẩn hóa dữ liệu và chuyển đổi sang định dạng Parquet.
 
 Sau khi xử lý thành công, dữ liệu được lưu vào S3 Curated và trạng thái tương ứng được cập nhật trong DynamoDB.
 
-## 1. Tạo IAM Role cho Lambda ETL
+**1. Tạo IAM Role cho Lambda ETL**
 
 **Bước 1:** Truy cập AWS Management Console và tìm kiếm **IAM**.
 
@@ -29,8 +29,6 @@ Sau khi xử lý thành công, dữ liệu được lưu vào S3 Curated và tr�
 **Bước 4:** Thêm policy AWSLambdaBasicExecutionRole để Lambda có thể ghi logs vào Amazon CloudWatch.
 
 Bổ sung các quyền cần thiết cho Lambda ETL:
-
-<div class="workshop-table-scroll" tabindex="0">
 
 <table>
 
@@ -105,17 +103,15 @@ Bổ sung các quyền cần thiết cho Lambda ETL:
 </tbody>
 </table>
 
-</div>
-
 **Bước 5:** Đặt tên Role:
 
 - `spotify-lambda-etl-role`
 
 **Bước 6:** Chọn **Create role**.
 
-{{< workshopimage src="images/5-Workshop/image25.png" >}}
+![](/images/workshop/image25.png)
 
-## 2. Tạo Lambda ETL Function
+**2. Tạo Lambda ETL Function**
 
 **Bước 1:** Tìm kiếm và truy cập dịch vụ **AWS Lambda**.
 
@@ -131,11 +127,11 @@ Bổ sung các quyền cần thiết cho Lambda ETL:
 
 **Bước 4:** Chọn **Create function**.
 
-{{< workshopimage src="images/5-Workshop/image26.png" >}}
+![](/images/workshop/image26.png)
 
-{{< workshopimage src="images/5-Workshop/image27.png" >}}
+![](/images/workshop/image27.png)
 
-## 3. Cấu hình tài nguyên Lambda
+**3. Cấu hình tài nguyên Lambda**
 
 **Bước 1:** Mở Lambda Function vừa tạo.
 
@@ -149,9 +145,9 @@ Bổ sung các quyền cần thiết cho Lambda ETL:
 
 **Bước 4:** Chọn **Save**.
 
-{{< workshopimage src="images/5-Workshop/image28.png" >}}
+![](/images/workshop/image28.png)
 
-## 4. Cấu hình thư viện xử lý dữ liệu
+**4. Cấu hình thư viện xử lý dữ liệu**
 
 Lambda ETL cần các thư viện hỗ trợ đọc CSV, chuẩn hóa dữ liệu và ghi dữ liệu Parquet.
 
@@ -169,13 +165,13 @@ Lambda ETL cần các thư viện hỗ trợ đọc CSV, chuẩn hóa dữ liệ
 
 **Bước 4:** Chọn **Add**.
 
-{{< workshopimage src="images/5-Workshop/image29.png" >}}
+![](/images/workshop/image29.png)
 
-{{< workshopimage src="images/5-Workshop/image30.png" >}}
+![](/images/workshop/image30.png)
 
-{{< workshopimage src="images/5-Workshop/image31.png" >}}
+![](/images/workshop/image31.png)
 
-## 5. Cấu hình biến môi trường
+**5. Cấu hình biến môi trường**
 
 Biến môi trường giúp Lambda truy cập các tài nguyên AWS mà không cần khai báo cố định tên tài nguyên trong mã nguồn.
 
@@ -183,11 +179,11 @@ Biến môi trường giúp Lambda truy cập các tài nguyên AWS mà không c
 
 **Bước 2:** Thêm các biến môi trường tương ứng với mã nguồn ETL.
 
-{{< workshopimage src="images/5-Workshop/image32.png" >}}
+![](/images/workshop/image32.png)
 
 **Bước 3:** Chọn **Save**.
 
-## 6. Triển khai mã nguồn Lambda ETL
+**6. Triển khai mã nguồn Lambda ETL**
 
 **Bước 1:** Tại Lambda Function, chọn tab **Code**.
 
@@ -209,9 +205,9 @@ Nếu xảy ra lỗi, Lambda ghi thông tin vào CloudWatch Logs và xử lý th
 
 **Bước 4:** Chọn **Deploy** để triển khai mã nguồn.
 
-{{< workshopimage src="images/5-Workshop/image33.png" >}}
+![](/images/workshop/image33.png)
 
-## 7. Kết nối Lambda ETL với SQS Ingestion Queue
+**7. Kết nối Lambda ETL với SQS Ingestion Queue**
 
 **Bước 1:** Tại trang Lambda ETL, chọn **Add trigger**.
 
@@ -226,12 +222,12 @@ Nếu xảy ra lỗi, Lambda ghi thông tin vào CloudWatch Logs và xử lý th
 
 **Bước 4:** Chọn **Add**. Kiểm tra trạng thái Trigger đã chuyển thành **Enabled**.
 
-{{< workshopimage src="images/5-Workshop/image34.png" >}}
+![](/images/workshop/image34.png)
 
-## Kết quả
+**Kết quả**
 
 Lambda ETL đã được triển khai và kết nối với SQS Ingestion Queue, sẵn sàng tiếp nhận thông điệp để xử lý dữ liệu Spotify.
 
-## Bước tiếp theo
+**Bước tiếp theo**
 
 Tiếp tục thực hiện **[5.4.3. Kiểm tra và kích hoạt phân tích]({{< relref "/5-Workshop/5.4-data-ingestion-and-processing/5.4.3-check-status-and-trigger-analytics" >}})**.

@@ -6,13 +6,13 @@ translationKey: "spotify-5-5-4"
 
 {{< workshopstyle >}}
 
-## Tổng quan
+**Tổng quan**
 
 AWS Lambda Analytics Worker đảm nhiệm việc tự động hóa quá trình phân tích dữ liệu Spotify.
 
 Khi nhận được thông điệp từ SQS Analytics Queue, Lambda Analytics Worker thực hiện truy vấn Amazon Athena, tổng hợp kết quả và lưu báo cáo JSON vào S3 Reports. Đồng thời, hệ thống cập nhật trạng thái phân tích trong DynamoDB.
 
-## 1. Tạo IAM Role cho Analytics Worker
+**1. Tạo IAM Role cho Analytics Worker**
 
 **Bước 1:** Truy cập **IAM → Roles → Create role**.
 
@@ -32,11 +32,11 @@ Khi nhận được thông điệp từ SQS Analytics Queue, Lambda Analytics Wo
 
 **Bước 6:** Chọn **Create role**.
 
-{{< workshopimage src="images/5-Workshop/image57.png" >}}
+![](/images/workshop/image57.png)
 
-{{< workshopimage src="images/5-Workshop/image58.png" >}}
+![](/images/workshop/image58.png)
 
-## 2. Tạo Lambda Analytics Worker
+**2. Tạo Lambda Analytics Worker**
 
 **Bước 1:** Truy cập AWS Lambda Console.
 
@@ -52,9 +52,9 @@ Khi nhận được thông điệp từ SQS Analytics Queue, Lambda Analytics Wo
 
 **Bước 4:** Chọn **Create function**.
 
-{{< workshopimage src="images/5-Workshop/image59.png" >}}
+![](/images/workshop/image59.png)
 
-## 3. Cấu hình Lambda
+**3. Cấu hình Lambda**
 
 **Bước 1:** Chọn **Configuration → General configuration → Edit**.
 
@@ -66,9 +66,9 @@ Khi nhận được thông điệp từ SQS Analytics Queue, Lambda Analytics Wo
 
 **Bước 3:** Chọn **Save**.
 
-{{< workshopimage src="images/5-Workshop/image60.png" >}}
+![](/images/workshop/image60.png)
 
-## 4. Cấu hình biến môi trường
+**4. Cấu hình biến môi trường**
 
 Truy cập **Configuration → Environment variables → Edit**.
 
@@ -78,9 +78,9 @@ Truy cập **Configuration → Environment variables → Edit**.
 - **REPORTS_BUCKET**: `spotify-analytics-reports`
 - **STATUS_TABLE**: `spotify-dataset-status`
 
-{{< workshopimage src="images/5-Workshop/image61.png" >}}
+![](/images/workshop/image61.png)
 
-## 5. Triển khai mã nguồn Analytics Worker
+**5. Triển khai mã nguồn Analytics Worker**
 
 **Bước 1:** Mở tab **Code** của Lambda Function.
 
@@ -88,9 +88,9 @@ Truy cập **Configuration → Environment variables → Edit**.
 
 **Bước 3:** Kiểm tra Lambda Handler và chọn **Deploy**.
 
-{{< workshopimage src="images/5-Workshop/image62.png" >}}
+![](/images/workshop/image62.png)
 
-## 6. Kết nối SQS Analytics Queue
+**6. Kết nối SQS Analytics Queue**
 
 **Bước 1:** Tại Lambda Analytics Worker, chọn **Add trigger**.
 
@@ -105,9 +105,9 @@ Truy cập **Configuration → Environment variables → Edit**.
 
 **Bước 4:** Chọn **Add**.
 
-{{< workshopimage src="images/5-Workshop/image63.png" >}}
+![](/images/workshop/image63.png)
 
-## 7. Kiểm tra quá trình phân tích
+**7. Kiểm tra quá trình phân tích**
 
 **Bước 1:** Gửi yêu cầu phân tích bằng quy trình batch đã triển khai tại mục 5.4 hoặc thực hiện kiểm thử với thông điệp đúng schema.
 
@@ -125,9 +125,9 @@ Truy cập **Configuration → Environment variables → Edit**.
 
 - Cập nhật trạng thái phân tích.
 
-{{< workshopimage src="images/5-Workshop/image64.png" >}}
+![](/images/workshop/image64.png)
 
-## 8. Kiểm tra báo cáo trong S3 Reports
+**8. Kiểm tra báo cáo trong S3 Reports**
 
 **Bước 1:** Truy cập Amazon S3 Console.
 
@@ -135,14 +135,14 @@ Truy cập **Configuration → Environment variables → Edit**.
 
 **Bước 3:** Kiểm tra tệp JSON được tạo sau khi phân tích thành công.
 
-{{< workshopimage src="images/5-Workshop/image65.png" >}}
+![](/images/workshop/image65.png)
 
-## Kết quả
+**Kết quả**
 
 Sau khi hoàn thành, hệ thống có thể tự động tiếp nhận yêu cầu phân tích từ SQS, thực hiện truy vấn Athena và lưu báo cáo JSON vào S3 Reports.
 
 Dữ liệu báo cáo sẽ được cung cấp cho ứng dụng Spotify Analytics Dashboard thông qua Backend API ở các phần tiếp theo.
 
-## Bước tiếp theo
+**Bước tiếp theo**
 
 Tiếp tục thực hiện **[5.6. Xây dựng Backend và phân quyền]({{< relref "/5-Workshop/5.6-build-the-serverless-backend" >}})**.

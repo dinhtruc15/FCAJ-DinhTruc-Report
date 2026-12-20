@@ -6,13 +6,13 @@ translationKey: "spotify-5-7-1"
 
 {{< workshopstyle >}}
 
-## Tổng quan
+**Tổng quan**
 
 React Dashboard là giao diện chính của hệ thống Spotify Analytics, cho phép người dùng đăng nhập, quản lý dữ liệu và xem kết quả phân tích dưới dạng biểu đồ.
 
 Ứng dụng kết nối với Amazon Cognito để xác thực, sử dụng API Gateway để gửi yêu cầu đến Lambda Backend và hiển thị báo cáo JSON được tạo từ Amazon Athena.
 
-## 1. Khởi tạo dự án React
+**1. Khởi tạo dự án React**
 
 **Bước 1:** Tạo hoặc mở thư mục dự án Website Spotify Analytics.
 
@@ -20,9 +20,9 @@ React Dashboard là giao diện chính của hệ thống Spotify Analytics, cho
 
 **Bước 3:** Cài đặt các thư viện phục vụ xây dựng giao diện, gọi API và hiển thị biểu đồ, bao gồm React, Chart.js và các thư viện liên quan.
 
-{{< workshopimage src="images/5-Workshop/image90.png" >}}
+![](/images/workshop/image90.png)
 
-## 2. Xây dựng giao diện Website
+**2. Xây dựng giao diện Website**
 
 Ứng dụng React được xây dựng nhằm cung cấp các chức năng chính cho người dùng.
 
@@ -40,9 +40,9 @@ React Dashboard là giao diện chính của hệ thống Spotify Analytics, cho
 
 **Bước 4:** Kiểm tra khả năng hiển thị dữ liệu trên trình duyệt.
 
-{{< workshopimage src="images/5-Workshop/image91.png" >}}
+![](/images/workshop/image91.png)
 
-## 3. Tích hợp Amazon Cognito
+**3. Tích hợp Amazon Cognito**
 
 Amazon Cognito được sử dụng để xác thực người dùng trước khi cho phép truy cập các chức năng của Website.
 
@@ -62,13 +62,13 @@ Amazon Cognito được sử dụng để xác thực người dùng trước kh
 
 Việc giới hạn giao diện theo vai trò giúp người dùng thao tác thuận tiện hơn. Quyền truy cập thực tế vẫn được kiểm tra tại Lambda Backend.
 
-{{< workshopimage src="images/5-Workshop/image92.png" >}}
+![](/images/workshop/image92.png)
 
-## 5. Tích hợp chức năng Upload dữ liệu
+**5. Tích hợp chức năng Upload dữ liệu**
 
 Chức năng Upload cho phép Admin tải các tệp CSV Spotify vào hệ thống thông qua Presigned URL.
 
-## Quy trình thực hiện:
+**Quy trình thực hiện:**
 
 1.  Admin chọn tệp CSV trên giao diện Website.
 
@@ -80,9 +80,9 @@ Chức năng Upload cho phép Admin tải các tệp CSV Spotify vào hệ thố
 
 5.  Hệ thống tiếp nhận dữ liệu và kích hoạt quy trình xử lý ETL thông qua SQS.
 
-{{< workshopimage src="images/5-Workshop/image93.png" >}}
+![](/images/workshop/image93.png)
 
-## 6. Hiển thị báo cáo phân tích Spotify
+**6. Hiển thị báo cáo phân tích Spotify**
 
 Sau khi quá trình ETL và Analytics Worker hoàn thành, báo cáo JSON được lưu trong S3 Reports.
 
@@ -90,7 +90,7 @@ React Dashboard truy xuất báo cáo thông qua API Gateway với Route: GET /r
 
 Route này được tích hợp với Lambda Function spotify-lambda-reports-api.
 
-## Quy trình thực hiện:
+**Quy trình thực hiện:**
 
 1.  React gửi yêu cầu lấy báo cáo theo Batch ID.
 
@@ -108,14 +108,14 @@ Các chỉ số phân tích đã được kiểm thử thành công bao gồm:
 
 Ngoài ra, dữ liệu Top Artists có thể được sử dụng để hiển thị danh sách nghệ sĩ nổi bật trên Dashboard.
 
-{{< workshopimage src="images/5-Workshop/image94.png" >}}
+![](/images/workshop/image94.png)
 
-## Kết quả
+**Kết quả**
 
 React Dashboard được xây dựng để cung cấp giao diện tương tác với hệ thống Spotify Analytics. Website hỗ trợ xác thực người dùng, kết nối API Gateway, tải dữ liệu CSV và hiển thị kết quả phân tích dưới dạng KPI và biểu đồ.
 
 Tiếp theo, mã nguồn Website sẽ được đưa lên GitHub và triển khai bằng AWS Amplify Hosting.
 
-## Bước tiếp theo
+**Bước tiếp theo**
 
 Tiếp tục thực hiện **[5.7.2. Triển khai với GitHub và Amplify]({{< relref "/5-Workshop/5.7-develop-and-deploy-website/5.7.2-connect-github-and-deploy-amplify" >}})**.

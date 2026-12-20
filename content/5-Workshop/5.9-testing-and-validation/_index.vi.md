@@ -6,13 +6,13 @@ translationKey: "spotify-5-9"
 
 {{< workshopstyle >}}
 
-## Tổng quan
+**Tổng quan**
 
 Sau khi hoàn thành quá trình triển khai và trình diễn hệ thống **Spotify Event-Driven Serverless Data Analytics & Insights on AWS**, chúng ta tiến hành kiểm thử và giám sát hoạt động của các dịch vụ AWS nhằm đánh giá khả năng xử lý dữ liệu, độ ổn định và cơ chế kiểm soát truy cập.
 
 Quá trình kiểm thử tập trung vào Amazon CloudWatch Logs, CloudWatch Metrics, Amazon SQS, Dead-Letter Queue (DLQ), API Gateway, AWS Lambda và AWS Budgets.
 
-## 1. Kiểm tra AWS Lambda bằng CloudWatch Logs
+**1. Kiểm tra AWS Lambda bằng CloudWatch Logs**
 
 Amazon CloudWatch Logs được sử dụng để theo dõi quá trình thực thi, ghi nhận lỗi và kiểm tra hoạt động của các Lambda Functions.
 
@@ -41,9 +41,9 @@ Amazon CloudWatch Logs được sử dụng để theo dõi quá trình thực t
 - **Max Memory Used**: Bộ nhớ tối đa sử dụng
 - **Error Messages**: Phát hiện lỗi phát sinh
 
-{{< workshopimage src="images/5-Workshop/image119.png" >}}
+![](/images/workshop/image119.png)
 
-## 2. Theo dõi CloudWatch Metrics
+**2. Theo dõi CloudWatch Metrics**
 
 CloudWatch Metrics hỗ trợ theo dõi hiệu suất và tình trạng hoạt động của AWS Lambda.
 
@@ -61,9 +61,9 @@ CloudWatch Metrics hỗ trợ theo dõi hiệu suất và tình trạng hoạt �
 - **Throttles**: Số yêu cầu bị giới hạn
 - **Concurrent Executions**: Số lần thực thi đồng thời
 
-{{< workshopimage src="images/5-Workshop/image120.png" >}}
+![](/images/workshop/image120.png)
 
-## 3. Giám sát Amazon SQS và Dead-Letter Queue
+**3. Giám sát Amazon SQS và Dead-Letter Queue**
 
 Amazon SQS được sử dụng để tiếp nhận và phân phối thông điệp giữa các thành phần xử lý dữ liệu trong hệ thống.
 
@@ -79,7 +79,7 @@ Amazon SQS được sử dụng để tiếp nhận và phân phối thông đi�
 - **ApproximateNumberOfMessagesVisible**: Số thông điệp đang chờ xử lý
 - **ApproximateAgeOfOldestMessage**: Thời gian chờ của thông điệp lâu nhất
 
-{{< workshopimage src="images/5-Workshop/image121.png" >}}
+![](/images/workshop/image121.png)
 
 **Bước 4:** Kiểm tra hai Dead-Letter Queue:
 
@@ -89,9 +89,9 @@ Amazon SQS được sử dụng để tiếp nhận và phân phối thông đi�
 
 **Bước 5:** Kiểm tra số lượng thông điệp trong DLQ để phát hiện các yêu cầu xử lý thất bại sau số lần thử lại được cấu hình.
 
-{{< workshopimage src="images/5-Workshop/image122.png" >}}
+![](/images/workshop/image122.png)
 
-## 4. Kiểm tra CloudWatch Alarms và Amazon SNS
+**4. Kiểm tra CloudWatch Alarms và Amazon SNS**
 
 Amazon CloudWatch Alarms hỗ trợ theo dõi các chỉ số vận hành và phát cảnh báo khi vượt ngưỡng cấu hình. Amazon SNS có thể được sử dụng để gửi thông báo đến người quản trị.
 
@@ -105,13 +105,13 @@ Amazon CloudWatch Alarms hỗ trợ theo dõi các chỉ số vận hành và ph
 - **ALARM**: Điều kiện cảnh báo đã được kích hoạt
 - **INSUFFICIENT_DATA**: Chưa đủ dữ liệu để đánh giá
 
-{{< workshopimage src="images/5-Workshop/image123.png" >}}
+![](/images/workshop/image123.png)
 
 **Bước 5:** Truy cập **Amazon SNS → Topics → Subscriptions** để kiểm tra Topic và Subscription nhận thông báo email.
 
-{{< workshopimage src="images/5-Workshop/image124.png" >}}
+![](/images/workshop/image124.png)
 
-## 5. Kiểm thử API và phân quyền người dùng
+**5. Kiểm thử API và phân quyền người dùng**
 
 Hệ thống sử dụng Amazon Cognito, API Gateway và AWS Lambda để xác thực người dùng và kiểm soát quyền truy cập theo vai trò.
 
@@ -130,7 +130,7 @@ Kết quả đã ghi nhận:
 - **Total Tracks**: 438.938
 - **Total Albums**: 78.172
 
-{{< workshopimage src="images/5-Workshop/image125.png" >}}
+![](/images/workshop/image125.png)
 
 **Bước 4:** Thực hiện kiểm thử với Test Event mô phỏng Analyst truy cập một batch không được phép.
 
@@ -147,9 +147,9 @@ Kết quả đã ghi nhận HTTP 403 Forbidden:
 }
 ```
 
-{{< workshopimage src="images/5-Workshop/image126.png" >}}
+![](/images/workshop/image126.png)
 
-## 6. Kiểm tra AWS Budgets và chi phí
+**6. Kiểm tra AWS Budgets và chi phí**
 
 AWS Budgets được sử dụng để theo dõi ngân sách và hỗ trợ kiểm soát chi phí triển khai hệ thống trong quá trình thực hiện Workshop.
 
@@ -169,16 +169,16 @@ AWS Budgets được sử dụng để theo dõi ngân sách và hỗ trợ ki�
 
 **Bước 5:** Kiểm tra trạng thái xác minh email để bảo đảm thông báo ngân sách có thể được gửi đến người quản trị.
 
-{{< workshopimage src="images/5-Workshop/image127.png" >}}
+![](/images/workshop/image127.png)
 
 *Lưu ý: AWS Budgets hỗ trợ theo dõi và cảnh báo chi phí, không tự động ngăn hệ thống phát sinh chi phí vượt ngân sách.*
 
-## Kết quả
+**Kết quả**
 
 Quá trình kiểm thử đã ghi nhận Lambda Reports API trả về HTTP 200 với báo cáo phân tích Spotify và HTTP 403 khi Analyst truy cập batch không được phép.
 
 Amazon CloudWatch, Amazon SQS và AWS Budgets cung cấp các công cụ để theo dõi hoạt động, phát hiện lỗi và kiểm soát chi phí. Các chỉ số, nhật ký và cảnh báo được sử dụng làm cơ sở đánh giá tình trạng vận hành của hệ thống.
 
-## Bước tiếp theo
+**Bước tiếp theo**
 
 Tiếp tục thực hiện **[5.10. Dọn dẹp tài nguyên]({{< relref "/5-Workshop/5.10-clean-up-aws-resources" >}})**.

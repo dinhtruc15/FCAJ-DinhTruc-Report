@@ -6,13 +6,13 @@ translationKey: "spotify-5-7-2"
 
 {{< workshopstyle >}}
 
-## Tổng quan
+**Tổng quan**
 
 AWS Amplify Hosting được sử dụng để triển khai ứng dụng React Spotify Analytics lên môi trường Web.
 
 Thông qua việc kết nối với GitHub, Amplify có thể tự động lấy mã nguồn, thực hiện quá trình Build và triển khai Website khi có thay đổi trên nhánh được cấu hình.
 
-## 1. Đưa mã nguồn React lên GitHub
+**1. Đưa mã nguồn React lên GitHub**
 
 **Bước 1:** Truy cập GitHub và tạo Repository để lưu trữ mã nguồn Spotify Analytics.
 
@@ -20,9 +20,9 @@ Thông qua việc kết nối với GitHub, Amplify có thể tự động lấy
 
 **Bước 3:** Xác nhận mã nguồn đã được cập nhật lên nhánh main.
 
-{{< workshopimage src="images/5-Workshop/image95.png" >}}
+![](/images/workshop/image95.png)
 
-## 2. Tạo ứng dụng trên AWS Amplify
+**2. Tạo ứng dụng trên AWS Amplify**
 
 **Bước 1:** Truy cập **AWS Management Console → AWS Amplify**.
 
@@ -36,9 +36,9 @@ Thông qua việc kết nối với GitHub, Amplify có thể tự động lấy
 
 **Bước 6:** Chọn nhánh triển khai main.
 
-{{< workshopimage src="images/5-Workshop/image96.png" >}}
+![](/images/workshop/image96.png)
 
-## 3. Cấu hình ứng dụng Amplify
+**3. Cấu hình ứng dụng Amplify**
 
 **Bước 1:** Kiểm tra thông tin ứng dụng.
 
@@ -50,19 +50,19 @@ Thông qua việc kết nối với GitHub, Amplify có thể tự động lấy
 
 **Bước 2:** Kiểm tra Build Settings được Amplify phát hiện từ mã nguồn.
 
-{{< workshopimage src="images/5-Workshop/image97.png" >}}
+![](/images/workshop/image97.png)
 
-{{< workshopimage src="images/5-Workshop/image98.png" >}}
+![](/images/workshop/image98.png)
 
 **Bước 3:** Xác nhận thư mục Output phù hợp với công cụ Build được sử dụng trong dự án.
 
-{{< workshopimage src="images/5-Workshop/image99.png" >}}
+![](/images/workshop/image99.png)
 
-{{< workshopimage src="images/5-Workshop/image100.png" >}}
+![](/images/workshop/image100.png)
 
 **Bước 4:** Lưu cấu hình và tiếp tục triển khai.
 
-## 4. Cấu hình Environment Variables
+**4. Cấu hình Environment Variables**
 
 Các thông tin cấu hình Frontend có thể được quản lý thông qua Environment Variables của AWS Amplify.
 
@@ -79,9 +79,9 @@ Các thông tin cấu hình Frontend có thể được quản lý thông qua En
 
 **Bước 4:** Lưu cấu hình. Nếu thay đổi biến được sử dụng trong quá trình Build, thực hiện triển khai lại để Website nhận giá trị mới.
 
-{{< workshopimage src="images/5-Workshop/image101.png" >}}
+![](/images/workshop/image101.png)
 
-## 5. Build và triển khai Website
+**5. Build và triển khai Website**
 
 **Bước 1:** Trong AWS Amplify, mở nhánh main.
 
@@ -91,7 +91,7 @@ Các thông tin cấu hình Frontend có thể được quản lý thông qua En
 
 **Bước 4:** Xác nhận trạng thái triển khai thành công trước khi truy cập Website.
 
-## 6. Truy cập Website đã triển khai
+**6. Truy cập Website đã triển khai**
 
 Sau khi triển khai thành công, AWS Amplify cung cấp một Domain mặc định để truy cập Website bằng trình duyệt.
 
@@ -103,13 +103,13 @@ Sau khi triển khai thành công, AWS Amplify cung cấp một Domain mặc đ�
 
 **Bước 4:** Đăng nhập và kiểm tra khả năng truy cập các chức năng Dashboard.
 
-{{< workshopimage src="images/5-Workshop/image102.png" >}}
+![](/images/workshop/image102.png)
 
-{{< workshopimage src="images/5-Workshop/image103.png" >}}
+![](/images/workshop/image103.png)
 
-{{< workshopimage src="images/5-Workshop/image104.png" >}}
+![](/images/workshop/image104.png)
 
-## 7. Kiểm tra tự động triển khai từ GitHub
+**7. Kiểm tra tự động triển khai từ GitHub**
 
 Sau khi kết nối GitHub với Amplify, các thay đổi được đẩy lên nhánh main có thể kích hoạt quá trình triển khai mới khi Automatic Build được bật.
 
@@ -121,14 +121,14 @@ Sau khi kết nối GitHub với Amplify, các thay đổi được đẩy lên 
 
 **Bước 4:** Kiểm tra phiên bản Website sau khi quá trình Deploy hoàn tất.
 
-{{< workshopimage src="images/5-Workshop/image105.png" >}}
+![](/images/workshop/image105.png)
 
-## Kết quả
+**Kết quả**
 
 Website Spotify Analytics được triển khai bằng AWS Amplify Hosting và kết nối với Repository GitHub.
 
 Giải pháp hỗ trợ cập nhật phiên bản Website thông qua GitHub, đồng thời cung cấp giao diện để người dùng truy cập các chức năng xác thực, quản lý dữ liệu và xem báo cáo phân tích Spotify.
 
-## Bước tiếp theo
+**Bước tiếp theo**
 
 Tiếp tục thực hiện **[5.8. Hướng dẫn sử dụng Website]({{< relref "/5-Workshop/5.8-user-guide-and-demonstration" >}})**.

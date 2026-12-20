@@ -6,7 +6,7 @@ translationKey: "spotify-5-6"
 
 {{< workshopstyle >}}
 
-## Tổng quan
+**Tổng quan**
 
 Trong phần này, chúng ta sẽ xây dựng hệ thống Backend Serverless cho dự án **Spotify Event-Driven Serverless Data Analytics & Insights on AWS** bằng Amazon Cognito, AWS Lambda và Amazon API Gateway.
 
@@ -18,7 +18,7 @@ Người dùng được chia thành hai vai trò chính:
 
 - **Analyst:** Truy cập Dashboard và xem báo cáo phân tích của batch được cấp quyền.
 
-## Các thành phần chính
+**Các thành phần chính**
 
 - **Amazon Cognito**: Xác thực người dùng và quản lý nhóm Admin/Analyst.
 - **AWS Lambda API (`spotify-lambda-api`)**: Quản lý batch và tạo Presigned URL để tải dữ liệu CSV lên S3 Raw.
@@ -31,12 +31,13 @@ Người dùng được chia thành hai vai trò chính:
 - **AWS IAM**: Cấp quyền cho Lambda truy cập các tài nguyên AWS cần thiết.
 - **Amazon CloudWatch**: Ghi nhật ký và theo dõi hoạt động của Backend.
 
-## Nội dung
+
+**Nội dung**
 
 - [5.6.1. Cấu hình Amazon Cognito]({{< relref "/5-Workshop/5.6-build-the-serverless-backend/5.6.1-configure-amazon-cognito" >}})
 - [5.6.2. Triển khai Lambda API]({{< relref "/5-Workshop/5.6-build-the-serverless-backend/5.6.2-deploy-lambda-api" >}})
 - [5.6.3. Cấu hình API Gateway]({{< relref "/5-Workshop/5.6-build-the-serverless-backend/5.6.3-configure-api-gateway" >}})
 
-## Bước tiếp theo
+**Bước tiếp theo**
 
 Tiếp tục thực hiện **[5.6.1. Cấu hình Amazon Cognito]({{< relref "/5-Workshop/5.6-build-the-serverless-backend/5.6.1-configure-amazon-cognito" >}})**.

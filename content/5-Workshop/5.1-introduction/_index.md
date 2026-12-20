@@ -8,7 +8,7 @@ translationKey: "spotify-5-1"
 
 The **Spotify Event-Driven Serverless Data Analytics & Insights on AWS** workshop guides you through building a serverless, event-driven system on AWS to process and analyze Spotify data. The system accepts CSV uploads, processes them automatically, supports data lookup, and displays results on a website.
 
-## Main components
+**Main components**
 
 - **Frontend:** React and Chart.js, hosted on AWS Amplify.
 - **Authentication:** Amazon Cognito authenticates users and supports Admin/Analyst roles.
@@ -18,13 +18,13 @@ The **Spotify Event-Driven Serverless Data Analytics & Insights on AWS** worksho
 - **Analytics:** AWS Glue Data Catalog and Amazon Athena analyze the data.
 - **Monitoring:** Amazon CloudWatch, Amazon SNS, and AWS Budgets support monitoring, alerts, and cost tracking.
 
-## Architecture
+**Architecture**
 
 The system uses a serverless, event-driven architecture. Data is uploaded to Amazon S3, processed automatically through SQS and Lambda, analyzed with Athena, and displayed on a React dashboard.
 
-{{< workshopimage src="images/5-Workshop/image1.png" >}}
+![](/images/workshop/image1.png)
 
-## Workshop flow
+**Workshop flow**
 
 1. **Prerequisites:** Prepare an AWS account, the data, and a development environment.
 2. **Configure Amazon S3:** Create the storage buckets.
@@ -36,7 +36,7 @@ The system uses a serverless, event-driven architecture. Data is uploaded to Ama
 8. **Test and monitor:** Review logs, metrics, alerts, and access controls.
 9. **Clean up AWS resources:** Review and remove resources that are no longer needed.
 
-## What you will learn
+**What you will learn**
 
 - Design a serverless, event-driven architecture on AWS.
 - Build a data processing pipeline with Amazon S3, SQS, Lambda, and DynamoDB.
@@ -46,7 +46,7 @@ The system uses a serverless, event-driven architecture. Data is uploaded to Ama
 - Deploy a website through GitHub and AWS Amplify.
 - Test, monitor, and track costs with CloudWatch and AWS Budgets.
 
-## Estimated deployment cost
+**Estimated deployment cost**
 
 The project is designed for a hands-on environment with a target budget of **USD 200**. Amazon S3, AWS Lambda, API Gateway, Amazon Athena, AWS Glue, Amazon Cognito, AWS Amplify, and Amazon CloudWatch may incur charges.
 
@@ -60,7 +60,7 @@ To help control costs:
 
 **Note:** The AWS Budget is set to USD 200 per month. It is a monitoring and alert threshold, not an automatic spending limit.
 
-## Key features
+**Key features**
 
 - Upload Spotify CSV data to Amazon S3.
 - Validate, normalize, and process data automatically.
@@ -70,8 +70,8 @@ To help control costs:
 - Look up data through serverless APIs.
 - Monitor system activity and processing status.
 
-{{< workshopimage src="images/5-Workshop/image2.png" >}}
+![](/images/workshop/image2.png)
 
-## Next step
+**Next step**
 
 Continue to **[5.2. Prerequisites]({{< relref "/5-Workshop/5.2-prerequisites" >}})**.

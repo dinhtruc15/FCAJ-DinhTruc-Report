@@ -6,13 +6,13 @@ translationKey: "spotify-5-5-2"
 
 {{< workshopstyle >}}
 
-## Tổng quan
+**Tổng quan**
 
 Amazon Athena là dịch vụ truy vấn dữ liệu Serverless, cho phép sử dụng SQL để phân tích dữ liệu lưu trữ trong Amazon S3 mà không cần triển khai hoặc quản lý máy chủ cơ sở dữ liệu.
 
 Trong dự án, Athena truy vấn các bảng Spotify thông qua AWS Glue Data Catalog và đọc dữ liệu Parquet từ S3 Curated.
 
-## 1. Truy cập Amazon Athena
+**1. Truy cập Amazon Athena**
 
 **Bước 1:** Tại AWS Management Console, tìm kiếm **Athena**.
 
@@ -26,9 +26,9 @@ Trong dự án, Athena truy vấn các bảng Spotify thông qua AWS Glue Data C
 
 - Workgroup: Workgroup sử dụng trong dự án, ví dụ primary.
 
-{{< workshopimage src="images/5-Workshop/image45.png" >}}
+![](/images/workshop/image45.png)
 
-## 2. Cấu hình vị trí lưu kết quả truy vấn
+**2. Cấu hình vị trí lưu kết quả truy vấn**
 
 Athena cần có vị trí lưu kết quả truy vấn trên Amazon S3, trừ khi Workgroup sử dụng tính năng managed query results.
 
@@ -44,9 +44,9 @@ s3://spotify-analytics-reports/athena-results/
 
 Sau khi lưu, hệ thống hiển thị thông báo **Settings successfully updated**, xác nhận vị trí lưu kết quả truy vấn đã được thiết lập thành công.
 
-{{< workshopimage src="images/5-Workshop/image46.png" >}}
+![](/images/workshop/image46.png)
 
-## 3. Kiểm tra truy vấn dữ liệu Spotify
+**3. Kiểm tra truy vấn dữ liệu Spotify**
 
 Sau khi cấu hình, quay lại **Query Editor** và chọn Database spotify_analytics.
 
@@ -63,8 +63,8 @@ LIMIT 10;
 
 Sau khi truy vấn thành công, Athena hiển thị dữ liệu tương ứng trong phần **Query results**.
 
-{{< workshopimage src="images/5-Workshop/image47.png" >}}
+![](/images/workshop/image47.png)
 
-## Bước tiếp theo
+**Bước tiếp theo**
 
 Tiếp tục thực hiện **[5.5.3. Truy vấn dữ liệu Spotify]({{< relref "/5-Workshop/5.5-build-the-analytics-system/5.5.3-build-sql-queries-and-kpis" >}})**.

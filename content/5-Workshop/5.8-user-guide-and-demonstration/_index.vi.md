@@ -6,7 +6,7 @@ translationKey: "spotify-5-8"
 
 {{< workshopstyle >}}
 
-## Tổng quan
+**Tổng quan**
 
 Sau khi hoàn thành quá trình triển khai, chúng ta tiến hành sử dụng và trình diễn Website Spotify Event-Driven Serverless Data Analytics & Insights on AWS.
 
@@ -14,7 +14,7 @@ Website cho phép người dùng đăng nhập, tải dữ liệu Spotify, theo 
 
 Quá trình thực hiện gồm các bước sau:
 
-## 1. Truy cập Website và đăng nhập
+**1. Truy cập Website và đăng nhập**
 
 **Bước 1:** Mở trình duyệt Web và truy cập Website Spotify Analytics được triển khai trên AWS Amplify.
 
@@ -30,13 +30,13 @@ Hệ thống hỗ trợ hai nhóm người dùng:
 
 - **Analyst:** Tra cứu và xem báo cáo thuộc Active Batch.
 
-{{< workshopimage src="images/5-Workshop/image106.png" >}}
+![](/images/workshop/image106.png)
 
-{{< workshopimage src="images/5-Workshop/image107.png" >}}
+![](/images/workshop/image107.png)
 
-{{< workshopimage src="images/5-Workshop/image108.png" >}}
+![](/images/workshop/image108.png)
 
-## 2. Upload dữ liệu Spotify
+**2. Upload dữ liệu Spotify**
 
 Sau khi đăng nhập bằng tài khoản Admin, người dùng có thể tải các tệp CSV lên hệ thống để thực hiện phân tích.
 
@@ -50,9 +50,9 @@ Sau khi đăng nhập bằng tài khoản Admin, người dùng có thể tải 
 
 Dữ liệu được tải trực tiếp lên Amazon S3 Raw thông qua Presigned URL do Lambda API cung cấp. Sau đó, hệ thống tự động tiếp nhận và xử lý dữ liệu.
 
-{{< workshopimage src="images/5-Workshop/image109.png" >}}
+![](/images/workshop/image109.png)
 
-## 3. Theo dõi trạng thái xử lý dữ liệu
+**3. Theo dõi trạng thái xử lý dữ liệu**
 
 Sau khi Upload, hệ thống bắt đầu thực hiện quy trình xử lý dữ liệu theo kiến trúc Event-Driven.
 
@@ -66,11 +66,11 @@ Sau khi Upload, hệ thống bắt đầu thực hiện quy trình xử lý dữ
 
 Trong quá trình xử lý, Lambda ETL chuẩn hóa dữ liệu CSV thành Parquet. Sau đó, Analytics Worker sử dụng Amazon Athena để tạo báo cáo phân tích và lưu kết quả vào S3 Reports.
 
-{{< workshopimage src="images/5-Workshop/image110.png" >}}
+![](/images/workshop/image110.png)
 
-{{< workshopimage src="images/5-Workshop/image111.png" >}}
+![](/images/workshop/image111.png)
 
-## 4. Tra cứu dữ liệu Spotify
+**4. Tra cứu dữ liệu Spotify**
 
 Website cung cấp chức năng tra cứu để người dùng tìm kiếm và xem thông tin dữ liệu Spotify thông qua giao diện Web.
 
@@ -82,13 +82,13 @@ Website cung cấp chức năng tra cứu để người dùng tìm kiếm và x
 
 **Bước 4:** Kiểm tra danh sách kết quả được trả về.
 
-{{< workshopimage src="images/5-Workshop/image112.png" >}}
+![](/images/workshop/image112.png)
 
-{{< workshopimage src="images/5-Workshop/image113.png" >}}
+![](/images/workshop/image113.png)
 
-{{< workshopimage src="images/5-Workshop/image114.png" >}}
+![](/images/workshop/image114.png)
 
-## 5. Xem báo cáo phân tích trên Dashboard
+**5. Xem báo cáo phân tích trên Dashboard**
 
 Sau khi dữ liệu được xử lý và phân tích thành công, người dùng có thể truy cập Dashboard để xem kết quả.
 
@@ -100,24 +100,24 @@ Sau khi dữ liệu được xử lý và phân tích thành công, người dù
 
 **Bước 4:** Quan sát các biểu đồ phân tích và danh sách Top Artists trên Dashboard.
 
-{{< workshopimage src="images/5-Workshop/image115.png" >}}
+![](/images/workshop/image115.png)
 
-{{< workshopimage src="images/5-Workshop/image116.png" >}}
+![](/images/workshop/image116.png)
 
-## 6. Đăng xuất khỏi hệ thống
+**6. Đăng xuất khỏi hệ thống**
 
 Sau khi hoàn thành quá trình sử dụng, người dùng có thể đăng xuất để kết thúc phiên đăng nhập.
 
-{{< workshopimage src="images/5-Workshop/image117.png" >}}
+![](/images/workshop/image117.png)
 
-{{< workshopimage src="images/5-Workshop/image118.png" >}}
+![](/images/workshop/image118.png)
 
-## Kết quả
+**Kết quả**
 
 Thông qua quá trình trình diễn, người dùng có thể thực hiện các thao tác chính trên Website Spotify Analytics, bao gồm đăng nhập, tải dữ liệu CSV, theo dõi trạng thái xử lý, tra cứu thông tin và xem báo cáo phân tích.
 
 Hệ thống kết hợp React Dashboard với các dịch vụ AWS Serverless để cung cấp giao diện quản lý và phân tích dữ liệu Spotify, đồng thời kiểm soát quyền truy cập theo vai trò Admin và Analyst.
 
-## Bước tiếp theo
+**Bước tiếp theo**
 
 Tiếp tục thực hiện **[5.9. Kiểm thử và giám sát hệ thống]({{< relref "/5-Workshop/5.9-testing-and-validation" >}})**.

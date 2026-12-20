@@ -6,7 +6,7 @@ translationKey: "spotify-5-5"
 
 {{< workshopstyle >}}
 
-## Tổng quan
+**Tổng quan**
 
 Trong phần này, chúng ta sẽ xây dựng hệ thống phân tích dữ liệu Spotify bằng **AWS Glue Data Catalog, Amazon Athena và AWS Lambda Analytics Worker** theo kiến trúc Serverless.
 
@@ -14,7 +14,7 @@ Sau khi dữ liệu Artists, Tracks và Albums được Lambda ETL kiểm tra, c
 
 Khi nhận được yêu cầu từ SQS Analytics Queue, Lambda Analytics Worker thực hiện truy vấn dữ liệu thông qua Athena, tổng hợp các chỉ số phân tích và lưu báo cáo dưới định dạng JSON vào Amazon S3 Reports. Các báo cáo này sẽ được Backend API cung cấp cho Spotify Analytics Dashboard.
 
-## Các thành phần chính
+**Các thành phần chính**
 
 - **AWS Glue Data Catalog**: Quản lý database, tables và schema của dữ liệu Spotify.
 - **Amazon Athena**: Thực hiện truy vấn SQL trên dữ liệu Parquet trong S3 Curated.
@@ -29,13 +29,13 @@ Khi nhận được yêu cầu từ SQS Analytics Queue, Lambda Analytics Worker
 **5.5.3. Xây dựng truy vấn SQL và các chỉ số phân tích:** Thực hiện truy vấn KPI, Top Artists, Top Tracks và các thống kê âm nhạc.
 **5.5.4. Triển khai Lambda Analytics Worker:** Tự động thực thi truy vấn, tổng hợp kết quả và lưu báo cáo vào S3 Reports.
 
-## Nội dung
+**Nội dung**
 
 - [5.5.1. Thiết lập Glue Data Catalog]({{< relref "/5-Workshop/5.5-build-the-analytics-system/5.5.1-set-up-aws-glue-data-catalog" >}})
 - [5.5.2. Cấu hình Amazon Athena]({{< relref "/5-Workshop/5.5-build-the-analytics-system/5.5.2-configure-amazon-athena" >}})
 - [5.5.3. Truy vấn dữ liệu Spotify]({{< relref "/5-Workshop/5.5-build-the-analytics-system/5.5.3-build-sql-queries-and-kpis" >}})
 - [5.5.4. Tạo báo cáo với Lambda]({{< relref "/5-Workshop/5.5-build-the-analytics-system/5.5.4-deploy-lambda-analytics-worker" >}})
 
-## Bước tiếp theo
+**Bước tiếp theo**
 
 Tiếp tục thực hiện **[5.5.1. Thiết lập Glue Data Catalog]({{< relref "/5-Workshop/5.5-build-the-analytics-system/5.5.1-set-up-aws-glue-data-catalog" >}})**.

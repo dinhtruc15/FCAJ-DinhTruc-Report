@@ -6,13 +6,13 @@ translationKey: "spotify-5-4-1"
 
 {{< workshopstyle >}}
 
-## Tổng quan
+**Tổng quan**
 
 Amazon SQS được sử dụng để tách biệt quá trình tải dữ liệu, xử lý ETL và phân tích dữ liệu, giúp các thành phần hoạt động bất đồng bộ mà không phụ thuộc trực tiếp vào nhau.
 
 Amazon DynamoDB lưu trữ thông tin batch và trạng thái xử lý của từng tập dữ liệu Spotify, hỗ trợ xác định thời điểm hệ thống có thể bắt đầu phân tích.
 
-## 1. Tạo Dead-Letter Queue
+**1. Tạo Dead-Letter Queue**
 
 Trước tiên, chúng ta tạo các Dead-Letter Queue để lưu trữ những thông điệp không thể xử lý thành công sau nhiều lần thử lại.
 
@@ -29,13 +29,13 @@ Trước tiên, chúng ta tạo các Dead-Letter Queue để lưu trữ những 
 - **Message retention period**: 14 days
 - **Encryption**: SSE-SQS
 
-{{< workshopimage src="images/5-Workshop/image18.png" >}}
+![](/images/workshop/image18.png)
 
 **Bước 6:** Thực hiện tương tự để tạo Analytics Dead-Letter Queue với tên:
 
-{{< workshopimage src="images/5-Workshop/image19.png" >}}
+![](/images/workshop/image19.png)
 
-## 2. Tạo Ingestion Queue
+**2. Tạo Ingestion Queue**
 
 Ingestion Queue tiếp nhận các sự kiện Object Created từ Amazon S3 Raw và cung cấp thông điệp cho Lambda ETL xử lý.
 
@@ -53,7 +53,7 @@ Ingestion Queue tiếp nhận các sự kiện Object Created từ Amazon S3 Raw
 
 Visibility timeout cần phù hợp với thời gian thực thi của Lambda ETL. AWS khuyến nghị đặt tối thiểu bằng sáu lần Lambda timeout, cộng thêm thời gian batching window nếu có.
 
-{{< workshopimage src="images/5-Workshop/image20.png" >}}
+![](/images/workshop/image20.png)
 
 **Bước 3:** Tại phần **Dead-letter queue**:
 
@@ -65,9 +65,9 @@ Visibility timeout cần phù hợp với thời gian thực thi của Lambda ET
 
 **Bước 4:** Chọn **Create queue**.
 
-{{< workshopimage src="images/5-Workshop/image21.png" >}}
+![](/images/workshop/image21.png)
 
-## 3. Cấu hình Access Policy cho Ingestion Queue
+**3. Cấu hình Access Policy cho Ingestion Queue**
 
 Để Amazon S3 có thể gửi thông báo sự kiện vào Ingestion Queue, cần cấu hình Access Policy cho phép dịch vụ S3 thực hiện hành động sqs:SendMessage.
 
@@ -113,9 +113,9 @@ Visibility timeout cần phù hợp với thời gian thực thi của Lambda ET
 
 **Bước 4:** Chọn **Save** để lưu cấu hình.
 
-{{< workshopimage src="images/5-Workshop/image22.png" >}}
+![](/images/workshop/image22.png)
 
-## 4. Tạo Analytics Queue
+**4. Tạo Analytics Queue**
 
 Analytics Queue tiếp nhận yêu cầu phân tích từ Lambda ETL sau khi cả ba tập dữ liệu của cùng một batch đã được xử lý thành công.
 
@@ -134,9 +134,9 @@ Analytics Queue tiếp nhận yêu cầu phân tích từ Lambda ETL sau khi c�
 
 **Bước 3:** Chọn **Create queue**.
 
-{{< workshopimage src="images/5-Workshop/image23.png" >}}
+![](/images/workshop/image23.png)
 
-## 5. Tạo bảng Amazon DynamoDB
+**5. Tạo bảng Amazon DynamoDB**
 
 Amazon DynamoDB được sử dụng để lưu thông tin batch, trạng thái xử lý của từng tập dữ liệu và trạng thái phân tích.
 
@@ -156,9 +156,9 @@ Amazon DynamoDB được sử dụng để lưu thông tin batch, trạng thái 
 
 **Bước 5:** Chờ đến khi trạng thái của bảng chuyển thành **Active**.
 
-{{< workshopimage src="images/5-Workshop/image24.png" >}}
+![](/images/workshop/image24.png)
 
-## 6. Cấu trúc dữ liệu quản lý batch
+**6. Cấu trúc dữ liệu quản lý batch**
 
 Mỗi batch chứa thông tin về trạng thái xử lý của ba tập dữ liệu Spotify.
 
@@ -186,10 +186,10 @@ Các trạng thái được sử dụng để theo dõi tiến trình xử lý:
 
 Đây là cấu trúc minh họa; tên thuộc tính và trạng thái cần thống nhất với mã nguồn thực tế.
 
-## Kết quả
+**Kết quả**
 
 Sau khi hoàn thành, chúng ta đã chuẩn bị các hàng đợi SQS, Dead-Letter Queue và bảng DynamoDB phục vụ quy trình tiếp nhận và xử lý dữ liệu Spotify.
 
-## Bước tiếp theo
+**Bước tiếp theo**
 
 Tiếp tục thực hiện **[5.4.2. Triển khai Lambda ETL]({{< relref "/5-Workshop/5.4-data-ingestion-and-processing/5.4.2-deploy-lambda-etl" >}})**.

@@ -8,7 +8,7 @@ translationKey: "spotify-5-1"
 
 Workshop **Spotify Event-Driven Serverless Data Analytics & Insights on AWS** hướng dẫn xây dựng hệ thống xử lý và phân tích dữ liệu Spotify theo kiến trúc Serverless và Event-Driven trên AWS. Hệ thống hỗ trợ tải dữ liệu CSV, tự động xử lý, tra cứu và trực quan hóa kết quả thông qua Website.
 
-## Các thành phần chính
+**Các thành phần chính**
 
 - **Frontend:** React và Chart.js, triển khai trên AWS Amplify.
 
@@ -24,13 +24,13 @@ Workshop **Spotify Event-Driven Serverless Data Analytics & Insights on AWS** h�
 
 - **Monitoring:** Amazon CloudWatch, Amazon SNS và AWS Budgets hỗ trợ giám sát, cảnh báo và theo dõi chi phí.
 
-## Sơ đồ kiến trúc
+**Sơ đồ kiến trúc**
 
 Hệ thống sử dụng kiến trúc Event-Driven Serverless, trong đó dữ liệu được tải lên Amazon S3, tự động xử lý qua SQS và Lambda, sau đó phân tích bằng Athena và hiển thị kết quả trên React Dashboard.
 
-{{< workshopimage src="images/5-Workshop/image1.png" >}}
+![](/images/workshop/image1.png)
 
-## Quy trình Workshop
+**Quy trình Workshop**
 
 1.  **Các bước chuẩn bị:** Chuẩn bị tài khoản AWS, dữ liệu và môi trường phát triển.
 
@@ -50,7 +50,7 @@ Hệ thống sử dụng kiến trúc Event-Driven Serverless, trong đó dữ l
 
 9.  **Dọn dẹp tài nguyên AWS:** Kiểm tra và giải phóng tài nguyên không còn sử dụng.
 
-## Những gì sẽ học
+**Những gì sẽ học**
 
 - Thiết kế kiến trúc **Serverless và Event-Driven** trên AWS.
 
@@ -66,13 +66,13 @@ Hệ thống sử dụng kiến trúc Event-Driven Serverless, trong đó dữ l
 
 - Kiểm thử, giám sát và theo dõi chi phí bằng CloudWatch và AWS Budgets.
 
-## Ước tính chi phí triển khai
+**Ước tính chi phí triển khai**
 
 Dự án được định hướng triển khai với **ngân sách tối đa 200 USD** trong môi trường thực hành.
 
 Các dịch vụ có thể phát sinh chi phí gồm Amazon S3, AWS Lambda, API Gateway, Amazon Athena, AWS Glue, Amazon Cognito, AWS Amplify và Amazon CloudWatch.
 
-### Các biện pháp tối ưu chi phí:
+**Các biện pháp tối ưu chi phí:**
 
 - Sử dụng kiến trúc Serverless để hạn chế chi phí máy chủ.
 
@@ -86,7 +86,7 @@ Các dịch vụ có thể phát sinh chi phí gồm Amazon S3, AWS Lambda, API 
 
 ***Lưu ý:** Ngân sách AWS Budgets được cấu hình ở mức 200 USD/tháng. Đây là ngưỡng theo dõi và cảnh báo, không phải giới hạn chi tiêu tự động.*
 
-## Tính năng chính
+**Tính năng chính**
 
 - Upload dữ liệu Spotify CSV lên Amazon S3.
 
@@ -102,8 +102,8 @@ Các dịch vụ có thể phát sinh chi phí gồm Amazon S3, AWS Lambda, API 
 
 - Giám sát hoạt động và trạng thái xử lý hệ thống.
 
-{{< workshopimage src="images/5-Workshop/image2.png" >}}
+![](/images/workshop/image2.png)
 
-## Bước tiếp theo
+**Bước tiếp theo**
 
 Tiếp tục thực hiện **[5.2. Các bước chuẩn bị]({{< relref "/5-Workshop/5.2-prerequisites" >}})**.

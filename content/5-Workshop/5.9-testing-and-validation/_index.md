@@ -6,11 +6,11 @@ translationKey: "spotify-5-9"
 
 {{< workshopstyle >}}
 
-## Overview
+**Overview**
 
 After deploying and demonstrating **Spotify Event-Driven Serverless Data Analytics & Insights on AWS**, test and monitor the AWS services to assess data processing, reliability, and access control. This section reviews Amazon CloudWatch Logs and Metrics, Amazon SQS and its dead-letter queues (DLQs), API Gateway, AWS Lambda, and AWS Budgets.
 
-## 1. Inspect AWS Lambda with CloudWatch Logs
+**1. Inspect AWS Lambda with CloudWatch Logs**
 
 CloudWatch Logs records Lambda executions and errors.
 
@@ -24,9 +24,9 @@ CloudWatch Logs records Lambda executions and errors.
 3. Open a log group and select the Log Stream for the invocation.
 4. Review **START RequestId**, **END RequestId**, **REPORT RequestId**, **Duration**, **Max Memory Used**, and any error messages.
 
-{{< workshopimage src="images/5-Workshop/image119.png" >}}
+![](/images/workshop/image119.png)
 
-## 2. Monitor CloudWatch Metrics
+**2. Monitor CloudWatch Metrics**
 
 1. Open **AWS Lambda → Functions** and select `spotify-lambda-analytics-worker`.
 2. Choose **Monitor → Metrics**.
@@ -37,9 +37,9 @@ CloudWatch Logs records Lambda executions and errors.
    - **Throttles:** Number of throttled requests.
    - **Concurrent Executions:** Number of concurrent executions.
 
-{{< workshopimage src="images/5-Workshop/image120.png" >}}
+![](/images/workshop/image120.png)
 
-## 3. Monitor Amazon SQS and dead-letter queues
+**3. Monitor Amazon SQS and dead-letter queues**
 
 1. Open **Amazon SQS → Queues** and select `spotify-ingestion-queue` or `spotify-analytics-queue`.
 2. On the **Monitoring** tab, review:
@@ -50,11 +50,11 @@ CloudWatch Logs records Lambda executions and errors.
    - **ApproximateAgeOfOldestMessage:** How long the oldest message has been waiting.
 3. Check the DLQs `spotify-ingestion-dlq` and `spotify-analytics-dlq` for messages that failed after the configured retry attempts.
 
-{{< workshopimage src="images/5-Workshop/image121.png" >}}
+![](/images/workshop/image121.png)
 
-{{< workshopimage src="images/5-Workshop/image122.png" >}}
+![](/images/workshop/image122.png)
 
-## 4. Check CloudWatch Alarms and Amazon SNS
+**4. Check CloudWatch Alarms and Amazon SNS**
 
 CloudWatch Alarms monitor operational metrics and alert when configured thresholds are exceeded. Amazon SNS can send notifications to an administrator.
 
@@ -66,11 +66,11 @@ CloudWatch Alarms monitor operational metrics and alert when configured threshol
    - **INSUFFICIENT_DATA:** There is not enough data to evaluate the alarm.
 4. Open **Amazon SNS → Topics → Subscriptions** and verify the topic and email subscription used for notifications.
 
-{{< workshopimage src="images/5-Workshop/image123.png" >}}
+![](/images/workshop/image123.png)
 
-{{< workshopimage src="images/5-Workshop/image124.png" >}}
+![](/images/workshop/image124.png)
 
-## 5. Test the API and user permissions
+**5. Test the API and user permissions**
 
 The system uses Amazon Cognito, API Gateway, and Lambda to authenticate users and control access by role.
 
@@ -90,11 +90,11 @@ The system uses Amazon Cognito, API Gateway, and Lambda to authenticate users an
 }
 ```
 
-{{< workshopimage src="images/5-Workshop/image125.png" >}}
+![](/images/workshop/image125.png)
 
-{{< workshopimage src="images/5-Workshop/image126.png" >}}
+![](/images/workshop/image126.png)
 
-## 6. Check AWS Budgets and costs
+**6. Check AWS Budgets and costs**
 
 1. Open **AWS Billing and Cost Management → Budgets**.
 2. Select `spotify-project-budget` and review its configuration:
@@ -104,14 +104,14 @@ The system uses Amazon Cognito, API Gateway, and Lambda to authenticate users an
    - **Budget alerts:** 3
 3. Compare actual costs with the configured budget and check that the alert email has been verified.
 
-{{< workshopimage src="images/5-Workshop/image127.png" >}}
+![](/images/workshop/image127.png)
 
 AWS Budgets tracks costs and sends alerts; it does not automatically prevent spending above the budget.
 
-## Result
+**Result**
 
 Testing recorded HTTP `200` from Lambda Reports API for an authorized report request and HTTP `403` when an Analyst accessed a disallowed batch. CloudWatch, SQS, and AWS Budgets provide tools to monitor activity, detect errors, and track costs.
 
-## Next step
+**Next step**
 
 Continue to **[5.10. Clean Up AWS Resources]({{< relref "/5-Workshop/5.10-clean-up-aws-resources" >}})**.

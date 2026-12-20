@@ -8,7 +8,7 @@ pre: " <b> 1.9. </b> "
 
 ## Weekly Objectives
 
-**Period:** 23/11/2026 - 27/11/2026
+**Period:** 30/11/2026 - 04/12/2026
 
 Improve skills in managing NoSQL databases with Amazon DynamoDB and analyzing costs with AWS Glue and Amazon Athena. Practice building a Data Lake and collecting, transforming, querying, and visualizing data on AWS.
 
@@ -16,8 +16,8 @@ Improve skills in managing NoSQL databases with Amazon DynamoDB and analyzing co
 
 | Day | Task Description | Start Date | End Date | Reference Materials |
 | --- | --- | --- | --- | --- |
-| 2 | **DynamoDB Immersion Day**<br>• Learn about the architecture and components of DynamoDB.<br>• Create tables, load sample data, and perform CRUD operations.<br>• Practice Query, Scan, Transactions, and Global Secondary Index (GSI).<br>• Perform backups and restore data. | 23/11/2026 | 23/11/2026 | [DynamoDB Immersion Day](<https://000039.awsfcaj.com/1-lhol/1.1/1.1.2/>) |
-| 3 | **Analyze costs and performance with AWS Glue and Amazon Athena**<br>• Prepare data and configure the database.<br>• Use Athena to query cost data.<br>• Analyze usage and cost allocation by Tag. | 24/11/2026 | 24/11/2026 | [Analyze Costs with Athena](<https://000040.awsfcaj.com/1-introduce/>) |
-| 4 | **Work with Amazon DynamoDB**<br>• Learn about Primary Key, Secondary Index, and Capacity Mode.<br>• Create tables, update data, and run queries using the Console and CloudShell.<br>• Connect to and interact with DynamoDB using the Python SDK. | 25/11/2026 | 25/11/2026 | [Components of DynamoDB](<https://000060.awsfcaj.com/1-introduce/1.1-corecomponentsofamazondynamodb/>)<br>[DynamoDB with the AWS SDK](<https://000060.awsfcaj.com/3-gettingstartedwithawssdk/>) |
-| 5 | **Build a Data Lake with your data**<br>• Prepare and upload data to Amazon S3.<br>• Clean data using AWS Glue DataBrew.<br>• Create a Data Catalog and convert data to Parquet.<br>• Query data using Athena and visualize it using QuickSight. | 26/11/2026 | 26/11/2026 | [AWS Glue DataBrew](<https://000070.awsfcaj.com/3-ingestglue/>)<br>[Amazon QuickSight](<https://000070.awsfcaj.com/6-quicksight/6.1-registerquicksight/>) |
-| 6 | **Analytics on AWS Workshop**<br>• Collect and store data using Kinesis Firehose and S3.<br>• Configure an IAM Role, AWS Glue Crawler, and Data Catalog.<br>• Transform, query, and visualize data.<br>• Learn about Amazon EMR and Redshift, and clean up resources.<br>• Visualize data using Amazon QuickSight and clean up resources. | 27/11/2026 | 27/11/2026 | [Analytics on AWS](<https://000072.awsfcaj.com/11-quicksight/>) |
+| 2 | • Explore and select a suitable Workshop topic.<br>• Review Workshops on First Cloud AI Journey.<br>• Define the project's objectives and implementation scope. | 30/11/2026 | 30/11/2026 | [FCAJ Sample Workshop](<https://workshop-sample.awsfcaj.com/>) |
+| 3 | • Study the AWS services expected to be used and their estimated costs.<br>• Learn about the services' functions and how they can connect with one another.<br>• Define the process and data flow. | 01/12/2026 | 01/12/2026 | [AWS Documentation](<https://docs.aws.amazon.com/>) |
+| 4 | • Design the overall architecture for the Workshop.<br>• Draw the system architecture diagram using Draw.io.<br>• Analyze the functions and responsibilities of each component. | 02/12/2026 | 02/12/2026 | [Workshop Architecture Diagram](https://drive.google.com/file/d/1H_HaWrpiQR9kr5JDIRysyz7ZgYK8d9Wz/view?usp=sharing) |
+| 5 | • Study the principles of the AWS Well-Architected Framework.<br>• Assess the system's security, performance, and scalability.<br>• Estimate costs and propose ways to optimize AWS resources. | 03/12/2026 | 03/12/2026 |[AWS Well-Architected Framework](<https://aws.amazon.com/vi/architecture/well-architected/?ref=gs>) |
+| 6 | • Review and adjust the system architecture diagram.<br>• Plan the implementation phases of the Workshop.<br>• Compile instructional materials and prepare the deployment environment. | 04/12/2026 | 04/12/2026 | [Workshop Architecture Diagram](https://drive.google.com/file/d/1H_HaWrpiQR9kr5JDIRysyz7ZgYK8d9Wz/view?usp=sharing) |

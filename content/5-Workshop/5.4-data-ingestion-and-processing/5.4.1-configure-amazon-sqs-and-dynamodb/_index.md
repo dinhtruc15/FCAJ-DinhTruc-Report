@@ -6,11 +6,11 @@ translationKey: "spotify-5-4-1"
 
 {{< workshopstyle >}}
 
-## Overview
+**Overview**
 
 Amazon SQS decouples data uploads, ETL processing, and analytics so that system components can work asynchronously. Amazon DynamoDB stores batch information and the processing status of each Spotify dataset, helping the system determine when analysis can begin.
 
-## 1. Create the dead-letter queues
+**1. Create the dead-letter queues**
 
 Create dead-letter queues (DLQs) first to hold messages that cannot be processed successfully after retries.
 
@@ -22,11 +22,11 @@ Create dead-letter queues (DLQs) first to hold messages that cannot be processed
    - **Encryption:** SSE-SQS
 3. Repeat the process to create the Analytics DLQ, `spotify-analytics-dlq`.
 
-{{< workshopimage src="images/5-Workshop/image18.png" >}}
+![](/images/workshop/image18.png)
 
-{{< workshopimage src="images/5-Workshop/image19.png" >}}
+![](/images/workshop/image19.png)
 
-## 2. Create the Ingestion Queue
+**2. Create the Ingestion Queue**
 
 The Ingestion Queue receives S3 Raw object-created events and provides messages for Lambda ETL.
 
@@ -44,11 +44,11 @@ The Ingestion Queue receives S3 Raw object-created events and provides messages 
 
 Set the visibility timeout to suit Lambda ETL's execution time. AWS recommends at least six times the Lambda timeout, plus any batching window.
 
-{{< workshopimage src="images/5-Workshop/image20.png" >}}
+![](/images/workshop/image20.png)
 
-{{< workshopimage src="images/5-Workshop/image21.png" >}}
+![](/images/workshop/image21.png)
 
-## 3. Configure the Ingestion Queue access policy
+**3. Configure the Ingestion Queue access policy**
 
 Allow Amazon S3 to send messages to the Ingestion Queue with the `sqs:SendMessage` action.
 
@@ -84,9 +84,9 @@ Allow Amazon S3 to send messages to the Ingestion Queue with the `sqs:SendMessag
 
 4. Choose **Save**.
 
-{{< workshopimage src="images/5-Workshop/image22.png" >}}
+![](/images/workshop/image22.png)
 
-## 4. Create the Analytics Queue
+**4. Create the Analytics Queue**
 
 The Analytics Queue receives analysis requests from Lambda ETL after all three datasets in a batch have been processed successfully.
 
@@ -95,9 +95,9 @@ The Analytics Queue receives analysis requests from Lambda ETL after all three d
 3. Set the dead-letter queue to `spotify-analytics-dlq` and **Maximum receives** to 3.
 4. Choose **Create queue**.
 
-{{< workshopimage src="images/5-Workshop/image23.png" >}}
+![](/images/workshop/image23.png)
 
-## 5. Create the DynamoDB table
+**5. Create the DynamoDB table**
 
 The table stores batch information, each dataset's processing state, and the analytics status.
 
@@ -109,9 +109,9 @@ The table stores batch information, each dataset's processing state, and the ana
    - **Encryption:** AWS owned key
 3. Choose **Create table** and wait for the status to become **Active**.
 
-{{< workshopimage src="images/5-Workshop/image24.png" >}}
+![](/images/workshop/image24.png)
 
-## 6. Batch status data structure
+**6. Batch status data structure**
 
 Each batch tracks the processing state of the three Spotify datasets. A logical example is:
 
@@ -130,10 +130,10 @@ Each batch tracks the processing state of the three Spotify datasets. A logical 
 
 The example states mean **PENDING** (waiting), **PROCESSING** (in progress), **READY** (processed successfully), and **FAILED** (processing failed). This is an illustrative structure; align attribute names and statuses with the actual application code.
 
-## Result
+**Result**
 
 The SQS queues, DLQs, and DynamoDB table are ready to support Spotify data ingestion and processing.
 
-## Next step
+**Next step**
 
 Continue to **[5.4.2. Deploy Lambda ETL]({{< relref "/5-Workshop/5.4-data-ingestion-and-processing/5.4.2-deploy-lambda-etl" >}})**.

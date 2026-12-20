@@ -6,13 +6,13 @@ translationKey: "spotify-5-6-1"
 
 {{< workshopstyle >}}
 
-## Tổng quan
+**Tổng quan**
 
 Amazon Cognito được sử dụng để xác thực danh tính và quản lý tài khoản người dùng của Spotify Analytics.
 
 Hệ thống sử dụng **Cognito User Pool** để quản lý đăng nhập và phát hành JSON Web Token (JWT). Các nhóm người dùng được sử dụng để phân biệt quyền truy cập giữa Admin và Analyst.
 
-## 1. Tạo Amazon Cognito User Pool
+**1. Tạo Amazon Cognito User Pool**
 
 **Bước 1:** Đăng nhập AWS Management Console, tìm kiếm và mở dịch vụ **Amazon Cognito**.
 
@@ -32,11 +32,11 @@ Hệ thống sử dụng **Cognito User Pool** để quản lý đăng nhập v�
 
 **Bước 5:** Chọn **Create user pool**.
 
-{{< workshopimage src="images/5-Workshop/image66.png" >}}
+![](/images/workshop/image66.png)
 
-{{< workshopimage src="images/5-Workshop/image67.png" >}}
+![](/images/workshop/image67.png)
 
-## 3. Tạo nhóm Admin và Analyst
+**3. Tạo nhóm Admin và Analyst**
 
 Để triển khai cơ chế Role-Based Access Control (RBAC), hệ thống sử dụng hai nhóm người dùng.
 
@@ -53,13 +53,13 @@ Hệ thống sử dụng **Cognito User Pool** để quản lý đăng nhập v�
 
 Tên nhóm có phân biệt chữ hoa/chữ thường, vì vậy cần khớp với giá trị kiểm tra trong Lambda API.
 
-{{< workshopimage src="images/5-Workshop/image68.png" >}}
+![](/images/workshop/image68.png)
 
-{{< workshopimage src="images/5-Workshop/image69.png" >}}
+![](/images/workshop/image69.png)
 
-{{< workshopimage src="images/5-Workshop/image70.png" >}}
+![](/images/workshop/image70.png)
 
-## 4. Tạo tài khoản kiểm thử
+**4. Tạo tài khoản kiểm thử**
 
 **Bước 1:** Trong User Pool, chọn **Users → Create user**.
 
@@ -69,13 +69,13 @@ Tên nhóm có phân biệt chữ hoa/chữ thường, vì vậy cần khớp v�
 
 **Bước 4:** Chọn từng tài khoản và thêm vào nhóm tương ứng trong phần **Group memberships**.
 
-{{< workshopimage src="images/5-Workshop/image71.png" >}}
+![](/images/workshop/image71.png)
 
-{{< workshopimage src="images/5-Workshop/image72.png" >}}
+![](/images/workshop/image72.png)
 
-{{< workshopimage src="images/5-Workshop/image73.png" >}}
+![](/images/workshop/image73.png)
 
-## 5. Kiểm tra thông tin phân quyền trong JWT
+**5. Kiểm tra thông tin phân quyền trong JWT**
 
 Sau khi đăng nhập thành công, Amazon Cognito cung cấp JWT cho ứng dụng. Thông tin nhóm có thể xuất hiện trong claim cognito:groups.
 
@@ -83,6 +83,6 @@ Backend sử dụng thông tin đã được API Gateway xác minh để kiểm 
 
 **Kết quả mong đợi:** Cognito User Pool đã có App Client, hai nhóm người dùng và các tài khoản kiểm thử, sẵn sàng tích hợp với Backend API.
 
-## Bước tiếp theo
+**Bước tiếp theo**
 
 Tiếp tục thực hiện **[5.6.2. Triển khai Lambda API]({{< relref "/5-Workshop/5.6-build-the-serverless-backend/5.6.2-deploy-lambda-api" >}})**.

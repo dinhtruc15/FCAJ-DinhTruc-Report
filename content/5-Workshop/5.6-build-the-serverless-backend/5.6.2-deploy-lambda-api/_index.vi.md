@@ -6,13 +6,13 @@ translationKey: "spotify-5-6-2"
 
 {{< workshopstyle >}}
 
-## Tổng quan
+**Tổng quan**
 
 Trong phần này, chúng ta sẽ triển khai các AWS Lambda Functions phục vụ hệ thống Backend Serverless của Spotify Analytics.
 
 Hệ thống sử dụng spotify-lambda-api để xử lý yêu cầu upload và quản lý batch, spotify-lambda-reports-api để cung cấp báo cáo JSON từ Amazon S3 Reports và spotify-lambda-query-api để xử lý các yêu cầu truy vấn dữ liệu. Các Lambda Functions được tích hợp với Amazon API Gateway và sử dụng thông tin xác thực từ Amazon Cognito để kiểm soát quyền truy cập.
 
-## 1. Kiểm tra IAM Role cho Lambda API
+**1. Kiểm tra IAM Role cho Lambda API**
 
 **Bước 1:** Truy cập AWS IAM → Roles.
 
@@ -28,9 +28,9 @@ Hệ thống sử dụng spotify-lambda-api để xử lý yêu cầu upload và
 
 **Bước 4:** Kiểm tra các policy được gắn và xác nhận Role cung cấp những quyền cần thiết cho chức năng Upload và quản lý batch.
 
-{{< workshopimage src="images/5-Workshop/image74.png" >}}
+![](/images/workshop/image74.png)
 
-## 2. Tạo Lambda API Function
+**2. Tạo Lambda API Function**
 
 **Bước 1:** Truy cập **AWS Lambda → Functions → Create function**.
 
@@ -46,11 +46,11 @@ Hệ thống sử dụng spotify-lambda-api để xử lý yêu cầu upload và
 
 **Bước 4:** Chọn **Create function**.
 
-{{< workshopimage src="images/5-Workshop/image75.png" >}}
+![](/images/workshop/image75.png)
 
 Thực hiện tương tự để triển khai spotify-lambda-reports-api và spotify-lambda-query-api theo chức năng của từng API. Mỗi Lambda sử dụng IAM Execution Role, Environment Variables và mã nguồn phù hợp với nghiệp vụ xử lý.
 
-## 3. Cấu hình Lambda API
+**3. Cấu hình Lambda API**
 
 **Bước 1:** Mở Lambda Function vừa tạo.
 
@@ -60,9 +60,9 @@ Thực hiện tương tự để triển khai spotify-lambda-reports-api và spo
 
 **Bước 4:** Chọn **Save**.
 
-{{< workshopimage src="images/5-Workshop/image76.png" >}}
+![](/images/workshop/image76.png)
 
-## 4. Cấu hình biến môi trường
+**4. Cấu hình biến môi trường**
 
 Truy cập **Configuration → Environment variables → Edit**.
 
@@ -71,9 +71,9 @@ Các biến cần thiết có thể bao gồm:
 - **RAW_BUCKET**: `spotify-analytics-raw`
 - **STATUS_TABLE**: `spotify-dataset-status`
 
-{{< workshopimage src="images/5-Workshop/image77.png" >}}
+![](/images/workshop/image77.png)
 
-## 5. Triển khai mã nguồn Backend
+**5. Triển khai mã nguồn Backend**
 
 **Bước 1:** Truy cập AWS Lambda và mở Function `spotify-lambda-api`.
 
@@ -85,8 +85,6 @@ Các biến cần thiết có thể bao gồm:
 
 Các Lambda Backend đảm nhiệm những chức năng sau:
 
-<div class="workshop-table-scroll" tabindex="0">
-
 | Lambda Function | Nhóm chức năng | Nội dung |
 | --- | --- | --- |
 | `spotify-lambda-api` | Upload API | Kiểm tra quyền Admin, tạo Presigned URL để tải CSV lên S3 Raw. |
@@ -95,17 +93,15 @@ Các Lambda Backend đảm nhiệm những chức năng sau:
 | `spotify-lambda-reports-api` | Authorization | Kiểm tra quyền Admin/Analyst và giới hạn Analyst chỉ truy cập Active Batch. |
 | `spotify-lambda-query-api` | Query API | Xử lý các yêu cầu tra cứu dữ liệu Spotify. |
 
-</div>
+![](/images/workshop/image78.png)
 
-{{< workshopimage src="images/5-Workshop/image78.png" >}}
-
-## 6. Xử lý yêu cầu tạo Presigned URL
+**6. Xử lý yêu cầu tạo Presigned URL**
 
 Lambda API sử dụng **Amazon S3 Presigned URL** để cho phép Admin tải dữ liệu Spotify trực tiếp lên S3 Raw mà không cần cung cấp AWS Credentials cho ứng dụng React.
 
 Khi nhận được yêu cầu từ API Gateway, Lambda API kiểm tra quyền người dùng, xác định Batch ID và tên tệp, sau đó đăng ký thông tin upload trong DynamoDB trước khi tạo Presigned URL.
 
-## Quy trình thực hiện:
+**Quy trình thực hiện:**
 
 1.  React gửi yêu cầu tạo Presigned URL đến API Gateway kèm JWT.
 
@@ -119,17 +115,17 @@ Khi nhận được yêu cầu từ API Gateway, Lambda API kiểm tra quyền n
 
 6.  Trình duyệt sử dụng URL để tải trực tiếp tệp CSV lên S3 Raw theo đường dẫn raw/{batch_id}/{filename}.
 
-{{< workshopimage src="images/5-Workshop/image79.png" >}}
+![](/images/workshop/image79.png)
 
 **Lưu ý:** Presigned URL giới hạn thao tác, đối tượng và thời hạn truy cập theo cấu hình được ký. Lambda API cần kiểm tra quyền Admin trước khi cấp URL, đồng thời không công khai URL hoặc thông tin xác thực trong báo cáo.
 
-## 7. Đọc báo cáo phân tích từ S3 Reports
+**7. Đọc báo cáo phân tích từ S3 Reports**
 
 Sau khi Lambda Analytics Worker hoàn thành quá trình phân tích, báo cáo JSON được lưu trong Amazon S3 Reports.
 
 Hệ thống sử dụng **AWS Lambda Reports API (spotify-lambda-reports-api)** để cung cấp kết quả phân tích cho React Dashboard.
 
-## Quy trình thực hiện:
+**Quy trình thực hiện:**
 
 1.  React Dashboard gửi yêu cầu GET /reports/{batchId} đến Amazon API Gateway.
 
@@ -141,9 +137,9 @@ Hệ thống sử dụng **AWS Lambda Reports API (spotify-lambda-reports-api)**
 
 5.  Kết quả được trả về React Dashboard để hiển thị các chỉ số và biểu đồ phân tích.
 
-{{< workshopimage src="images/5-Workshop/image80.png" >}}
+![](/images/workshop/image80.png)
 
-## Kiểm tra kết quả:
+**Kiểm tra kết quả:**
 
 Thực hiện kiểm thử Lambda Reports API với tài khoản Admin được mô phỏng trong Test Event. Kết quả trả về HTTP 200, trạng thái SUCCESS và báo cáo phân tích từ Amazon Athena.
 
@@ -157,17 +153,17 @@ Các chỉ số KPI thu được gồm:
 
 Ngoài ra, báo cáo còn cung cấp danh sách Top Artists và các thông tin thống kê phục vụ trực quan hóa dữ liệu trên Spotify Analytics Dashboard.
 
-{{< workshopimage src="images/5-Workshop/image81.png" >}}
+![](/images/workshop/image81.png)
 
 **Kết quả:** Lambda Reports API đã được kiểm thử thành công, xác nhận chức năng truy xuất và cung cấp báo cáo phân tích theo Batch ID.
 
-## 8. Kiểm tra phân quyền tại Lambda API
+**8. Kiểm tra phân quyền tại Lambda API**
 
 Hệ thống Spotify Analytics sử dụng Amazon Cognito kết hợp với AWS Lambda để kiểm soát quyền truy cập theo hai nhóm người dùng **Admin** và **Analyst**.
 
 Trong đó, Admin có quyền truy cập báo cáo của các batch dữ liệu, còn Analyst chỉ được xem báo cáo thuộc batch đang hoạt động (Active Batch).
 
-## Các bước thực hiện:
+**Các bước thực hiện:**
 
 **Bước 1:** Truy cập **AWS Lambda → Functions → `spotify-lambda-reports-api`**.
 
@@ -179,16 +175,16 @@ Trong đó, Admin có quyền truy cập báo cáo của các batch dữ liệu,
 
 - **Người dùng không thuộc hai nhóm:** Bị từ chối quyền truy cập.
 
-{{< workshopimage src="images/5-Workshop/image82.png" >}}
+![](/images/workshop/image82.png)
 
 **Kết quả:** Lambda Reports API thực hiện kiểm tra quyền truy cập theo nhóm người dùng và giới hạn Analyst chỉ được xem báo cáo của Active Batch.
 
-## Kết quả
+**Kết quả**
 
 Các AWS Lambda Backend đã được triển khai theo từng chức năng, bao gồm quản lý batch và Upload dữ liệu, truy xuất báo cáo JSON và xử lý yêu cầu tra cứu. Các Lambda Functions được tích hợp với Amazon API Gateway để cung cấp dịch vụ Backend cho React Dashboard.
 
 Trong đó, Lambda Reports API đã được kiểm thử thành công với HTTP 200 khi đọc báo cáo hợp lệ và HTTP 403 khi Analyst truy cập batch không được phép.
 
-## Bước tiếp theo
+**Bước tiếp theo**
 
 Tiếp tục thực hiện **[5.6.3. Cấu hình API Gateway]({{< relref "/5-Workshop/5.6-build-the-serverless-backend/5.6.3-configure-api-gateway" >}})**.

@@ -17,7 +17,7 @@ chapter: false
 
 &emsp; **Major:** Data Engineering
 
-&emsp; **Class:** AWS 102026
+&emsp; **Class:** AWS102026
 
 &emsp; **Internship Company:** Công ty TNHH Amazon Web Services Viet Nam
 

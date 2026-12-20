@@ -8,16 +8,16 @@ pre: " <b> 1.10. </b> "
 
 ## Weekly Objectives
 
-**Period:** 30/11/2026 - 04/12/2026
+**Period:** 07/12/2026 - 11/12/2026
 
-Improve skills in managing NoSQL databases with Amazon DynamoDB and analyzing costs with AWS Glue and Amazon Athena. Practice building a Data Lake and collecting, transforming, querying, and visualizing data on AWS.
+Study the Event-Driven Serverless Data Analytics architecture on AWS. Build the Spotify data analytics layer using AWS Glue Data Catalog and Amazon Athena. Implement an analytics request processing workflow with Amazon SQS and AWS Lambda. Integrate Amazon Bedrock to generate AI Insights reports. Store analytics results and prepare for integration with the Dashboard.
 
 ## Tasks Performed During the Week
 
 | Day | Task Description | Start Date | End Date | Reference Materials |
 | --- | --- | --- | --- | --- |
-| 2 | • Explore and select a suitable Workshop topic.<br>• Review Workshops on First Cloud AI Journey.<br>• Define the project's objectives and implementation scope. | 30/11/2026 | 30/11/2026 | [FCAJ Sample Workshop](<https://workshop-sample.awsfcaj.com/>) |
-| 3 | • Study the AWS services expected to be used and their estimated costs.<br>• Learn about the services' functions and how they can connect with one another.<br>• Define the process and data flow. | 01/12/2026 | 01/12/2026 | [AWS Documentation](<https://docs.aws.amazon.com/>) |
-| 4 | • Design the overall architecture for the Workshop.<br>• Draw the system architecture diagram using Draw.io.<br>• Analyze the functions and responsibilities of each component. | 02/12/2026 | 02/12/2026 | [Workshop Architecture Diagram](https://drive.google.com/file/d/1H_HaWrpiQR9kr5JDIRysyz7ZgYK8d9Wz/view?usp=sharing) |
-| 5 | • Study the principles of the AWS Well-Architected Framework.<br>• Assess the system's security, performance, and scalability.<br>• Estimate costs and propose ways to optimize AWS resources. | 03/12/2026 | 03/12/2026 |[AWS Well-Architected Framework](<https://aws.amazon.com/vi/architecture/well-architected/?ref=gs>) |
-| 6 | • Review and adjust the system architecture diagram.<br>• Plan the implementation phases of the Workshop.<br>• Compile instructional materials and prepare the deployment environment. | 04/12/2026 | 04/12/2026 | [Workshop Architecture Diagram](https://drive.google.com/file/d/1H_HaWrpiQR9kr5JDIRysyz7ZgYK8d9Wz/view?usp=sharing) |
+| 2 | **Analyze the architecture and prepare data**<br>• Study the project's overall architecture.<br>• Define the role and scope of work of the Analytics & Insights layer.<br>• Explore the structure of the Artists, Tracks, and Albums data.<br>• Identify the KPIs to analyze. | 07/12/2026 | 07/12/2026 | Project architecture, Spotify Dataset, AWS Documentation |
+| 3 | **Build AWS Glue Data Catalog and Amazon Athena**<br>• Define the schemas for the three data tables.<br>• Connect to the Parquet data in Amazon S3 Curated.<br>• Verify that the tables can be queried and joined.<br>• Execute SQL queries to calculate KPIs. | 08/12/2026 | 08/12/2026 | [Amazon Athena](<https://aws.amazon.com/vi/athena/?nc=sn&loc=1&trk=0f9b78b8-4ea2-40da-a050-84d0322ff9e1&sc_channel=ps>) |
+| 4 | **Deploy the Analytics Queue and Lambda Analytics Worker**<br>• Configure the Amazon SQS Analytics Queue and Dead-Letter Queue (DLQ).<br>• Build a Lambda function to process analytics requests.<br>• Integrate Athena to execute SQL queries and aggregate KPI results. | 09/12/2026 | 09/12/2026 | [Amazon SQS](<https://aws.amazon.com/vi/sqs/>)<br>[AWS Lambda](<https://aws.amazon.com/vi/lambda/>) |
+| 5 | **Learn about to integrate Amazon Bedrock to generate Insights**<br>• Learn how to use a Foundation Model on Amazon Bedrock.<br>• Design prompts based on KPI results.<br>• Check the relevance of the responses. | 10/12/2026 | 10/12/2026 | [Amazon Bedrock](<https://aws.amazon.com/vi/bedrock/>) |
+| 6 | **Complete the Analytics & Insights layer**<br>• Store dashboard.json and ai\_insights.json results in Amazon S3 Reports.<br>• Verify the processing flow from the Analytics Queue to the output results.<br>• Prepare to integrate the data with the API and Dashboard.<br>• Compile the implementation results. | 11/12/2026 | 11/12/2026 | |

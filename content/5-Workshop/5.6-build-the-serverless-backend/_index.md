@@ -6,7 +6,7 @@ translationKey: "spotify-5-6"
 
 {{< workshopstyle >}}
 
-## Overview
+**Overview**
 
 This section builds the serverless backend for **Spotify Event-Driven Serverless Data Analytics & Insights on AWS** with Amazon Cognito, AWS Lambda, and Amazon API Gateway.
 
@@ -15,7 +15,7 @@ The backend authenticates and authorizes users, manages Spotify data batches, cr
 - **Admin:** Uploads Spotify data, manages batches, and views analytics reports.
 - **Analyst:** Uses the dashboard and views reports for batches they are authorized to access.
 
-## Main components
+**Main components**
 
 - **Amazon Cognito:** Authenticates users and manages the Admin/Analyst groups.
 - **AWS Lambda API (`spotify-lambda-api`):** Manages batches and creates presigned URLs for CSV uploads to S3 Raw.
@@ -28,12 +28,12 @@ The backend authenticates and authorizes users, manages Spotify data batches, cr
 - **AWS IAM:** Grants Lambda access to the required AWS resources.
 - **Amazon CloudWatch:** Logs and monitors backend activity.
 
-## Contents
+**Contents**
 
 - [5.6.1. Configure Amazon Cognito]({{< relref "/5-Workshop/5.6-build-the-serverless-backend/5.6.1-configure-amazon-cognito" >}})
 - [5.6.2. Deploy the Lambda APIs]({{< relref "/5-Workshop/5.6-build-the-serverless-backend/5.6.2-deploy-lambda-api" >}})
 - [5.6.3. Configure API Gateway]({{< relref "/5-Workshop/5.6-build-the-serverless-backend/5.6.3-configure-api-gateway" >}})
 
-## Next step
+**Next step**
 
 Continue to **[5.6.1. Configure Amazon Cognito]({{< relref "/5-Workshop/5.6-build-the-serverless-backend/5.6.1-configure-amazon-cognito" >}})**.

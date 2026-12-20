@@ -3,21 +3,21 @@ title: "Week 11 Worklog"
 date: 2024-01-01
 weight: 2
 chapter: false
-pre: " <b> 1.11. </b> "
+pre: " <b> 1.11 </b> "
 ---
 
 ## Weekly Objectives
 
-**Period:** 07/12/2026 - 11/12/2026
+**Period:** 14/12/2026 - 18/12/2026
 
-Study the Event-Driven Serverless Data Analytics architecture on AWS. Build the Spotify data analytics layer using AWS Glue Data Catalog and Amazon Athena. Implement an analytics request processing workflow with Amazon SQS and AWS Lambda. Integrate Amazon Bedrock to generate AI Insights reports. Store analytics results and prepare for integration with the Dashboard.
+Complete the integration of the Analytics & Insights layer with the project's other components. Test the data processing flow from ingestion to the Dashboard. Review security, monitoring capabilities, and AWS service costs. Develop Workshop materials that explain how to deploy the system. Complete the product, supporting documentation, and project results report.
 
 ## Tasks Performed During the Week
 
 | Day | Task Description | Start Date | End Date | Reference Materials |
 | --- | --- | --- | --- | --- |
-| 2 | **Analyze the architecture and prepare data**<br>• Study the project's overall architecture.<br>• Define the role and scope of work of the Analytics & Insights layer.<br>• Explore the structure of the Artists, Tracks, and Albums data.<br>• Identify the KPIs to analyze. | 07/12/2026 | 07/12/2026 | Project architecture, Spotify Dataset, AWS Documentation |
-| 3 | **Build AWS Glue Data Catalog and Amazon Athena**<br>• Define the schemas for the three data tables.<br>• Connect to the Parquet data in Amazon S3 Curated.<br>• Verify that the tables can be queried and joined.<br>• Execute SQL queries to calculate KPIs. | 08/12/2026 | 08/12/2026 | [Amazon Athena](<https://aws.amazon.com/vi/athena/?nc=sn&loc=1&trk=0f9b78b8-4ea2-40da-a050-84d0322ff9e1&sc_channel=ps>) |
-| 4 | **Deploy the Analytics Queue and Lambda Analytics Worker**<br>• Configure the Amazon SQS Analytics Queue and Dead-Letter Queue (DLQ).<br>• Build a Lambda function to process analytics requests.<br>• Integrate Athena to execute SQL queries and aggregate KPI results. | 09/12/2026 | 09/12/2026 | [Amazon SQS](<https://aws.amazon.com/vi/sqs/>)<br>[AWS Lambda](<https://aws.amazon.com/vi/lambda/>) |
-| 5 | **Integrate Amazon Bedrock to generate Insights**<br>• Learn how to use a Foundation Model on Amazon Bedrock.<br>• Design prompts based on KPI results.<br>• Check the relevance of the responses. | 10/12/2026 | 10/12/2026 | [Amazon Bedrock](<https://aws.amazon.com/vi/bedrock/>) |
-| 6 | **Complete the Analytics & Insights layer**<br>• Store dashboard.json and ai\_insights.json results in Amazon S3 Reports.<br>• Verify the processing flow from the Analytics Queue to the output results.<br>• Prepare to integrate the data with the API and Dashboard.<br>• Compile the implementation results. | 11/12/2026 | 11/12/2026 | |
+| 2 | **Integrate the system and Dashboard**<br>• Coordinate with team members to integrate the Analytics layer with Ingestion and the Application Layer.<br>• Verify the mechanism that triggers analytics when data is ready.<br>• Verify that KPIs and AI Insights are displayed on the Dashboard. | 14/12/2026 | 14/12/2026 | [SPOTIFY DATA PLATFORM](https://main.dbhfjljg5y1dw.amplifyapp.com/) |
+| 3 | **Test, secure, and monitor the system**<br>• Test the End-to-End data processing flow.<br>• Test cases where an Athena query fails, Lambda encounters an error, or a message is moved to the DLQ.<br>• Review IAM Permissions, CloudWatch Logs, and service costs. | 15/12/2026 | 15/12/2026 | |
+| 4 | **Develop the Workshop content**<br>• Define the Workshop's objectives, target audience, and prerequisites.<br>• Complete the architecture diagram and explain the processing flow.<br>• Write instructions for deploying AWS Glue Data Catalog, Athena, and Spotify analytics queries. | 16/12/2026 | 16/12/2026 | |
+| 5 | **Complete the Workshop deployment instructions**<br>• Write instructions for configuring SQS, the Lambda Analytics Worker, Amazon Bedrock, and S3 Reports.<br>• Add supporting images, query results, and Insights.<br>• Write instructions for testing, troubleshooting, and cleaning up AWS resources. | 17/12/2026 | 17/12/2026 | [GROUP REPORT](https://github.com/Trantien2005/spotify-analytics-aw/) |
+| 6 | **Complete the Workshop and project report**<br>• Review the accuracy and completeness of the Workshop materials.<br>• Repeat the instructions to verify that the deployment can be reproduced.<br>• Finalize the supporting images, reference materials, and project deliverables.<br>• Compile the results and lessons learned. | 18/12/2026 | 18/12/2026 | Workshop materials, source code, test results<br>[INDIVIDUAL REPORT](https://github.com/dinhtruc15/FCAJ-DinhTruc-Report/)<br>[GROUP REPORT](https://github.com/Trantien2005/spotify-analytics-aw/) |
