@@ -29,7 +29,7 @@ Ngoài ra, API Gateway được tích hợp với Amazon Cognito thông qua **JW
 
 **Bước 4:** Kiểm tra thông tin và hoàn tất tạo HTTP API.
 
-![](/images/workshop/image83.png)
+![]({{< siteurl "images/workshop/image83.png" >}})
 
 **2. Cấu hình API Routes**
 
@@ -58,7 +58,7 @@ Trong hệ thống đã triển khai, Route đọc báo cáo sử dụng:
 
 **Bước 4:** Kiểm tra các phương thức HTTP và đường dẫn của từng Route.
 
-![](/images/workshop/image84.png)
+![]({{< siteurl "images/workshop/image84.png" >}})
 
 **3. Tích hợp API Gateway với AWS Lambda**
 
@@ -78,7 +78,7 @@ Các Lambda Backend trong dự án gồm:
 
 **Bước 4:** Kiểm tra cấu hình **Payload format version 2.0** và quyền cho phép API Gateway gọi Lambda.
 
-![](/images/workshop/image85.png)
+![]({{< siteurl "images/workshop/image85.png" >}})
 
 **4. Cấu hình JWT Authorizer**
 
@@ -103,7 +103,7 @@ Issuer URL có định dạng:
 
 **Bước 5:** Chọn **Create** để lưu JWT Authorizer.
 
-![](/images/workshop/image86.png)
+![]({{< siteurl "images/workshop/image86.png" >}})
 
 **5. Gán JWT Authorizer cho các Routes**
 
@@ -119,7 +119,7 @@ Khi nhận yêu cầu, API Gateway kiểm tra tính hợp lệ của JWT trướ
 
 - **Analyst:** Chỉ được xem báo cáo của Active Batch.
 
-![](/images/workshop/image87.png)
+![]({{< siteurl "images/workshop/image87.png" >}})
 
 **6. Cấu hình CORS**
 
@@ -135,7 +135,7 @@ CORS được sử dụng để cho phép ứng dụng React được triển kh
 
 **Bước 3:** Chọn **Save** để lưu cấu hình.
 
-![](/images/workshop/image88.png)
+![]({{< siteurl "images/workshop/image88.png" >}})
 
 **7. Kiểm tra Invoke URL**
 
@@ -151,7 +151,7 @@ Invoke URL có cấu trúc:
 
 URL này được sử dụng trong ứng dụng React để gửi yêu cầu đến Backend.
 
-![](/images/workshop/image89.png)
+![]({{< siteurl "images/workshop/image89.png" >}})
 
 **Kết quả**
 

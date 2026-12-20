@@ -30,11 +30,11 @@ Hệ thống hỗ trợ hai nhóm người dùng:
 
 - **Analyst:** Tra cứu và xem báo cáo thuộc Active Batch.
 
-![](/images/workshop/image106.png)
+![]({{< siteurl "images/workshop/image106.png" >}})
 
-![](/images/workshop/image107.png)
+![]({{< siteurl "images/workshop/image107.png" >}})
 
-![](/images/workshop/image108.png)
+![]({{< siteurl "images/workshop/image108.png" >}})
 
 **2. Upload dữ liệu Spotify**
 
@@ -50,7 +50,7 @@ Sau khi đăng nhập bằng tài khoản Admin, người dùng có thể tải 
 
 Dữ liệu được tải trực tiếp lên Amazon S3 Raw thông qua Presigned URL do Lambda API cung cấp. Sau đó, hệ thống tự động tiếp nhận và xử lý dữ liệu.
 
-![](/images/workshop/image109.png)
+![]({{< siteurl "images/workshop/image109.png" >}})
 
 **3. Theo dõi trạng thái xử lý dữ liệu**
 
@@ -66,9 +66,9 @@ Sau khi Upload, hệ thống bắt đầu thực hiện quy trình xử lý dữ
 
 Trong quá trình xử lý, Lambda ETL chuẩn hóa dữ liệu CSV thành Parquet. Sau đó, Analytics Worker sử dụng Amazon Athena để tạo báo cáo phân tích và lưu kết quả vào S3 Reports.
 
-![](/images/workshop/image110.png)
+![]({{< siteurl "images/workshop/image110.png" >}})
 
-![](/images/workshop/image111.png)
+![]({{< siteurl "images/workshop/image111.png" >}})
 
 **4. Tra cứu dữ liệu Spotify**
 
@@ -82,11 +82,11 @@ Website cung cấp chức năng tra cứu để người dùng tìm kiếm và x
 
 **Bước 4:** Kiểm tra danh sách kết quả được trả về.
 
-![](/images/workshop/image112.png)
+![]({{< siteurl "images/workshop/image112.png" >}})
 
-![](/images/workshop/image113.png)
+![]({{< siteurl "images/workshop/image113.png" >}})
 
-![](/images/workshop/image114.png)
+![]({{< siteurl "images/workshop/image114.png" >}})
 
 **5. Xem báo cáo phân tích trên Dashboard**
 
@@ -100,17 +100,17 @@ Sau khi dữ liệu được xử lý và phân tích thành công, người dù
 
 **Bước 4:** Quan sát các biểu đồ phân tích và danh sách Top Artists trên Dashboard.
 
-![](/images/workshop/image115.png)
+![]({{< siteurl "images/workshop/image115.png" >}})
 
-![](/images/workshop/image116.png)
+![]({{< siteurl "images/workshop/image116.png" >}})
 
 **6. Đăng xuất khỏi hệ thống**
 
 Sau khi hoàn thành quá trình sử dụng, người dùng có thể đăng xuất để kết thúc phiên đăng nhập.
 
-![](/images/workshop/image117.png)
+![]({{< siteurl "images/workshop/image117.png" >}})
 
-![](/images/workshop/image118.png)
+![]({{< siteurl "images/workshop/image118.png" >}})
 
 **Kết quả**
 

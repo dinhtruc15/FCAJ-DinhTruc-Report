@@ -26,7 +26,7 @@ Amazon S3 Event Notifications send a message to SQS when a new data file is uplo
    - **SQS queue:** `spotify-ingestion-queue`
 5. Choose **Save changes**.
 
-![](/images/workshop/image35.png)
+![]({{< siteurl "images/workshop/image35.png" >}})
 
 **2. Prepare a test data batch**
 
@@ -36,7 +36,7 @@ Before uploading to S3 Raw, initialize a test batch with the structure expected 
 2. Choose **Explore table items → Create item**.
 3. Create a test item with a Batch ID and attributes that match the project schema.
 
-![](/images/workshop/image36.png)
+![]({{< siteurl "images/workshop/image36.png" >}})
 
 **3. Upload Spotify data to S3 Raw**
 
@@ -45,7 +45,7 @@ Before uploading to S3 Raw, initialize a test batch with the structure expected 
 3. Choose **Upload → Add files** and select the Spotify data files.
 4. Choose **Upload**.
 
-![](/images/workshop/image37.png)
+![]({{< siteurl "images/workshop/image37.png" >}})
 
 After the upload succeeds, Amazon S3 sends an event to the SQS Ingestion Queue and Lambda ETL begins processing.
 
@@ -56,19 +56,19 @@ After the upload succeeds, Amazon S3 sends an event to the SQS Ingestion Queue a
 3. Open the Log Stream for the latest invocation.
 4. Review the Batch ID, dataset name, CSV read, Parquet conversion, and processing status in the logs.
 
-![](/images/workshop/image38.png)
+![]({{< siteurl "images/workshop/image38.png" >}})
 
 **5. Check data in S3 Curated**
 
 Open Amazon S3, select `spotify-analytics-curated`, and verify that Parquet data was created by ETL. The actual folder and partition structure must match the ETL code and the schema in AWS Glue Data Catalog.
 
-![](/images/workshop/image39.png)
+![]({{< siteurl "images/workshop/image39.png" >}})
 
 **6. Check processing status in DynamoDB**
 
 Open the batch status table in DynamoDB, choose **Explore table items**, find the corresponding Batch ID, and review the status of all three datasets.
 
-![](/images/workshop/image40.png)
+![]({{< siteurl "images/workshop/image40.png" >}})
 
 **7. Check the Analytics Queue**
 
@@ -80,9 +80,9 @@ Open the batch status table in DynamoDB, choose **Explore table items**, find th
 
 If the Analytics Worker has not yet been deployed, analytics messages may remain in the queue.
 
-![](/images/workshop/image41.png)
+![]({{< siteurl "images/workshop/image41.png" >}})
 
-![](/images/workshop/image42.png)
+![]({{< siteurl "images/workshop/image42.png" >}})
 
 **Result**
 

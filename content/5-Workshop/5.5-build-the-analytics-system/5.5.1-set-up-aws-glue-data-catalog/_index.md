@@ -20,7 +20,7 @@ AWS Glue Data Catalog manages metadata for Spotify data processed and stored in 
    - **Description:** Spotify Analytics Data Catalog
 5. Choose **Create database**.
 
-![](/images/workshop/image43.png)
+![]({{< siteurl "images/workshop/image43.png" >}})
 
 **2. Verify the Data Catalog**
 
@@ -30,7 +30,7 @@ AWS Glue Data Catalog manages metadata for Spotify data processed and stored in 
 4. Review each table's schema and S3 storage location.
 5. Confirm the catalog is ready for Amazon Athena queries.
 
-![](/images/workshop/image44.png)
+![]({{< siteurl "images/workshop/image44.png" >}})
 
 **Result**
 

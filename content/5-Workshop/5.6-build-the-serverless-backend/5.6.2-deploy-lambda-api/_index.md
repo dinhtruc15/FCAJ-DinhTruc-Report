@@ -19,7 +19,7 @@ This section deploys the AWS Lambda functions for the Spotify Analytics serverle
    - **SpotifyRawUploadPolicy:** Grants access to S3 Raw for upload and presigned URL operations.
 3. Confirm the role has the permissions required for uploads and batch management.
 
-![](/images/workshop/image74.png)
+![]({{< siteurl "images/workshop/image74.png" >}})
 
 **2. Create the Lambda API function**
 
@@ -32,7 +32,7 @@ This section deploys the AWS Lambda functions for the Spotify Analytics serverle
    - **Existing role:** `spotify-lambda-api-role`
 3. Choose **Create function**.
 
-![](/images/workshop/image75.png)
+![]({{< siteurl "images/workshop/image75.png" >}})
 
 Repeat the process for `spotify-lambda-reports-api` and `spotify-lambda-query-api`. Each function needs the execution role, environment variables, and code appropriate to its task.
 
@@ -40,7 +40,7 @@ Repeat the process for `spotify-lambda-reports-api` and `spotify-lambda-query-ap
 
 Open **Configuration → General configuration → Edit**, set **Memory** to 128 MB and **Timeout** to 3 seconds, and choose **Save**. Athena queries run asynchronously, so the Lambda API does not need to wait for the full ETL or analytics job to finish.
 
-![](/images/workshop/image76.png)
+![]({{< siteurl "images/workshop/image76.png" >}})
 
 **4. Set environment variables**
 
@@ -49,7 +49,7 @@ Open **Configuration → Environment variables → Edit**. The Lambda API may ne
 - **RAW_BUCKET:** `spotify-analytics-raw`
 - **STATUS_TABLE:** `spotify-dataset-status`
 
-![](/images/workshop/image77.png)
+![]({{< siteurl "images/workshop/image77.png" >}})
 
 **5. Deploy the backend code**
 
@@ -63,7 +63,7 @@ Open `spotify-lambda-api`, review the source and Lambda handler on the **Code** 
 | `spotify-lambda-reports-api` | Authorization | Checks Admin/Analyst access and limits Analysts to the active batch. |
 | `spotify-lambda-query-api` | Query API | Handles Spotify data lookup requests. |
 
-![](/images/workshop/image78.png)
+![]({{< siteurl "images/workshop/image78.png" >}})
 
 **6. Create a presigned URL for an upload**
 
@@ -76,7 +76,7 @@ The Lambda API uses an **Amazon S3 presigned URL** so an Admin can upload Spotif
 5. API Gateway returns the URL and upload details to React.
 6. The browser uses the URL to upload the CSV to S3 Raw at `raw/{batch_id}/{filename}`.
 
-![](/images/workshop/image79.png)
+![]({{< siteurl "images/workshop/image79.png" >}})
 
 The presigned URL grants access only to the signed operation and object for its configured lifetime. Check Admin access before issuing a URL, and do not expose the URL or credentials in reports.
 
@@ -90,11 +90,11 @@ After the Lambda Analytics Worker completes its analysis, it stores a JSON repor
 4. Lambda Reports API reads the JSON report from S3 Reports.
 5. The API returns the result to React for display in the dashboard.
 
-![](/images/workshop/image80.png)
+![]({{< siteurl "images/workshop/image80.png" >}})
 
 To test the Reports API, use a test event simulating an authorized Admin. The recorded result was HTTP 200 with status `SUCCESS` and an Amazon Athena report. The reported KPIs were **37,012 artists**, **438,938 tracks**, and **78,172 albums**. The report also includes Top Artists and other statistics for dashboard visualizations.
 
-![](/images/workshop/image81.png)
+![]({{< siteurl "images/workshop/image81.png" >}})
 
 **8. Verify Lambda API authorization**
 
@@ -106,7 +106,7 @@ The system uses Amazon Cognito and AWS Lambda to enforce access for the **Admin*
    - **Analyst:** May access only the active batch.
    - **Other users:** Access is denied.
 
-![](/images/workshop/image82.png)
+![]({{< siteurl "images/workshop/image82.png" >}})
 
 The Reports API was tested to return HTTP 200 for an authorized report request and HTTP 403 when an Analyst attempted to access a batch they were not allowed to view.
 

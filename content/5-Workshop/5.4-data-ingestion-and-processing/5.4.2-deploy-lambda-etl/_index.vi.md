@@ -109,7 +109,7 @@ Bổ sung các quyền cần thiết cho Lambda ETL:
 
 **Bước 6:** Chọn **Create role**.
 
-![](/images/workshop/image25.png)
+![]({{< siteurl "images/workshop/image25.png" >}})
 
 **2. Tạo Lambda ETL Function**
 
@@ -127,9 +127,9 @@ Bổ sung các quyền cần thiết cho Lambda ETL:
 
 **Bước 4:** Chọn **Create function**.
 
-![](/images/workshop/image26.png)
+![]({{< siteurl "images/workshop/image26.png" >}})
 
-![](/images/workshop/image27.png)
+![]({{< siteurl "images/workshop/image27.png" >}})
 
 **3. Cấu hình tài nguyên Lambda**
 
@@ -145,7 +145,7 @@ Bổ sung các quyền cần thiết cho Lambda ETL:
 
 **Bước 4:** Chọn **Save**.
 
-![](/images/workshop/image28.png)
+![]({{< siteurl "images/workshop/image28.png" >}})
 
 **4. Cấu hình thư viện xử lý dữ liệu**
 
@@ -165,11 +165,11 @@ Lambda ETL cần các thư viện hỗ trợ đọc CSV, chuẩn hóa dữ liệ
 
 **Bước 4:** Chọn **Add**.
 
-![](/images/workshop/image29.png)
+![]({{< siteurl "images/workshop/image29.png" >}})
 
-![](/images/workshop/image30.png)
+![]({{< siteurl "images/workshop/image30.png" >}})
 
-![](/images/workshop/image31.png)
+![]({{< siteurl "images/workshop/image31.png" >}})
 
 **5. Cấu hình biến môi trường**
 
@@ -179,7 +179,7 @@ Biến môi trường giúp Lambda truy cập các tài nguyên AWS mà không c
 
 **Bước 2:** Thêm các biến môi trường tương ứng với mã nguồn ETL.
 
-![](/images/workshop/image32.png)
+![]({{< siteurl "images/workshop/image32.png" >}})
 
 **Bước 3:** Chọn **Save**.
 
@@ -205,7 +205,7 @@ Nếu xảy ra lỗi, Lambda ghi thông tin vào CloudWatch Logs và xử lý th
 
 **Bước 4:** Chọn **Deploy** để triển khai mã nguồn.
 
-![](/images/workshop/image33.png)
+![]({{< siteurl "images/workshop/image33.png" >}})
 
 **7. Kết nối Lambda ETL với SQS Ingestion Queue**
 
@@ -222,7 +222,7 @@ Nếu xảy ra lỗi, Lambda ghi thông tin vào CloudWatch Logs và xử lý th
 
 **Bước 4:** Chọn **Add**. Kiểm tra trạng thái Trigger đã chuyển thành **Enabled**.
 
-![](/images/workshop/image34.png)
+![]({{< siteurl "images/workshop/image34.png" >}})
 
 **Kết quả**
 

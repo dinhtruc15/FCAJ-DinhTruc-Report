@@ -28,7 +28,7 @@ Hệ thống sử dụng spotify-lambda-api để xử lý yêu cầu upload và
 
 **Bước 4:** Kiểm tra các policy được gắn và xác nhận Role cung cấp những quyền cần thiết cho chức năng Upload và quản lý batch.
 
-![](/images/workshop/image74.png)
+![]({{< siteurl "images/workshop/image74.png" >}})
 
 **2. Tạo Lambda API Function**
 
@@ -46,7 +46,7 @@ Hệ thống sử dụng spotify-lambda-api để xử lý yêu cầu upload và
 
 **Bước 4:** Chọn **Create function**.
 
-![](/images/workshop/image75.png)
+![]({{< siteurl "images/workshop/image75.png" >}})
 
 Thực hiện tương tự để triển khai spotify-lambda-reports-api và spotify-lambda-query-api theo chức năng của từng API. Mỗi Lambda sử dụng IAM Execution Role, Environment Variables và mã nguồn phù hợp với nghiệp vụ xử lý.
 
@@ -60,7 +60,7 @@ Thực hiện tương tự để triển khai spotify-lambda-reports-api và spo
 
 **Bước 4:** Chọn **Save**.
 
-![](/images/workshop/image76.png)
+![]({{< siteurl "images/workshop/image76.png" >}})
 
 **4. Cấu hình biến môi trường**
 
@@ -71,7 +71,7 @@ Các biến cần thiết có thể bao gồm:
 - **RAW_BUCKET**: `spotify-analytics-raw`
 - **STATUS_TABLE**: `spotify-dataset-status`
 
-![](/images/workshop/image77.png)
+![]({{< siteurl "images/workshop/image77.png" >}})
 
 **5. Triển khai mã nguồn Backend**
 
@@ -93,7 +93,7 @@ Các Lambda Backend đảm nhiệm những chức năng sau:
 | `spotify-lambda-reports-api` | Authorization | Kiểm tra quyền Admin/Analyst và giới hạn Analyst chỉ truy cập Active Batch. |
 | `spotify-lambda-query-api` | Query API | Xử lý các yêu cầu tra cứu dữ liệu Spotify. |
 
-![](/images/workshop/image78.png)
+![]({{< siteurl "images/workshop/image78.png" >}})
 
 **6. Xử lý yêu cầu tạo Presigned URL**
 
@@ -115,7 +115,7 @@ Khi nhận được yêu cầu từ API Gateway, Lambda API kiểm tra quyền n
 
 6.  Trình duyệt sử dụng URL để tải trực tiếp tệp CSV lên S3 Raw theo đường dẫn raw/{batch_id}/{filename}.
 
-![](/images/workshop/image79.png)
+![]({{< siteurl "images/workshop/image79.png" >}})
 
 **Lưu ý:** Presigned URL giới hạn thao tác, đối tượng và thời hạn truy cập theo cấu hình được ký. Lambda API cần kiểm tra quyền Admin trước khi cấp URL, đồng thời không công khai URL hoặc thông tin xác thực trong báo cáo.
 
@@ -137,7 +137,7 @@ Hệ thống sử dụng **AWS Lambda Reports API (spotify-lambda-reports-api)**
 
 5.  Kết quả được trả về React Dashboard để hiển thị các chỉ số và biểu đồ phân tích.
 
-![](/images/workshop/image80.png)
+![]({{< siteurl "images/workshop/image80.png" >}})
 
 **Kiểm tra kết quả:**
 
@@ -153,7 +153,7 @@ Các chỉ số KPI thu được gồm:
 
 Ngoài ra, báo cáo còn cung cấp danh sách Top Artists và các thông tin thống kê phục vụ trực quan hóa dữ liệu trên Spotify Analytics Dashboard.
 
-![](/images/workshop/image81.png)
+![]({{< siteurl "images/workshop/image81.png" >}})
 
 **Kết quả:** Lambda Reports API đã được kiểm thử thành công, xác nhận chức năng truy xuất và cung cấp báo cáo phân tích theo Batch ID.
 
@@ -175,7 +175,7 @@ Trong đó, Admin có quyền truy cập báo cáo của các batch dữ liệu,
 
 - **Người dùng không thuộc hai nhóm:** Bị từ chối quyền truy cập.
 
-![](/images/workshop/image82.png)
+![]({{< siteurl "images/workshop/image82.png" >}})
 
 **Kết quả:** Lambda Reports API thực hiện kiểm tra quyền truy cập theo nhóm người dùng và giới hạn Analyst chỉ được xem báo cáo của Active Batch.
 

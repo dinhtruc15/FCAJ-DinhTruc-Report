@@ -24,7 +24,7 @@ CloudWatch Logs records Lambda executions and errors.
 3. Open a log group and select the Log Stream for the invocation.
 4. Review **START RequestId**, **END RequestId**, **REPORT RequestId**, **Duration**, **Max Memory Used**, and any error messages.
 
-![](/images/workshop/image119.png)
+![]({{< siteurl "images/workshop/image119.png" >}})
 
 **2. Monitor CloudWatch Metrics**
 
@@ -37,7 +37,7 @@ CloudWatch Logs records Lambda executions and errors.
    - **Throttles:** Number of throttled requests.
    - **Concurrent Executions:** Number of concurrent executions.
 
-![](/images/workshop/image120.png)
+![]({{< siteurl "images/workshop/image120.png" >}})
 
 **3. Monitor Amazon SQS and dead-letter queues**
 
@@ -50,9 +50,9 @@ CloudWatch Logs records Lambda executions and errors.
    - **ApproximateAgeOfOldestMessage:** How long the oldest message has been waiting.
 3. Check the DLQs `spotify-ingestion-dlq` and `spotify-analytics-dlq` for messages that failed after the configured retry attempts.
 
-![](/images/workshop/image121.png)
+![]({{< siteurl "images/workshop/image121.png" >}})
 
-![](/images/workshop/image122.png)
+![]({{< siteurl "images/workshop/image122.png" >}})
 
 **4. Check CloudWatch Alarms and Amazon SNS**
 
@@ -66,9 +66,9 @@ CloudWatch Alarms monitor operational metrics and alert when configured threshol
    - **INSUFFICIENT_DATA:** There is not enough data to evaluate the alarm.
 4. Open **Amazon SNS → Topics → Subscriptions** and verify the topic and email subscription used for notifications.
 
-![](/images/workshop/image123.png)
+![]({{< siteurl "images/workshop/image123.png" >}})
 
-![](/images/workshop/image124.png)
+![]({{< siteurl "images/workshop/image124.png" >}})
 
 **5. Test the API and user permissions**
 
@@ -90,9 +90,9 @@ The system uses Amazon Cognito, API Gateway, and Lambda to authenticate users an
 }
 ```
 
-![](/images/workshop/image125.png)
+![]({{< siteurl "images/workshop/image125.png" >}})
 
-![](/images/workshop/image126.png)
+![]({{< siteurl "images/workshop/image126.png" >}})
 
 **6. Check AWS Budgets and costs**
 
@@ -104,7 +104,7 @@ The system uses Amazon Cognito, API Gateway, and Lambda to authenticate users an
    - **Budget alerts:** 3
 3. Compare actual costs with the configured budget and check that the alert email has been verified.
 
-![](/images/workshop/image127.png)
+![]({{< siteurl "images/workshop/image127.png" >}})
 
 AWS Budgets tracks costs and sends alerts; it does not automatically prevent spending above the budget.
 

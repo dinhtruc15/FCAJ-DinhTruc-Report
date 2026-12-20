@@ -21,7 +21,7 @@ Amazon API Gateway provides endpoints for the React application to communicate w
    - **Stage:** `$default`
 4. Review the settings and create the API.
 
-![](/images/workshop/image83.png)
+![]({{< siteurl "images/workshop/image83.png" >}})
 
 **2. Configure API routes**
 
@@ -33,7 +33,7 @@ In `spotify-http-api`, open **Routes** and verify or create routes that match th
 
 Verify each route's HTTP method and path.
 
-![](/images/workshop/image84.png)
+![]({{< siteurl "images/workshop/image84.png" >}})
 
 **3. Integrate API Gateway with AWS Lambda**
 
@@ -45,7 +45,7 @@ Open **Integrations** in `spotify-http-api` and verify the Lambda integration fo
 
 For `GET /reports/{batchId}`, verify the integration targets `spotify-lambda-reports-api`. Check that **Payload format version 2.0** is configured and API Gateway is allowed to invoke the Lambda function.
 
-![](/images/workshop/image85.png)
+![]({{< siteurl "images/workshop/image85.png" >}})
 
 **4. Configure a JWT Authorizer**
 
@@ -62,7 +62,7 @@ The issuer URL has this format: <https://cognito-idp.ap-southeast-2.amazonaws.co
 
 4. Choose **Create**.
 
-![](/images/workshop/image86.png)
+![]({{< siteurl "images/workshop/image86.png" >}})
 
 **5. Assign the JWT Authorizer to routes**
 
@@ -71,7 +71,7 @@ In **Authorization**, select the routes to protect and assign the JWT Authorizer
 - **Admin:** Can manage data and access reports.
 - **Analyst:** Can view reports for the active batch only.
 
-![](/images/workshop/image87.png)
+![]({{< siteurl "images/workshop/image87.png" >}})
 
 **6. Configure CORS**
 
@@ -84,7 +84,7 @@ CORS allows the browser-based React application hosted on AWS Amplify to call AP
    - **Access-Control-Allow-Headers:** Content-Type and Authorization
 3. Choose **Save**.
 
-![](/images/workshop/image88.png)
+![]({{< siteurl "images/workshop/image88.png" >}})
 
 **7. Check the Invoke URL**
 
@@ -92,7 +92,7 @@ CORS allows the browser-based React application hosted on AWS Amplify to call AP
 2. Copy the API's Invoke URL. It has a format like `https://21u2i4ijb3.execute-api.ap-southeast-2.amazonaws.com/`.
 3. Use this URL in the React application to send requests to the backend.
 
-![](/images/workshop/image89.png)
+![]({{< siteurl "images/workshop/image89.png" >}})
 
 **Result**
 

@@ -16,7 +16,7 @@ The React dashboard is the main interface for Spotify Analytics. Users can sign 
 2. Initialize the React application with the frontend build tool used by the project.
 3. Install the libraries needed for the interface, API requests, and charts, including React, Chart.js, and related packages.
 
-![](/images/workshop/image90.png)
+![]({{< siteurl "images/workshop/image90.png" >}})
 
 **2. Build the website interface**
 
@@ -30,7 +30,7 @@ The application provides these main features:
 
 Build the navigation, content, and dashboard layout. Add KPI components for Total Artists, Total Tracks, and Total Albums, then use Chart.js to display analysis results. Check the rendered data in a browser.
 
-![](/images/workshop/image91.png)
+![]({{< siteurl "images/workshop/image91.png" >}})
 
 **3. Integrate Amazon Cognito**
 
@@ -43,7 +43,7 @@ Show features appropriate to each role:
 
 Role-based UI helps users navigate the application, but Lambda must still enforce access permissions on the backend.
 
-![](/images/workshop/image92.png)
+![]({{< siteurl "images/workshop/image92.png" >}})
 
 **4. Integrate data upload**
 
@@ -55,7 +55,7 @@ The Upload feature lets Admin users send Spotify CSV files to the system with pr
 4. The browser sends an HTTP PUT request directly to Amazon S3 Raw.
 5. The system receives the data and starts ETL processing through SQS.
 
-![](/images/workshop/image93.png)
+![]({{< siteurl "images/workshop/image93.png" >}})
 
 **5. Display Spotify analytics reports**
 
@@ -68,7 +68,7 @@ After ETL and the Analytics Worker finish, the JSON report is stored in S3 Repor
 
 The tested report included **37,012 artists**, **438,938 tracks**, and **78,172 albums**. Top Artists data is also available for display.
 
-![](/images/workshop/image94.png)
+![]({{< siteurl "images/workshop/image94.png" >}})
 
 **Result**
 

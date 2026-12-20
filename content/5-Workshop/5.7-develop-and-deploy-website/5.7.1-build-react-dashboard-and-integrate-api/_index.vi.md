@@ -20,7 +20,7 @@ React Dashboard là giao diện chính của hệ thống Spotify Analytics, cho
 
 **Bước 3:** Cài đặt các thư viện phục vụ xây dựng giao diện, gọi API và hiển thị biểu đồ, bao gồm React, Chart.js và các thư viện liên quan.
 
-![](/images/workshop/image90.png)
+![]({{< siteurl "images/workshop/image90.png" >}})
 
 **2. Xây dựng giao diện Website**
 
@@ -40,7 +40,7 @@ React Dashboard là giao diện chính của hệ thống Spotify Analytics, cho
 
 **Bước 4:** Kiểm tra khả năng hiển thị dữ liệu trên trình duyệt.
 
-![](/images/workshop/image91.png)
+![]({{< siteurl "images/workshop/image91.png" >}})
 
 **3. Tích hợp Amazon Cognito**
 
@@ -62,7 +62,7 @@ Amazon Cognito được sử dụng để xác thực người dùng trước kh
 
 Việc giới hạn giao diện theo vai trò giúp người dùng thao tác thuận tiện hơn. Quyền truy cập thực tế vẫn được kiểm tra tại Lambda Backend.
 
-![](/images/workshop/image92.png)
+![]({{< siteurl "images/workshop/image92.png" >}})
 
 **5. Tích hợp chức năng Upload dữ liệu**
 
@@ -80,7 +80,7 @@ Chức năng Upload cho phép Admin tải các tệp CSV Spotify vào hệ thố
 
 5.  Hệ thống tiếp nhận dữ liệu và kích hoạt quy trình xử lý ETL thông qua SQS.
 
-![](/images/workshop/image93.png)
+![]({{< siteurl "images/workshop/image93.png" >}})
 
 **6. Hiển thị báo cáo phân tích Spotify**
 
@@ -108,7 +108,7 @@ Các chỉ số phân tích đã được kiểm thử thành công bao gồm:
 
 Ngoài ra, dữ liệu Top Artists có thể được sử dụng để hiển thị danh sách nghệ sĩ nổi bật trên Dashboard.
 
-![](/images/workshop/image94.png)
+![]({{< siteurl "images/workshop/image94.png" >}})
 
 **Kết quả**
 

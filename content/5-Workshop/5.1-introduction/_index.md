@@ -22,7 +22,7 @@ The **Spotify Event-Driven Serverless Data Analytics & Insights on AWS** worksho
 
 The system uses a serverless, event-driven architecture. Data is uploaded to Amazon S3, processed automatically through SQS and Lambda, analyzed with Athena, and displayed on a React dashboard.
 
-![](/images/workshop/image1.png)
+![]({{< siteurl "images/workshop/image1.png" >}})
 
 **Workshop flow**
 
@@ -70,7 +70,7 @@ To help control costs:
 - Look up data through serverless APIs.
 - Monitor system activity and processing status.
 
-![](/images/workshop/image2.png)
+![]({{< siteurl "images/workshop/image2.png" >}})
 
 **Next step**
 

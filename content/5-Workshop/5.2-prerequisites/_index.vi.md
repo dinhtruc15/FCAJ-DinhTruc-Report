@@ -28,7 +28,7 @@ node --version
 npm –version
 ```
 
-![](/images/workshop/image3.png)
+![]({{< siteurl "images/workshop/image3.png" >}})
 
 **2. Python**
 
@@ -44,7 +44,7 @@ python --version
 python -m pip --version
 ```
 
-![](/images/workshop/image4.png)
+![]({{< siteurl "images/workshop/image4.png" >}})
 
 **3. Git**
 
@@ -56,7 +56,7 @@ Kiểm tra phiên bản:
 git –version
 ```
 
-![](/images/workshop/image5.png)
+![]({{< siteurl "images/workshop/image5.png" >}})
 
 **4. Visual Studio Code**
 
@@ -86,7 +86,7 @@ Nếu chưa có tài khoản, thực hiện đăng ký tại <https://aws.amazon
 
 **Bước 3:** Kiểm tra giao diện AWS Management Console sau khi đăng nhập thành công.
 
-![](/images/workshop/image6.png)
+![]({{< siteurl "images/workshop/image6.png" >}})
 
 **2. Chuẩn bị quyền truy cập IAM**
 
@@ -98,7 +98,7 @@ AWS Identity and Access Management (IAM) được sử dụng để quản lý d
 
 **Bước 3:** Kiểm tra các Permissions cần thiết để tạo và quản lý tài nguyên của Workshop.
 
-![](/images/workshop/image7.png)
+![]({{< siteurl "images/workshop/image7.png" >}})
 
 **3. Chuẩn bị GitHub và mã nguồn dự án**
 
@@ -110,7 +110,7 @@ GitHub được sử dụng để lưu trữ và quản lý mã nguồn ứng d�
 
 - Chuẩn bị Repository cho dự án.
 
-![](/images/workshop/image8.png)
+![]({{< siteurl "images/workshop/image8.png" >}})
 
 **6. Chuẩn bị bộ dữ liệu Spotify**
 
@@ -122,7 +122,7 @@ Workshop sử dụng ba tập dữ liệu âm nhạc Spotify dưới định d�
 
 Các tệp dữ liệu được sử dụng làm đầu vào cho quy trình ETL, chuyển đổi sang định dạng Parquet và phân tích bằng Amazon Athena.
 
-![](/images/workshop/image9.png)
+![]({{< siteurl "images/workshop/image9.png" >}})
 
 **7. Thiết lập ngân sách AWS**
 
@@ -134,7 +134,7 @@ Sử dụng AWS Budgets để theo dõi và kiểm soát chi phí trong quá tr�
 
 - Nhận thông báo qua Email.
 
-![](/images/workshop/image10.png)
+![]({{< siteurl "images/workshop/image10.png" >}})
 
 Sau khi hoàn thành các bước chuẩn bị, chúng ta sẽ tiến hành 5.3. Cấu hình Amazon S3 để xây dựng hệ thống lưu trữ dữ liệu Raw, Curated và Reports.
 

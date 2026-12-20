@@ -14,7 +14,7 @@ When CSV files are uploaded to Amazon S3 Raw, an object-created event is sent to
 
 Amazon DynamoDB tracks each batch and dataset's processing status. When the Artists, Tracks, and Albums datasets for a batch are all ready, Lambda ETL sends an analytics request to the SQS Analytics Queue.
 
-![](/images/workshop/image17.png)
+![]({{< siteurl "images/workshop/image17.png" >}})
 
 **Main components**
 

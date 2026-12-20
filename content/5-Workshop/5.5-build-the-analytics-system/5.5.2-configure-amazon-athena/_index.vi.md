@@ -26,7 +26,7 @@ Trong dự án, Athena truy vấn các bảng Spotify thông qua AWS Glue Data C
 
 - Workgroup: Workgroup sử dụng trong dự án, ví dụ primary.
 
-![](/images/workshop/image45.png)
+![]({{< siteurl "images/workshop/image45.png" >}})
 
 **2. Cấu hình vị trí lưu kết quả truy vấn**
 
@@ -44,7 +44,7 @@ s3://spotify-analytics-reports/athena-results/
 
 Sau khi lưu, hệ thống hiển thị thông báo **Settings successfully updated**, xác nhận vị trí lưu kết quả truy vấn đã được thiết lập thành công.
 
-![](/images/workshop/image46.png)
+![]({{< siteurl "images/workshop/image46.png" >}})
 
 **3. Kiểm tra truy vấn dữ liệu Spotify**
 
@@ -63,7 +63,7 @@ LIMIT 10;
 
 Sau khi truy vấn thành công, Athena hiển thị dữ liệu tương ứng trong phần **Query results**.
 
-![](/images/workshop/image47.png)
+![]({{< siteurl "images/workshop/image47.png" >}})
 
 **Bước tiếp theo**
 

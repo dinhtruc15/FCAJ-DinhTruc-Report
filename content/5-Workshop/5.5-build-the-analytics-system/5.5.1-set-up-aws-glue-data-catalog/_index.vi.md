@@ -25,7 +25,7 @@ AWS Glue Data Catalog được sử dụng để quản lý metadata của dữ 
 
 **Bước 5:** Chọn **Create database** để hoàn tất.
 
-![](/images/workshop/image43.png)
+![]({{< siteurl "images/workshop/image43.png" >}})
 
 **2. Thiết lập AWS Glue Data Catalog:**
 
@@ -39,7 +39,7 @@ AWS Glue Data Catalog được sử dụng để quản lý metadata của dữ 
 
 **Bước 5:** Xác nhận Data Catalog đã sẵn sàng để Amazon Athena thực hiện truy vấn.
 
-![](/images/workshop/image44.png)
+![]({{< siteurl "images/workshop/image44.png" >}})
 
 **Kết quả**
 

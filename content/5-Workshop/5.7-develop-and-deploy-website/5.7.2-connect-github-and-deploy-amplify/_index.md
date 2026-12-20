@@ -16,7 +16,7 @@ AWS Amplify Hosting deploys the Spotify Analytics React application to the web. 
 2. Push the React application from your computer to the repository.
 3. Confirm that the source is on the `main` branch.
 
-![](/images/workshop/image95.png)
+![]({{< siteurl "images/workshop/image95.png" >}})
 
 **2. Create an AWS Amplify app**
 
@@ -25,7 +25,7 @@ AWS Amplify Hosting deploys the Spotify Analytics React application to the web. 
 3. Authorize the GitHub connection if prompted.
 4. Select the Spotify Analytics repository and the `main` branch.
 
-![](/images/workshop/image96.png)
+![]({{< siteurl "images/workshop/image96.png" >}})
 
 **3. Configure the Amplify app**
 
@@ -39,13 +39,13 @@ Review the app settings:
 
 Check the detected build settings and confirm that the output directory matches the build tool used by the project. Save the configuration and continue with deployment.
 
-![](/images/workshop/image97.png)
+![]({{< siteurl "images/workshop/image97.png" >}})
 
-![](/images/workshop/image98.png)
+![]({{< siteurl "images/workshop/image98.png" >}})
 
-![](/images/workshop/image99.png)
+![]({{< siteurl "images/workshop/image99.png" >}})
 
-![](/images/workshop/image100.png)
+![]({{< siteurl "images/workshop/image100.png" >}})
 
 **4. Configure environment variables**
 
@@ -60,7 +60,7 @@ Frontend configuration can be stored as AWS Amplify environment variables.
    - **VITE_COGNITO_USER_POOL_ID:** `ap-southeast-2_oEqzic73g`
 4. Save the settings. If a build-time variable changes, redeploy so the website uses its new value.
 
-![](/images/workshop/image101.png)
+![]({{< siteurl "images/workshop/image101.png" >}})
 
 **5. Build and deploy the website**
 
@@ -77,11 +77,11 @@ Amplify provides a default domain after deployment.
 2. Open the domain for the `main` branch.
 3. Check the Spotify Analytics website and sign in to verify dashboard access.
 
-![](/images/workshop/image102.png)
+![]({{< siteurl "images/workshop/image102.png" >}})
 
-![](/images/workshop/image103.png)
+![]({{< siteurl "images/workshop/image103.png" >}})
 
-![](/images/workshop/image104.png)
+![]({{< siteurl "images/workshop/image104.png" >}})
 
 **7. Verify GitHub automatic deployments**
 
@@ -92,7 +92,7 @@ When automatic builds are enabled, pushes to `main` can trigger a new deployment
 3. In AWS Amplify, check the deployment history for `main`.
 4. Verify the website after deployment completes.
 
-![](/images/workshop/image105.png)
+![]({{< siteurl "images/workshop/image105.png" >}})
 
 **Result**
 

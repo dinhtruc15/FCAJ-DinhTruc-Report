@@ -20,7 +20,7 @@ pre: "<b>2. </b>"
 | Lê An Bình     | 23133007 | 23133007@student.hcmute.edu.vn |
 | Thái Đinh Trúc | 23133081 | 23133081@student.hcmute.edu.vn |
 
-![Team](/images/proposal/team.png)
+![Team]({{< siteurl "images/proposal/team.png" >}})
 
 ## Nội dung
 
@@ -95,7 +95,7 @@ Nhóm đề xuất xây dựng Spotify Event-Driven Serverless Data Analytics & 
 **Lớp giám sát và bảo mật:** IAM giới hạn quyền giữa dịch vụ; CloudWatch theo dõi logs/metrics; SQS DLQ giữ thông điệp lỗi theo cấu hình; AWS Budgets hỗ trợ cảnh báo chi phí.
 
 ### 4.2. Sơ đồ kiến trúc tổng thể
-![Sơ đồ kiến trúc tổng thể của hệ thống Spotify trên AWS](/images/proposal/spotify-architecture.png)
+![Sơ đồ kiến trúc tổng thể của hệ thống Spotify trên AWS]({{< siteurl "images/proposal/spotify-architecture.png" >}})
 
 ### 4.3. Quy trình xử lý dữ liệu
 - Đăng nhập: Admin hoặc Analyst mở website và xác thực bằng Cognito.

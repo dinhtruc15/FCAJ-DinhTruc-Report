@@ -16,7 +16,7 @@ Theo kiến trúc của dự án, dữ liệu được tổ chức trong ba buck
 - **`spotify-analytics-curated`**: Lưu dữ liệu Parquet sau khi được Lambda ETL kiểm tra và chuẩn hóa.
 - **`spotify-analytics-reports`**: Lưu báo cáo JSON do Lambda Analytics Worker tạo, phục vụ hiển thị trên Dashboard.
 
-![](/images/workshop/image11.png)
+![]({{< siteurl "images/workshop/image11.png" >}})
 
 **1. Tạo S3 Raw Bucket**
 
@@ -35,9 +35,9 @@ Theo kiến trúc của dự án, dữ liệu được tổ chức trong ba buck
 
 **Bước 4:** Kiểm tra cấu hình và chọn **Create bucket**.
 
-![](/images/workshop/image12.png)
+![]({{< siteurl "images/workshop/image12.png" >}})
 
-![](/images/workshop/image13.png)
+![]({{< siteurl "images/workshop/image13.png" >}})
 
 **2. Tạo S3 Curated và S3 Reports**
 
@@ -52,7 +52,7 @@ Thực hiện lại các bước tạo bucket ở trên để chuẩn bị hai k
 
 Ở bước này, Curated và Reports có thể chưa chứa dữ liệu. Theo luồng thiết kế, Lambda ETL sẽ ghi dữ liệu vào Curated, còn Lambda Analytics Worker sẽ ghi báo cáo vào Reports trong các phần triển khai sau.
 
-![](/images/workshop/image14.png)
+![]({{< siteurl "images/workshop/image14.png" >}})
 
 **3. Cấu hình CORS cho S3 Raw**
 
@@ -64,7 +64,7 @@ Thực hiện lại các bước tạo bucket ở trên để chuẩn bị hai k
 
 **Bước 3:** Nhập cấu hình phù hợp với Website.
 
-![](/images/workshop/image15.png)
+![]({{< siteurl "images/workshop/image15.png" >}})
 
 **Bước 4: Chọn Save changes.**
 
@@ -80,7 +80,7 @@ Bước này dùng AWS Console để kiểm tra việc lưu trữ dữ liệu. C
 
 **Bước 4:** Kiểm tra thông báo tải lên thành công, sau đó quay lại tab **Objects** để xác nhận các tệp đã xuất hiện.
 
-![](/images/workshop/image16.png)
+![]({{< siteurl "images/workshop/image16.png" >}})
 
 **Bước tiếp theo**
 

@@ -17,7 +17,7 @@ pre: "<b>2. </b>"
 | Trần Thảo Tiến | 23133076 | 23133076@student.hcmute.edu.vn |
 | Lê An Bình | 23133007 | 23133007@student.hcmute.edu.vn |
 | Thái Đinh Trúc | 23133081 | 23133081@student.hcmute.edu.vn |
-![Team](/images/proposal/team.png)
+![Team]({{< siteurl "images/proposal/team.png" >}})
 ## Contents
 
 1. [Problem Overview](#1-problem-overview)
@@ -86,7 +86,7 @@ We propose **Spotify Event-Driven Serverless Data Analytics & Insights on AWS**,
 
 ### 4.2. Overall Architecture Diagram
 
-![Overall architecture of the Spotify system on AWS](/images/proposal/spotify-architecture.png)
+![Overall architecture of the Spotify system on AWS]({{< siteurl "images/proposal/spotify-architecture.png" >}})
 
 ### 4.3. Data Processing Workflow
 

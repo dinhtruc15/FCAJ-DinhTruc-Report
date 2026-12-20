@@ -23,9 +23,9 @@ The AWS Lambda Analytics Worker automates Spotify data analysis. When it receive
    - **Amazon S3 Reports:** `PutObject` and the permissions needed to read/write Athena results
 5. Name the role `spotify-analytics-worker-role` and choose **Create role**.
 
-![](/images/workshop/image57.png)
+![]({{< siteurl "images/workshop/image57.png" >}})
 
-![](/images/workshop/image58.png)
+![]({{< siteurl "images/workshop/image58.png" >}})
 
 **2. Create the Lambda Analytics Worker**
 
@@ -39,13 +39,13 @@ The AWS Lambda Analytics Worker automates Spotify data analysis. When it receive
    - **Existing role:** `spotify-analytics-worker-role`
 4. Choose **Create function**.
 
-![](/images/workshop/image59.png)
+![]({{< siteurl "images/workshop/image59.png" >}})
 
 **3. Configure the Lambda function**
 
 Open **Configuration → General configuration → Edit** and set **Memory** to 512 MB, **Timeout** to 5 minutes, and **Ephemeral storage** to 512 MB. Choose **Save**.
 
-![](/images/workshop/image60.png)
+![]({{< siteurl "images/workshop/image60.png" >}})
 
 **4. Configure environment variables**
 
@@ -57,13 +57,13 @@ Open **Configuration → Environment variables → Edit** and set the values use
 - **REPORTS_BUCKET:** `spotify-analytics-reports`
 - **STATUS_TABLE:** `spotify-dataset-status`
 
-![](/images/workshop/image61.png)
+![]({{< siteurl "images/workshop/image61.png" >}})
 
 **5. Deploy the Analytics Worker code**
 
 Open the Lambda function's **Code** tab, deploy the project's Analytics Worker source, verify the Lambda handler, and choose **Deploy**.
 
-![](/images/workshop/image62.png)
+![]({{< siteurl "images/workshop/image62.png" >}})
 
 **6. Connect the SQS Analytics Queue**
 
@@ -75,7 +75,7 @@ Open the Lambda function's **Code** tab, deploy the project's Analytics Worker s
    - **Activate trigger:** Enabled
 3. Choose **Add**.
 
-![](/images/workshop/image63.png)
+![]({{< siteurl "images/workshop/image63.png" >}})
 
 **7. Verify analytics execution**
 
@@ -87,13 +87,13 @@ Send an analytics request through the batch workflow configured in section 5.4, 
 - Writes a report to S3 Reports.
 - Updates the analytics status.
 
-![](/images/workshop/image64.png)
+![]({{< siteurl "images/workshop/image64.png" >}})
 
 **8. Verify the report in S3 Reports**
 
 Open Amazon S3, choose `spotify-analytics-reports`, and check for the JSON file created after a successful analysis.
 
-![](/images/workshop/image65.png)
+![]({{< siteurl "images/workshop/image65.png" >}})
 
 **Result**
 

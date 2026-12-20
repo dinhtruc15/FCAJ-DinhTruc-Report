@@ -10,39 +10,39 @@ translationKey: "spotify-5-5-3"
 
 **Tính tổng nghệ sĩ, bài hát và album** 
 
-![](/images/workshop/image48.png)
+![]({{< siteurl "images/workshop/image48.png" >}})
 
 T**op 10 nghệ sĩ theo followers** .
 
-![](/images/workshop/image49.png)
+![]({{< siteurl "images/workshop/image49.png" >}})
 
 **Số lượng bài hát phát hành theo năm** 
 
-![](/images/workshop/image50.png)
+![]({{< siteurl "images/workshop/image50.png" >}})
 
 **Top 10 Tracks** .
 
-![](/images/workshop/image51.png)
+![]({{< siteurl "images/workshop/image51.png" >}})
 
 **Track Popularity Distribution** 
 
-![](/images/workshop/image52.png)
+![]({{< siteurl "images/workshop/image52.png" >}})
 
 **Phân tích Top 10 Genres** 
 
-![](/images/workshop/image53.png)
+![]({{< siteurl "images/workshop/image53.png" >}})
 
 **Average Artist Popularity by Genre** 
 
-![](/images/workshop/image54.png)
+![]({{< siteurl "images/workshop/image54.png" >}})
 
 **Albums Released by Year** 
 
-![](/images/workshop/image55.png)
+![]({{< siteurl "images/workshop/image55.png" >}})
 
 **Track Duration Distribution** 
 
-![](/images/workshop/image56.png)
+![]({{< siteurl "images/workshop/image56.png" >}})
 
 **Kết quả**
 

@@ -29,11 +29,11 @@ Trước tiên, chúng ta tạo các Dead-Letter Queue để lưu trữ những 
 - **Message retention period**: 14 days
 - **Encryption**: SSE-SQS
 
-![](/images/workshop/image18.png)
+![]({{< siteurl "images/workshop/image18.png" >}})
 
 **Bước 6:** Thực hiện tương tự để tạo Analytics Dead-Letter Queue với tên:
 
-![](/images/workshop/image19.png)
+![]({{< siteurl "images/workshop/image19.png" >}})
 
 **2. Tạo Ingestion Queue**
 
@@ -53,7 +53,7 @@ Ingestion Queue tiếp nhận các sự kiện Object Created từ Amazon S3 Raw
 
 Visibility timeout cần phù hợp với thời gian thực thi của Lambda ETL. AWS khuyến nghị đặt tối thiểu bằng sáu lần Lambda timeout, cộng thêm thời gian batching window nếu có.
 
-![](/images/workshop/image20.png)
+![]({{< siteurl "images/workshop/image20.png" >}})
 
 **Bước 3:** Tại phần **Dead-letter queue**:
 
@@ -65,7 +65,7 @@ Visibility timeout cần phù hợp với thời gian thực thi của Lambda ET
 
 **Bước 4:** Chọn **Create queue**.
 
-![](/images/workshop/image21.png)
+![]({{< siteurl "images/workshop/image21.png" >}})
 
 **3. Cấu hình Access Policy cho Ingestion Queue**
 
@@ -113,7 +113,7 @@ Visibility timeout cần phù hợp với thời gian thực thi của Lambda ET
 
 **Bước 4:** Chọn **Save** để lưu cấu hình.
 
-![](/images/workshop/image22.png)
+![]({{< siteurl "images/workshop/image22.png" >}})
 
 **4. Tạo Analytics Queue**
 
@@ -134,7 +134,7 @@ Analytics Queue tiếp nhận yêu cầu phân tích từ Lambda ETL sau khi c�
 
 **Bước 3:** Chọn **Create queue**.
 
-![](/images/workshop/image23.png)
+![]({{< siteurl "images/workshop/image23.png" >}})
 
 **5. Tạo bảng Amazon DynamoDB**
 
@@ -156,7 +156,7 @@ Amazon DynamoDB được sử dụng để lưu thông tin batch, trạng thái 
 
 **Bước 5:** Chờ đến khi trạng thái của bảng chuyển thành **Active**.
 
-![](/images/workshop/image24.png)
+![]({{< siteurl "images/workshop/image24.png" >}})
 
 **6. Cấu trúc dữ liệu quản lý batch**
 

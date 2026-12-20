@@ -21,7 +21,7 @@ node --version
 npm --version
 ```
 
-![](/images/workshop/image3.png)
+![]({{< siteurl "images/workshop/image3.png" >}})
 
 **2. Python**
 
@@ -32,7 +32,7 @@ python --version
 python -m pip --version
 ```
 
-![](/images/workshop/image4.png)
+![]({{< siteurl "images/workshop/image4.png" >}})
 
 **3. Git**
 
@@ -42,7 +42,7 @@ Download and install Git from <https://git-scm.com/> and verify it:
 git --version
 ```
 
-![](/images/workshop/image5.png)
+![]({{< siteurl "images/workshop/image5.png" >}})
 
 **4. Visual Studio Code**
 
@@ -54,19 +54,19 @@ Use Visual Studio Code (<https://code.visualstudio.com/>) as the frontend and ba
 
 Sign in to an active AWS account at <https://aws.amazon.com/> or create one there. In the upper-right navigation, choose the AWS Region for workshop resources and confirm that the AWS Management Console opens successfully.
 
-![](/images/workshop/image6.png)
+![]({{< siteurl "images/workshop/image6.png" >}})
 
 **2. Prepare IAM permissions**
 
 AWS Identity and Access Management (IAM) controls access to AWS resources. Open the IAM console, use an IAM user or role that is authorized to deploy the workshop, and confirm that it can create and manage the required resources.
 
-![](/images/workshop/image7.png)
+![]({{< siteurl "images/workshop/image7.png" >}})
 
 **3. Prepare GitHub and the project source**
 
 Sign in to <https://github.com/> and prepare a repository for the Spotify Analytics project.
 
-![](/images/workshop/image8.png)
+![]({{< siteurl "images/workshop/image8.png" >}})
 
 **4. Prepare the Spotify datasets**
 
@@ -78,13 +78,13 @@ The workshop uses three CSV datasets:
 
 These files are inputs to the ETL pipeline. The pipeline converts them to Parquet for analysis with Amazon Athena.
 
-![](/images/workshop/image9.png)
+![]({{< siteurl "images/workshop/image9.png" >}})
 
 **5. Set an AWS budget**
 
 Use AWS Budgets to monitor costs during the workshop. The target budget is **USD 200**. Configure cost alert thresholds and email notifications.
 
-![](/images/workshop/image10.png)
+![]({{< siteurl "images/workshop/image10.png" >}})
 
 After preparing these items, continue to section 5.3 to configure Amazon S3 for Raw, Curated, and Reports data.
 

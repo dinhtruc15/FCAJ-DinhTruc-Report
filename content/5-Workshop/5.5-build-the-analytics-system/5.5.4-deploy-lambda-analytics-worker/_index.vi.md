@@ -32,9 +32,9 @@ Khi nhận được thông điệp từ SQS Analytics Queue, Lambda Analytics Wo
 
 **Bước 6:** Chọn **Create role**.
 
-![](/images/workshop/image57.png)
+![]({{< siteurl "images/workshop/image57.png" >}})
 
-![](/images/workshop/image58.png)
+![]({{< siteurl "images/workshop/image58.png" >}})
 
 **2. Tạo Lambda Analytics Worker**
 
@@ -52,7 +52,7 @@ Khi nhận được thông điệp từ SQS Analytics Queue, Lambda Analytics Wo
 
 **Bước 4:** Chọn **Create function**.
 
-![](/images/workshop/image59.png)
+![]({{< siteurl "images/workshop/image59.png" >}})
 
 **3. Cấu hình Lambda**
 
@@ -66,7 +66,7 @@ Khi nhận được thông điệp từ SQS Analytics Queue, Lambda Analytics Wo
 
 **Bước 3:** Chọn **Save**.
 
-![](/images/workshop/image60.png)
+![]({{< siteurl "images/workshop/image60.png" >}})
 
 **4. Cấu hình biến môi trường**
 
@@ -78,7 +78,7 @@ Truy cập **Configuration → Environment variables → Edit**.
 - **REPORTS_BUCKET**: `spotify-analytics-reports`
 - **STATUS_TABLE**: `spotify-dataset-status`
 
-![](/images/workshop/image61.png)
+![]({{< siteurl "images/workshop/image61.png" >}})
 
 **5. Triển khai mã nguồn Analytics Worker**
 
@@ -88,7 +88,7 @@ Truy cập **Configuration → Environment variables → Edit**.
 
 **Bước 3:** Kiểm tra Lambda Handler và chọn **Deploy**.
 
-![](/images/workshop/image62.png)
+![]({{< siteurl "images/workshop/image62.png" >}})
 
 **6. Kết nối SQS Analytics Queue**
 
@@ -105,7 +105,7 @@ Truy cập **Configuration → Environment variables → Edit**.
 
 **Bước 4:** Chọn **Add**.
 
-![](/images/workshop/image63.png)
+![]({{< siteurl "images/workshop/image63.png" >}})
 
 **7. Kiểm tra quá trình phân tích**
 
@@ -125,7 +125,7 @@ Truy cập **Configuration → Environment variables → Edit**.
 
 - Cập nhật trạng thái phân tích.
 
-![](/images/workshop/image64.png)
+![]({{< siteurl "images/workshop/image64.png" >}})
 
 **8. Kiểm tra báo cáo trong S3 Reports**
 
@@ -135,7 +135,7 @@ Truy cập **Configuration → Environment variables → Edit**.
 
 **Bước 3:** Kiểm tra tệp JSON được tạo sau khi phân tích thành công.
 
-![](/images/workshop/image65.png)
+![]({{< siteurl "images/workshop/image65.png" >}})
 
 **Kết quả**
 

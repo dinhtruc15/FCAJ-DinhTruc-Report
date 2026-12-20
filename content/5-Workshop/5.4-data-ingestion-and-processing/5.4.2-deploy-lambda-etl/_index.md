@@ -28,7 +28,7 @@ AWS Lambda ETL is the main data processing component. It receives messages from 
 
 5. Name the role `spotify-lambda-etl-role` and choose **Create role**.
 
-![](/images/workshop/image25.png)
+![]({{< siteurl "images/workshop/image25.png" >}})
 
 **2. Create the Lambda ETL function**
 
@@ -41,15 +41,15 @@ AWS Lambda ETL is the main data processing component. It receives messages from 
    - **Existing role:** `spotify-lambda-etl-role`
 3. Choose **Create function**.
 
-![](/images/workshop/image26.png)
+![]({{< siteurl "images/workshop/image26.png" >}})
 
-![](/images/workshop/image27.png)
+![]({{< siteurl "images/workshop/image27.png" >}})
 
 **3. Configure Lambda resources**
 
 Open the new function and choose **Configuration → General configuration → Edit**. Set **Memory** to 512 MB, **Timeout** to 5 minutes, and **Ephemeral storage** to 2048 MB. Choose **Save**.
 
-![](/images/workshop/image28.png)
+![]({{< siteurl "images/workshop/image28.png" >}})
 
 **4. Configure data processing libraries**
 
@@ -65,17 +65,17 @@ For pandas and pyarrow, use a compatible Lambda Layer or package the libraries w
 2. Select a layer containing the required libraries that matches the Python runtime and architecture.
 3. Choose **Add**.
 
-![](/images/workshop/image29.png)
+![]({{< siteurl "images/workshop/image29.png" >}})
 
-![](/images/workshop/image30.png)
+![]({{< siteurl "images/workshop/image30.png" >}})
 
-![](/images/workshop/image31.png)
+![]({{< siteurl "images/workshop/image31.png" >}})
 
 **5. Set environment variables**
 
 Open **Configuration → Environment variables → Edit** and add the variables required by the ETL source code. Choose **Save**.
 
-![](/images/workshop/image32.png)
+![]({{< siteurl "images/workshop/image32.png" >}})
 
 **6. Deploy Lambda ETL source code**
 
@@ -90,7 +90,7 @@ If an error occurs, Lambda writes details to CloudWatch Logs and SQS applies its
 
 3. Choose **Deploy**.
 
-![](/images/workshop/image33.png)
+![]({{< siteurl "images/workshop/image33.png" >}})
 
 **7. Connect Lambda ETL to the SQS Ingestion Queue**
 
@@ -102,7 +102,7 @@ If an error occurs, Lambda writes details to CloudWatch Logs and SQS applies its
    - **Batch window:** None
 3. Choose **Add** and verify that the trigger is **Enabled**.
 
-![](/images/workshop/image34.png)
+![]({{< siteurl "images/workshop/image34.png" >}})
 
 **Result**
 

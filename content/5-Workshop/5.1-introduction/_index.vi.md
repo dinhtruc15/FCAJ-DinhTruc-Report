@@ -28,7 +28,7 @@ Workshop **Spotify Event-Driven Serverless Data Analytics & Insights on AWS** h�
 
 Hệ thống sử dụng kiến trúc Event-Driven Serverless, trong đó dữ liệu được tải lên Amazon S3, tự động xử lý qua SQS và Lambda, sau đó phân tích bằng Athena và hiển thị kết quả trên React Dashboard.
 
-![](/images/workshop/image1.png)
+![]({{< siteurl "images/workshop/image1.png" >}})
 
 **Quy trình Workshop**
 
@@ -102,7 +102,7 @@ Các dịch vụ có thể phát sinh chi phí gồm Amazon S3, AWS Lambda, API 
 
 - Giám sát hoạt động và trạng thái xử lý hệ thống.
 
-![](/images/workshop/image2.png)
+![]({{< siteurl "images/workshop/image2.png" >}})
 
 **Bước tiếp theo**
 

@@ -19,7 +19,7 @@ Amazon Athena is a serverless query service that uses SQL to analyze data in Ama
    - **Database:** `spotify_analytics`
    - **Workgroup:** The workgroup used by the project, such as `primary`
 
-![](/images/workshop/image45.png)
+![]({{< siteurl "images/workshop/image45.png" >}})
 
 **2. Configure the query result location**
 
@@ -33,7 +33,7 @@ Athena needs an Amazon S3 location for query results unless the workgroup uses m
 
 4. Choose **Save**. The console should report **Settings successfully updated**.
 
-![](/images/workshop/image46.png)
+![]({{< siteurl "images/workshop/image46.png" >}})
 
 **3. Test a Spotify data query**
 
@@ -50,7 +50,7 @@ LIMIT 10;
 
 After the query succeeds, review the matching rows under **Query results**.
 
-![](/images/workshop/image47.png)
+![]({{< siteurl "images/workshop/image47.png" >}})
 
 **Next step**
 

@@ -14,7 +14,7 @@ This section configures Amazon S3 storage for **Spotify Event-Driven Serverless 
 - **`spotify-analytics-curated`:** Stores Parquet data validated and normalized by Lambda ETL.
 - **`spotify-analytics-reports`:** Stores JSON reports created by the Lambda Analytics Worker for the dashboard.
 
-![](/images/workshop/image11.png)
+![]({{< siteurl "images/workshop/image11.png" >}})
 
 **1. Create the S3 Raw bucket**
 
@@ -29,9 +29,9 @@ This section configures Amazon S3 storage for **Spotify Event-Driven Serverless 
    - **Default encryption:** Server-side encryption with Amazon S3 managed keys (**SSE-S3**)
 4. Review the settings and choose **Create bucket**.
 
-![](/images/workshop/image12.png)
+![]({{< siteurl "images/workshop/image12.png" >}})
 
-![](/images/workshop/image13.png)
+![]({{< siteurl "images/workshop/image13.png" >}})
 
 **2. Create the S3 Curated and S3 Reports buckets**
 
@@ -44,7 +44,7 @@ Repeat the bucket creation steps for the other two storage areas:
 
 Apply the same **Block all public access**, **ACLs disabled**, and **SSE-S3** settings as for S3 Raw. Return to the bucket list and verify each name and Region. Curated and Reports may be empty at this point: Lambda ETL writes to Curated, and the Analytics Worker writes reports later in the workshop.
 
-![](/images/workshop/image14.png)
+![]({{< siteurl "images/workshop/image14.png" >}})
 
 **3. Configure CORS for S3 Raw**
 
@@ -55,7 +55,7 @@ The React application uploads data directly to S3 Raw using a **presigned URL**.
 3. Enter a configuration appropriate for the website.
 4. Choose **Save changes**.
 
-![](/images/workshop/image15.png)
+![]({{< siteurl "images/workshop/image15.png" >}})
 
 **4. Upload Spotify data to verify storage**
 
@@ -66,7 +66,7 @@ This step verifies storage through the AWS Console. Dashboard uploads are integr
 3. Verify the file list and destination, then choose **Upload**.
 4. Confirm the upload succeeded and check that the files appear on the **Objects** tab.
 
-![](/images/workshop/image16.png)
+![]({{< siteurl "images/workshop/image16.png" >}})
 
 **Next step**
 

@@ -41,7 +41,7 @@ Amazon CloudWatch Logs được sử dụng để theo dõi quá trình thực t
 - **Max Memory Used**: Bộ nhớ tối đa sử dụng
 - **Error Messages**: Phát hiện lỗi phát sinh
 
-![](/images/workshop/image119.png)
+![]({{< siteurl "images/workshop/image119.png" >}})
 
 **2. Theo dõi CloudWatch Metrics**
 
@@ -61,7 +61,7 @@ CloudWatch Metrics hỗ trợ theo dõi hiệu suất và tình trạng hoạt �
 - **Throttles**: Số yêu cầu bị giới hạn
 - **Concurrent Executions**: Số lần thực thi đồng thời
 
-![](/images/workshop/image120.png)
+![]({{< siteurl "images/workshop/image120.png" >}})
 
 **3. Giám sát Amazon SQS và Dead-Letter Queue**
 
@@ -79,7 +79,7 @@ Amazon SQS được sử dụng để tiếp nhận và phân phối thông đi�
 - **ApproximateNumberOfMessagesVisible**: Số thông điệp đang chờ xử lý
 - **ApproximateAgeOfOldestMessage**: Thời gian chờ của thông điệp lâu nhất
 
-![](/images/workshop/image121.png)
+![]({{< siteurl "images/workshop/image121.png" >}})
 
 **Bước 4:** Kiểm tra hai Dead-Letter Queue:
 
@@ -89,7 +89,7 @@ Amazon SQS được sử dụng để tiếp nhận và phân phối thông đi�
 
 **Bước 5:** Kiểm tra số lượng thông điệp trong DLQ để phát hiện các yêu cầu xử lý thất bại sau số lần thử lại được cấu hình.
 
-![](/images/workshop/image122.png)
+![]({{< siteurl "images/workshop/image122.png" >}})
 
 **4. Kiểm tra CloudWatch Alarms và Amazon SNS**
 
@@ -105,11 +105,11 @@ Amazon CloudWatch Alarms hỗ trợ theo dõi các chỉ số vận hành và ph
 - **ALARM**: Điều kiện cảnh báo đã được kích hoạt
 - **INSUFFICIENT_DATA**: Chưa đủ dữ liệu để đánh giá
 
-![](/images/workshop/image123.png)
+![]({{< siteurl "images/workshop/image123.png" >}})
 
 **Bước 5:** Truy cập **Amazon SNS → Topics → Subscriptions** để kiểm tra Topic và Subscription nhận thông báo email.
 
-![](/images/workshop/image124.png)
+![]({{< siteurl "images/workshop/image124.png" >}})
 
 **5. Kiểm thử API và phân quyền người dùng**
 
@@ -130,7 +130,7 @@ Kết quả đã ghi nhận:
 - **Total Tracks**: 438.938
 - **Total Albums**: 78.172
 
-![](/images/workshop/image125.png)
+![]({{< siteurl "images/workshop/image125.png" >}})
 
 **Bước 4:** Thực hiện kiểm thử với Test Event mô phỏng Analyst truy cập một batch không được phép.
 
@@ -147,7 +147,7 @@ Kết quả đã ghi nhận HTTP 403 Forbidden:
 }
 ```
 
-![](/images/workshop/image126.png)
+![]({{< siteurl "images/workshop/image126.png" >}})
 
 **6. Kiểm tra AWS Budgets và chi phí**
 
@@ -169,7 +169,7 @@ AWS Budgets được sử dụng để theo dõi ngân sách và hỗ trợ ki�
 
 **Bước 5:** Kiểm tra trạng thái xác minh email để bảo đảm thông báo ngân sách có thể được gửi đến người quản trị.
 
-![](/images/workshop/image127.png)
+![]({{< siteurl "images/workshop/image127.png" >}})
 
 *Lưu ý: AWS Budgets hỗ trợ theo dõi và cảnh báo chi phí, không tự động ngăn hệ thống phát sinh chi phí vượt ngân sách.*
 

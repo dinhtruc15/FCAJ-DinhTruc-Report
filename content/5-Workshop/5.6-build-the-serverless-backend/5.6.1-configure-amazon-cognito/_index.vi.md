@@ -32,9 +32,9 @@ Hệ thống sử dụng **Cognito User Pool** để quản lý đăng nhập v�
 
 **Bước 5:** Chọn **Create user pool**.
 
-![](/images/workshop/image66.png)
+![]({{< siteurl "images/workshop/image66.png" >}})
 
-![](/images/workshop/image67.png)
+![]({{< siteurl "images/workshop/image67.png" >}})
 
 **3. Tạo nhóm Admin và Analyst**
 
@@ -53,11 +53,11 @@ Hệ thống sử dụng **Cognito User Pool** để quản lý đăng nhập v�
 
 Tên nhóm có phân biệt chữ hoa/chữ thường, vì vậy cần khớp với giá trị kiểm tra trong Lambda API.
 
-![](/images/workshop/image68.png)
+![]({{< siteurl "images/workshop/image68.png" >}})
 
-![](/images/workshop/image69.png)
+![]({{< siteurl "images/workshop/image69.png" >}})
 
-![](/images/workshop/image70.png)
+![]({{< siteurl "images/workshop/image70.png" >}})
 
 **4. Tạo tài khoản kiểm thử**
 
@@ -69,11 +69,11 @@ Tên nhóm có phân biệt chữ hoa/chữ thường, vì vậy cần khớp v�
 
 **Bước 4:** Chọn từng tài khoản và thêm vào nhóm tương ứng trong phần **Group memberships**.
 
-![](/images/workshop/image71.png)
+![]({{< siteurl "images/workshop/image71.png" >}})
 
-![](/images/workshop/image72.png)
+![]({{< siteurl "images/workshop/image72.png" >}})
 
-![](/images/workshop/image73.png)
+![]({{< siteurl "images/workshop/image73.png" >}})
 
 **5. Kiểm tra thông tin phân quyền trong JWT**
 

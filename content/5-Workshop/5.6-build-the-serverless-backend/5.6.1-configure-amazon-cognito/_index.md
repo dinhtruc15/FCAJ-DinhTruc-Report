@@ -25,9 +25,9 @@ Amazon Cognito authenticates users and manages their accounts for Spotify Analyt
 
 For a React application running in a browser, use a public app client. Do not store a client secret in frontend source code.
 
-![](/images/workshop/image66.png)
+![]({{< siteurl "images/workshop/image66.png" >}})
 
-![](/images/workshop/image67.png)
+![]({{< siteurl "images/workshop/image67.png" >}})
 
 **2. Create Admin and Analyst groups**
 
@@ -42,11 +42,11 @@ The application uses two groups to implement role-based access control (RBAC).
 
 Group names are case-sensitive and must match the checks in the Lambda API.
 
-![](/images/workshop/image68.png)
+![]({{< siteurl "images/workshop/image68.png" >}})
 
-![](/images/workshop/image69.png)
+![]({{< siteurl "images/workshop/image69.png" >}})
 
-![](/images/workshop/image70.png)
+![]({{< siteurl "images/workshop/image70.png" >}})
 
 **3. Create test accounts**
 
@@ -55,11 +55,11 @@ Group names are case-sensitive and must match the checks in the Lambda API.
 3. Create one Admin account and one Analyst account for testing.
 4. Open each account and add it to the appropriate group under **Group memberships**.
 
-![](/images/workshop/image71.png)
+![]({{< siteurl "images/workshop/image71.png" >}})
 
-![](/images/workshop/image72.png)
+![]({{< siteurl "images/workshop/image72.png" >}})
 
-![](/images/workshop/image73.png)
+![]({{< siteurl "images/workshop/image73.png" >}})
 
 **4. Verify authorization information in the JWT**
 

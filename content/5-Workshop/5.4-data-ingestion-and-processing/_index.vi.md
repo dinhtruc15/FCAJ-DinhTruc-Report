@@ -14,7 +14,7 @@ Khi các tệp CSV được tải lên Amazon S3 Raw, sự kiện tạo đối t
 
 Amazon DynamoDB được sử dụng để quản lý batch và theo dõi trạng thái xử lý. Khi cả ba tập dữ liệu Artists, Tracks và Albums của cùng một batch đã sẵn sàng, Lambda ETL gửi yêu cầu phân tích đến SQS Analytics Queue.
 
-![](/images/workshop/image17.png)
+![]({{< siteurl "images/workshop/image17.png" >}})
 
 **Các thành phần chính**
 

@@ -12,39 +12,39 @@ Use Amazon Athena to prepare the metrics and chart data shown in the dashboard. 
 
 **Total artists, tracks, and albums**
 
-![](/images/workshop/image48.png)
+![]({{< siteurl "images/workshop/image48.png" >}})
 
 **Top 10 artists by followers**
 
-![](/images/workshop/image49.png)
+![]({{< siteurl "images/workshop/image49.png" >}})
 
 **Tracks released by year**
 
-![](/images/workshop/image50.png)
+![]({{< siteurl "images/workshop/image50.png" >}})
 
 **Top 10 tracks**
 
-![](/images/workshop/image51.png)
+![]({{< siteurl "images/workshop/image51.png" >}})
 
 **Track popularity distribution**
 
-![](/images/workshop/image52.png)
+![]({{< siteurl "images/workshop/image52.png" >}})
 
 **Top 10 genres**
 
-![](/images/workshop/image53.png)
+![]({{< siteurl "images/workshop/image53.png" >}})
 
 **Average artist popularity by genre**
 
-![](/images/workshop/image54.png)
+![]({{< siteurl "images/workshop/image54.png" >}})
 
 **Albums released by year**
 
-![](/images/workshop/image55.png)
+![]({{< siteurl "images/workshop/image55.png" >}})
 
 **Track duration distribution**
 
-![](/images/workshop/image56.png)
+![]({{< siteurl "images/workshop/image56.png" >}})
 
 **Result**
 

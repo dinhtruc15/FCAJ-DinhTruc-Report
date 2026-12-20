@@ -18,11 +18,11 @@ After deployment, use and demonstrate the **Spotify Event-Driven Serverless Data
    - **Admin:** Manages data, uploads CSV files, and views analytics reports.
    - **Analyst:** Looks up data and views reports for the active batch.
 
-![](/images/workshop/image106.png)
+![]({{< siteurl "images/workshop/image106.png" >}})
 
-![](/images/workshop/image107.png)
+![]({{< siteurl "images/workshop/image107.png" >}})
 
-![](/images/workshop/image108.png)
+![]({{< siteurl "images/workshop/image108.png" >}})
 
 **2. Upload Spotify data**
 
@@ -35,7 +35,7 @@ Sign in as an Admin to upload the CSV files for analysis.
 
 The files are uploaded directly to Amazon S3 Raw using a presigned URL from Lambda API. The system then receives and processes the data automatically.
 
-![](/images/workshop/image109.png)
+![]({{< siteurl "images/workshop/image109.png" >}})
 
 **3. Track data processing**
 
@@ -46,9 +46,9 @@ The files are uploaded directly to Amazon S3 Raw using a presigned URL from Lamb
 
 During processing, Lambda ETL normalizes the CSV data into Parquet. The Analytics Worker then uses Amazon Athena to create a report and saves it to S3 Reports.
 
-![](/images/workshop/image110.png)
+![]({{< siteurl "images/workshop/image110.png" >}})
 
-![](/images/workshop/image111.png)
+![]({{< siteurl "images/workshop/image111.png" >}})
 
 **4. Look up Spotify data**
 
@@ -57,11 +57,11 @@ During processing, Lambda ETL normalizes the CSV data into Parquet. The Analytic
 3. Choose **Search Data**.
 4. Review the returned results.
 
-![](/images/workshop/image112.png)
+![]({{< siteurl "images/workshop/image112.png" >}})
 
-![](/images/workshop/image113.png)
+![]({{< siteurl "images/workshop/image113.png" >}})
 
-![](/images/workshop/image114.png)
+![]({{< siteurl "images/workshop/image114.png" >}})
 
 **5. View analytics on the dashboard**
 
@@ -70,17 +70,17 @@ During processing, Lambda ETL normalizes the CSV data into Parquet. The Analytic
 3. Review the displayed KPIs.
 4. Explore the analytics charts and Top Artists list.
 
-![](/images/workshop/image115.png)
+![]({{< siteurl "images/workshop/image115.png" >}})
 
-![](/images/workshop/image116.png)
+![]({{< siteurl "images/workshop/image116.png" >}})
 
 **6. Sign out**
 
 Sign out when you have finished using the system.
 
-![](/images/workshop/image117.png)
+![]({{< siteurl "images/workshop/image117.png" >}})
 
-![](/images/workshop/image118.png)
+![]({{< siteurl "images/workshop/image118.png" >}})
 
 **Result**
 

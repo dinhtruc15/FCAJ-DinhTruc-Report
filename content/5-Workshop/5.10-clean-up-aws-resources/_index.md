@@ -19,11 +19,11 @@ After completing the **Spotify Event-Driven Serverless Data Analytics & Insights
 3. Select the API, choose **Delete**, and confirm the action.
 4. Check the API list to confirm it has been removed.
 
-![](/images/workshop/image128.png)
+![]({{< siteurl "images/workshop/image128.png" >}})
 
-![](/images/workshop/image129.png)
+![]({{< siteurl "images/workshop/image129.png" >}})
 
-![](/images/workshop/image130.png)
+![]({{< siteurl "images/workshop/image130.png" >}})
 
 **1.2. AWS Lambda**
 
@@ -38,11 +38,11 @@ After completing the **Spotify Event-Driven Serverless Data Analytics & Insights
 4. Select a project function, choose **Actions → Delete**, and confirm.
 5. Check the Functions list after deletion.
 
-![](/images/workshop/image131.png)
+![]({{< siteurl "images/workshop/image131.png" >}})
 
-![](/images/workshop/image132.png)
+![]({{< siteurl "images/workshop/image132.png" >}})
 
-![](/images/workshop/image133.png)
+![]({{< siteurl "images/workshop/image133.png" >}})
 
 **2. Clean Up Amazon SQS and Amazon DynamoDB**
 
@@ -55,11 +55,11 @@ After completing the **Spotify Event-Driven Serverless Data Analytics & Insights
 3. Select each project queue, choose **Delete**, and confirm.
 4. Check the queue list after deletion.
 
-![](/images/workshop/image134.png)
+![]({{< siteurl "images/workshop/image134.png" >}})
 
-![](/images/workshop/image135.png)
+![]({{< siteurl "images/workshop/image135.png" >}})
 
-![](/images/workshop/image136.png)
+![]({{< siteurl "images/workshop/image136.png" >}})
 
 **2.2. Amazon DynamoDB**
 
@@ -68,11 +68,11 @@ After completing the **Spotify Event-Driven Serverless Data Analytics & Insights
 3. Select the table, choose **Delete**, and follow the confirmation steps in the AWS Console.
 4. Check the Tables list to confirm the table has been removed.
 
-![](/images/workshop/image137.png)
+![]({{< siteurl "images/workshop/image137.png" >}})
 
-![](/images/workshop/image138.png)
+![]({{< siteurl "images/workshop/image138.png" >}})
 
-![](/images/workshop/image139.png)
+![]({{< siteurl "images/workshop/image139.png" >}})
 
 **3. Clean Up AWS Glue Data Catalog and Amazon Athena**
 
@@ -84,11 +84,11 @@ After completing the **Spotify Event-Driven Serverless Data Analytics & Insights
 4. Delete tables that are no longer needed, then delete the `spotify_analytics` database.
 5. Check the Databases and Tables lists.
 
-![](/images/workshop/image140.png)
+![]({{< siteurl "images/workshop/image140.png" >}})
 
-![](/images/workshop/image141.png)
+![]({{< siteurl "images/workshop/image141.png" >}})
 
-![](/images/workshop/image142.png)
+![]({{< siteurl "images/workshop/image142.png" >}})
 
 **3.2. Review Amazon Athena**
 
@@ -98,7 +98,7 @@ After completing the **Spotify Event-Driven Serverless Data Analytics & Insights
 4. Open **Query editor → Query settings** and review the query result location.
 5. Check the Amazon S3 buckets used for project data and analytics results.
 
-![](/images/workshop/image143.png)
+![]({{< siteurl "images/workshop/image143.png" >}})
 
 **4. Clean Up Amazon S3**
 
@@ -111,13 +111,13 @@ After completing the **Spotify Event-Driven Serverless Data Analytics & Insights
 4. After the bucket is empty, choose **Delete** and confirm.
 5. Check the Buckets list to confirm the project buckets have been removed.
 
-![](/images/workshop/image144.png)
+![]({{< siteurl "images/workshop/image144.png" >}})
 
-![](/images/workshop/image145.png)
+![]({{< siteurl "images/workshop/image145.png" >}})
 
-![](/images/workshop/image146.png)
+![]({{< siteurl "images/workshop/image146.png" >}})
 
-![](/images/workshop/image147.png)
+![]({{< siteurl "images/workshop/image147.png" >}})
 
 **5. Review Amazon CloudWatch**
 
@@ -127,11 +127,11 @@ After completing the **Spotify Event-Driven Serverless Data Analytics & Insights
 4. Select log groups that are no longer needed, choose **Actions → Delete log group(s)**, and confirm.
 5. Check the Log groups list after deletion.
 
-![](/images/workshop/image148.png)
+![]({{< siteurl "images/workshop/image148.png" >}})
 
-![](/images/workshop/image149.png)
+![]({{< siteurl "images/workshop/image149.png" >}})
 
-![](/images/workshop/image150.png)
+![]({{< siteurl "images/workshop/image150.png" >}})
 
 **6. Clean Up Amazon Cognito and AWS Amplify**
 
@@ -145,15 +145,15 @@ Only do this after the website demonstration is complete and the Spotify Analyti
 4. Choose **Delete user pool** and confirm.
 5. Check the User Pools list after deletion.
 
-![](/images/workshop/image151.png)
+![]({{< siteurl "images/workshop/image151.png" >}})
 
-![](/images/workshop/image152.png)
+![]({{< siteurl "images/workshop/image152.png" >}})
 
-![](/images/workshop/image153.png)
+![]({{< siteurl "images/workshop/image153.png" >}})
 
-![](/images/workshop/image154.png)
+![]({{< siteurl "images/workshop/image154.png" >}})
 
-![](/images/workshop/image155.png)
+![]({{< siteurl "images/workshop/image155.png" >}})
 
 **6.2. AWS Amplify**
 
@@ -162,11 +162,11 @@ Only do this after the website demonstration is complete and the Spotify Analyti
 3. Open the app's **Settings**, find **Delete app**, and follow the AWS Console confirmation steps.
 4. Check the app list after deletion.
 
-![](/images/workshop/image156.png)
+![]({{< siteurl "images/workshop/image156.png" >}})
 
-![](/images/workshop/image157.png)
+![]({{< siteurl "images/workshop/image157.png" >}})
 
-![](/images/workshop/image158.png)
+![]({{< siteurl "images/workshop/image158.png" >}})
 
 **7. Review AWS Costs After Cleanup**
 
@@ -177,7 +177,7 @@ Only do this after the website demonstration is complete and the Spotify Analyti
 5. Check for project resources that are still active in the services used.
 6. Continue monitoring costs over the following days in case a remaining resource or delayed charge appears.
 
-![](/images/workshop/image159.png)
+![]({{< siteurl "images/workshop/image159.png" >}})
 
 **Result**
 

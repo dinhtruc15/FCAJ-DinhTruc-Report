@@ -20,7 +20,7 @@ Thông qua việc kết nối với GitHub, Amplify có thể tự động lấy
 
 **Bước 3:** Xác nhận mã nguồn đã được cập nhật lên nhánh main.
 
-![](/images/workshop/image95.png)
+![]({{< siteurl "images/workshop/image95.png" >}})
 
 **2. Tạo ứng dụng trên AWS Amplify**
 
@@ -36,7 +36,7 @@ Thông qua việc kết nối với GitHub, Amplify có thể tự động lấy
 
 **Bước 6:** Chọn nhánh triển khai main.
 
-![](/images/workshop/image96.png)
+![]({{< siteurl "images/workshop/image96.png" >}})
 
 **3. Cấu hình ứng dụng Amplify**
 
@@ -50,15 +50,15 @@ Thông qua việc kết nối với GitHub, Amplify có thể tự động lấy
 
 **Bước 2:** Kiểm tra Build Settings được Amplify phát hiện từ mã nguồn.
 
-![](/images/workshop/image97.png)
+![]({{< siteurl "images/workshop/image97.png" >}})
 
-![](/images/workshop/image98.png)
+![]({{< siteurl "images/workshop/image98.png" >}})
 
 **Bước 3:** Xác nhận thư mục Output phù hợp với công cụ Build được sử dụng trong dự án.
 
-![](/images/workshop/image99.png)
+![]({{< siteurl "images/workshop/image99.png" >}})
 
-![](/images/workshop/image100.png)
+![]({{< siteurl "images/workshop/image100.png" >}})
 
 **Bước 4:** Lưu cấu hình và tiếp tục triển khai.
 
@@ -79,7 +79,7 @@ Các thông tin cấu hình Frontend có thể được quản lý thông qua En
 
 **Bước 4:** Lưu cấu hình. Nếu thay đổi biến được sử dụng trong quá trình Build, thực hiện triển khai lại để Website nhận giá trị mới.
 
-![](/images/workshop/image101.png)
+![]({{< siteurl "images/workshop/image101.png" >}})
 
 **5. Build và triển khai Website**
 
@@ -103,11 +103,11 @@ Sau khi triển khai thành công, AWS Amplify cung cấp một Domain mặc đ�
 
 **Bước 4:** Đăng nhập và kiểm tra khả năng truy cập các chức năng Dashboard.
 
-![](/images/workshop/image102.png)
+![]({{< siteurl "images/workshop/image102.png" >}})
 
-![](/images/workshop/image103.png)
+![]({{< siteurl "images/workshop/image103.png" >}})
 
-![](/images/workshop/image104.png)
+![]({{< siteurl "images/workshop/image104.png" >}})
 
 **7. Kiểm tra tự động triển khai từ GitHub**
 
@@ -121,7 +121,7 @@ Sau khi kết nối GitHub với Amplify, các thay đổi được đẩy lên 
 
 **Bước 4:** Kiểm tra phiên bản Website sau khi quá trình Deploy hoàn tất.
 
-![](/images/workshop/image105.png)
+![]({{< siteurl "images/workshop/image105.png" >}})
 
 **Kết quả**
 

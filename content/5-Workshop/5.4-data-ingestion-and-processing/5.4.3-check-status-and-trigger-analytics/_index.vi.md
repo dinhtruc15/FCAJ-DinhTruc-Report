@@ -31,7 +31,7 @@ Trong phần này, chúng ta sẽ hoàn thiện kết nối giữa Amazon S3 và
 
 **Bước 6:** Chọn **Save changes**.
 
-![](/images/workshop/image35.png)
+![]({{< siteurl "images/workshop/image35.png" >}})
 
 **2. Chuẩn bị batch dữ liệu kiểm thử**
 
@@ -47,7 +47,7 @@ Do Backend API sẽ được triển khai tại mục 5.6, ở giai đoạn này
 
 **Bước 4:** Tạo item kiểm thử với Batch ID và các thuộc tính đúng theo schema của dự án.
 
-![](/images/workshop/image36.png)
+![]({{< siteurl "images/workshop/image36.png" >}})
 
 **3. Tải dữ liệu Spotify lên S3 Raw**
 
@@ -61,7 +61,7 @@ Do Backend API sẽ được triển khai tại mục 5.6, ở giai đoạn này
 
 **Bước 5:** Chọn **Upload** để tải dữ liệu lên hệ thống.
 
-![](/images/workshop/image37.png)
+![]({{< siteurl "images/workshop/image37.png" >}})
 
 Sau khi tải lên thành công, Amazon S3 gửi thông báo sự kiện đến SQS Ingestion Queue và Lambda ETL bắt đầu xử lý dữ liệu.
 
@@ -77,7 +77,7 @@ Sau khi tải lên thành công, Amazon S3 gửi thông báo sự kiện đến 
 
 Kiểm tra các thông tin được ghi nhận trong logs như Batch ID, tên dataset, quá trình đọc CSV, kết quả chuyển đổi Parquet và trạng thái xử lý.
 
-![](/images/workshop/image38.png)
+![]({{< siteurl "images/workshop/image38.png" >}})
 
 **5. Kiểm tra dữ liệu trong S3 Curated**
 
@@ -87,7 +87,7 @@ Kiểm tra các thông tin được ghi nhận trong logs như Batch ID, tên da
 
 **Bước 3:** Kiểm tra dữ liệu Parquet đã được tạo sau quá trình ETL.
 
-![](/images/workshop/image39.png)
+![]({{< siteurl "images/workshop/image39.png" >}})
 
 Cấu trúc thư mục và phân vùng dữ liệu thực tế cần phù hợp với mã nguồn ETL và schema được khai báo trong AWS Glue Data Catalog.
 
@@ -101,7 +101,7 @@ Cấu trúc thư mục và phân vùng dữ liệu thực tế cần phù hợp 
 
 **Bước 4:** Tìm kiếm Batch ID tương ứng và kiểm tra trạng thái của ba tập dữ liệu.
 
-![](/images/workshop/image40.png)
+![]({{< siteurl "images/workshop/image40.png" >}})
 
 **7. Kiểm tra Analytics Queue**
 
@@ -119,9 +119,9 @@ Cấu trúc thư mục và phân vùng dữ liệu thực tế cần phù hợp 
 
 Ở giai đoạn này, nếu Analytics Worker chưa được triển khai, thông điệp phân tích có thể vẫn đang chờ trong hàng đợi.
 
-![](/images/workshop/image41.png)
+![]({{< siteurl "images/workshop/image41.png" >}})
 
-![](/images/workshop/image42.png)
+![]({{< siteurl "images/workshop/image42.png" >}})
 
 **Kết quả**
 

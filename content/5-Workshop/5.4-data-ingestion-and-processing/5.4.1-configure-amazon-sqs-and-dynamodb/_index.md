@@ -22,9 +22,9 @@ Create dead-letter queues (DLQs) first to hold messages that cannot be processed
    - **Encryption:** SSE-SQS
 3. Repeat the process to create the Analytics DLQ, `spotify-analytics-dlq`.
 
-![](/images/workshop/image18.png)
+![]({{< siteurl "images/workshop/image18.png" >}})
 
-![](/images/workshop/image19.png)
+![]({{< siteurl "images/workshop/image19.png" >}})
 
 **2. Create the Ingestion Queue**
 
@@ -44,9 +44,9 @@ The Ingestion Queue receives S3 Raw object-created events and provides messages 
 
 Set the visibility timeout to suit Lambda ETL's execution time. AWS recommends at least six times the Lambda timeout, plus any batching window.
 
-![](/images/workshop/image20.png)
+![]({{< siteurl "images/workshop/image20.png" >}})
 
-![](/images/workshop/image21.png)
+![]({{< siteurl "images/workshop/image21.png" >}})
 
 **3. Configure the Ingestion Queue access policy**
 
@@ -84,7 +84,7 @@ Allow Amazon S3 to send messages to the Ingestion Queue with the `sqs:SendMessag
 
 4. Choose **Save**.
 
-![](/images/workshop/image22.png)
+![]({{< siteurl "images/workshop/image22.png" >}})
 
 **4. Create the Analytics Queue**
 
@@ -95,7 +95,7 @@ The Analytics Queue receives analysis requests from Lambda ETL after all three d
 3. Set the dead-letter queue to `spotify-analytics-dlq` and **Maximum receives** to 3.
 4. Choose **Create queue**.
 
-![](/images/workshop/image23.png)
+![]({{< siteurl "images/workshop/image23.png" >}})
 
 **5. Create the DynamoDB table**
 
@@ -109,7 +109,7 @@ The table stores batch information, each dataset's processing state, and the ana
    - **Encryption:** AWS owned key
 3. Choose **Create table** and wait for the status to become **Active**.
 
-![](/images/workshop/image24.png)
+![]({{< siteurl "images/workshop/image24.png" >}})
 
 **6. Batch status data structure**
 
