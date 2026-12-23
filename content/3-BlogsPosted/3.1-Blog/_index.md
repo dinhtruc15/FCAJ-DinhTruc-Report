@@ -107,7 +107,7 @@ pre: " <b> 3.1. </b> "
 
 <p><a href="https://docs.aws.amazon.com/glue/latest/dg/dqdl.html">https://docs.aws.amazon.com/glue/latest/dg/dqdl.html</a></p>
 
-<p><strong style="font-size: 20px;">Post Link:</strong> <a href="https://www.facebook.com/groups/awsstudygroupFCAJ/posts/2365986600832965?notif_id=1796882908691286&amp;notif_t=group_post_approved&amp;ref=notif">https://www.facebook.com/groups/awsstudygroupFCAJ/posts/2365986600832965?notif_id=1796882908691286&amp;notif_t=group_post_approved&amp;ref=notif</a></p>
+<p><strong style="font-size: 20px;">Post Link:</strong> <a href="https://www.facebook.com/groups/awsstudygroupfcj/permalink/2365986600832965/?rdid=W4JF4PXmqAsbYRhY#">https://www.facebook.com/groups/awsstudygroupFCAJ/posts/2365986600832965?notif_id=1796882908691286&amp;notif_t=group_post_approved&amp;ref=notif</a></p>
 
 <p><strong style="font-size: 20px;">Images:</strong></p>
 

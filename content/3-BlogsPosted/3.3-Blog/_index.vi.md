@@ -127,3 +127,8 @@ Một chiến lược lưu trữ hiệu quả cần cân bằng giữa:
 - [AWS Documentation – Managing the lifecycle of objects](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html)
 - [AWS Documentation – Amazon S3 Storage Lens](https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage_lens.html)
 
+<p><strong style="font-size: 20px;">Link bài viết:</strong> <a href="https://www.facebook.com/groups/awsstudygroupfcj/permalink/2368193963945562/?rdid=kQZm0cJYh2rNRpFW#">https://www.facebook.com/groups/awsstudygroupFCAJ/posts/2365986600832965?notif_id=1796882908691286&amp;notif_t=group_post_approved&amp;ref=notif</a></p>
+
+<p><strong style="font-size: 20px;">Hình ảnh:</strong></p>
+
+<p><img src="{{< siteurl "images/report/blog3.jpg" >}}" alt="" style="max-width: 100%; height: auto;"></p>
